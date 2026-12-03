@@ -1,0 +1,7 @@
+mov r1,#1
+mov r2,#0
+shl r1,r2
+shl r1,#32
+shl r1,#31
+shl r1,#1
+halt

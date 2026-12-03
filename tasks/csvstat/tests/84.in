@@ -1,0 +1,7 @@
+KEY k SHOW k,count,first(t),filled(w),mean(v),uniq(t) SORT -5
+k,v,w,t
+,"739,054",2
+b,,0.333333,"a""b"
+"a",180%,999999999999999,""
+
+

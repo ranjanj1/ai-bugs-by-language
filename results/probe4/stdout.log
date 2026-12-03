@@ -1,0 +1,14 @@
+11-25 15:22:01 start: 12 of 12 to run, 4 workers
+11-25 15:23:33 haiku-purse-python-B1 92s turns 5 out 22785 $0.018 5h 0.07 wk 0.08
+11-25 15:24:37 haiku-purse-typescript-B1 157s turns 6 out 39991 $0.030 5h 0.08 wk 0.09
+11-25 15:27:48 haiku-purse-rust-B1 348s turns 13 out 70683 $0.058 5h 0.10 wk 0.09
+11-25 15:30:33 haiku-purse-java-B1 165s turns 10 out 42817 $0.034 5h 0.15 wk 0.09
+11-25 15:31:36 haiku-sheet-go-B1 483s turns 11 out 119098 $0.286 5h 0.19 wk 0.10
+11-25 15:32:16 haiku-sheet-rust-B1 616s turns 23 out 147961 $0.338 5h 0.21 wk 0.10
+11-25 15:36:35 haiku-purse-cpp-B1 258s turns 8 out 65359 $0.049 5h 0.28 wk 0.11
+11-25 15:37:00 haiku-sheet-typescript-B1 743s turns 18 out 173934 $0.538 5h 0.28 wk 0.11
+11-25 15:39:22 haiku-purse-go-B1 168s turns 6 out 42352 $0.032 5h 0.35 wk 0.11
+11-25 15:40:38 haiku-sheet-java-B1 605s turns 27 out 141281 $0.435 5h 0.37 wk 0.11
+11-25 15:44:03 haiku-sheet-cpp-B1 747s turns 45 out 159044 $0.576 5h 0.43 wk 0.12
+11-25 15:47:16 haiku-sheet-python-B1 616s turns 20 out 112087 $0.219 5h 0.45 wk 0.12
+11-25 15:47:16 queue finished

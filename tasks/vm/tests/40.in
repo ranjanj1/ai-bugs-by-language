@@ -1,0 +1,4 @@
+push sp
+pop r1
+out r1
+halt

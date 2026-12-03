@@ -1,0 +1,142 @@
+{
+ "task": "sql",
+ "lang": "python",
+ "tests": {
+  "00": {
+   "v": "pass",
+   "s": 0.039,
+   "rc": 0
+  },
+  "01": {
+   "v": "wrong",
+   "s": 0.038,
+   "rc": 0,
+   "line": 47,
+   "got": "NULL",
+   "want": "ERROR VALUE",
+   "lines_wrong": 43
+  },
+  "02": {
+   "v": "pass",
+   "s": 0.038,
+   "rc": 0
+  },
+  "03": {
+   "v": "pass",
+   "s": 0.039,
+   "rc": 0
+  },
+  "04": {
+   "v": "wrong",
+   "s": 0.039,
+   "rc": 0,
+   "line": 35,
+   "got": "1",
+   "want": "ERROR NAME",
+   "lines_wrong": 81
+  },
+  "05": {
+   "v": "wrong",
+   "s": 0.039,
+   "rc": 0,
+   "line": 114,
+   "got": "ERROR NAME",
+   "want": "ERROR SYNTAX",
+   "lines_wrong": 1
+  },
+  "06": {
+   "v": "wrong",
+   "s": 0.041,
+   "rc": 0,
+   "line": 43,
+   "got": "(0 rows)",
+   "want": "ERROR VALUE",
+   "lines_wrong": 1
+  },
+  "07": {
+   "v": "wrong",
+   "s": 0.041,
+   "rc": 0,
+   "line": 12,
+   "got": "NULL",
+   "want": "ERROR VALUE",
+   "lines_wrong": 73
+  },
+  "08": {
+   "v": "wrong",
+   "s": 0.042,
+   "rc": 0,
+   "line": 29,
+   "got": "(0 rows)",
+   "want": "ERROR VALUE",
+   "lines_wrong": 1
+  },
+  "09": {
+   "v": "wrong",
+   "s": 0.041,
+   "rc": 0,
+   "line": 23,
+   "got": "(0 rows)",
+   "want": "ERROR VALUE",
+   "lines_wrong": 1
+  },
+  "10": {
+   "v": "pass",
+   "s": 0.043,
+   "rc": 0
+  },
+  "11": {
+   "v": "pass",
+   "s": 0.042,
+   "rc": 0
+  },
+  "12": {
+   "v": "pass",
+   "s": 0.041,
+   "rc": 0
+  },
+  "13": {
+   "v": "pass",
+   "s": 0.041,
+   "rc": 0
+  },
+  "14": {
+   "v": "wrong",
+   "s": 0.041,
+   "rc": 0,
+   "line": 5,
+   "got": "(0 rows)",
+   "want": "ERROR VALUE",
+   "lines_wrong": 94
+  },
+  "15": {
+   "v": "wrong",
+   "s": 0.042,
+   "rc": 0,
+   "line": 165,
+   "got": "NULL",
+   "want": "ERROR VALUE",
+   "lines_wrong": 29
+  },
+  "16": {
+   "v": "pass",
+   "s": 0.041,
+   "rc": 0
+  },
+  "17": {
+   "v": "pass",
+   "s": 0.043,
+   "rc": 0
+  },
+  "18": {
+   "v": "pass",
+   "s": 0.139,
+   "rc": 0
+  }
+ },
+ "build_rc": 0,
+ "build_msg": "",
+ "verdict": "wrong",
+ "passed": 10,
+ "total": 19
+}

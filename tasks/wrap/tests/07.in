@@ -1,0 +1,26 @@
+	the
+
+中中中中中中中中中中中中 中中中中中中中中中中中中
+.indent 1 2
+.wat
+ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx	to	日本	to	a­b­c	-	brown	été	中中中中中中中中中中中中	brown
+no break ｆｕｌｌ ex­tra­or­di­nary 👨‍👩 quick a­b­c à́à́à́à́à́à́à́à́à́ the no break to
+	no break  xxxxxxx­yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy  ­lead  👨‍👩  été  日本  ..  extraordinary
+.width 8
+été	가나다	the	quick	­	中中中中中中中中中中中中	extraordinary	中­文­字­符 
+.align justify
+.wat
+👨‍👩  가나다  trail­  no break  ..  ­lead  the  ...dots  the  日本語テキスト  trail­  à́à́à́à́à́à́à́à́à́
+.width 33
+.pre
+	a	b
+
+  .width 3
+­lead xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx a­b­c 日本語テキスト z️ brown ...dots 中中中中中中中中中中中中 -
+.end
+
+
+	the extraordinary brown
+ no break  extraordinary  日本語テキスト  été  a  brown  中中中中中中中中中中中中  a­b­c  👨‍👩  가나다  no break  😀  brown  à́à́à́à́à́à́à́à́à́
+	xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx  quick  trail­  ｆｕｌｌ  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx  to  ex­tra­or­di­nary
+	😀 가나다

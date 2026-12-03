@@ -1,0 +1,5 @@
+neg r1
+mov r2,#0x80000000
+neg r2
+outx r2
+halt

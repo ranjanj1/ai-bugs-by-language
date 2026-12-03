@@ -1,0 +1,4 @@
+mov r1,#0x10ffff
+outc r1
+add r1,#1
+outc r1

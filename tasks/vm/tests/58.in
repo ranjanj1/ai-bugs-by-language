@@ -1,0 +1,45 @@
+.input 4294967295, -2147483648, -2147483648, 4294967295, 4294967295, 1
+d: .word 1, -2, 0x12345678, d, e, 0x80000000
+.byte 1,2,3
+e: .text "ab\n"
+L0: urem r6, r4
+L1: mul r3, #1
+L2: jgt L9
+L3: stb r5, [d]
+L4: out r0
+L5: sub r0, r1
+L6: call L14
+L7: jnz L11
+L8: jn L9
+L9: jlt L14
+L10: ldbs r4, [4090]
+L11: xor r4, #1
+L12: call L14
+L13: ror r3, r0
+L14: or r0, r3
+L15: adc r4, r1
+L16: sbc r2, r2
+L17: div r1, r5
+L18: lea r6, [r1 + 4]
+L19: in r1
+L20: jb L27
+L21: jv L28
+L22: ldbs r1, [d]
+L23: or r1, #40
+L24: jz L27
+L25: or r3, r0
+L26: ror r3, r0
+L27: jnz L28
+L28: jc L36
+L29: div r4, r3
+L30: ld r1, [e]
+L31: jnc L35
+L32: udiv r5, #31
+L33: ld r3, [d]
+L34: mul r0, #31
+L35: jle L39
+L36: jc L39
+L37: jb L8
+L38: xor r3, #40
+L39: adc r2, r1
+halt

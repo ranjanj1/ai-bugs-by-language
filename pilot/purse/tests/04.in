@@ -1,0 +1,23 @@
+CUR USD 2
+ACC u USD 100
+WD u 0.50
+INT u 1
+BAL u
+INT u 100
+BAL u
+INT u -50
+BAL u
+INT u -1
+BAL u
+DEP u 0.50
+BAL u
+INT u -100
+BAL u
+DEP u 0.05
+INT u -10
+BAL u
+INT u -50
+BAL u
+WD u 0.07
+INT u 50
+BAL u

@@ -1,0 +1,13 @@
+CUR USD 2
+CUR JPY 0
+ACC ann USD 10
+ACC bob JPY
+ACC cat USD
+DEP ann 100.10
+RATE JPY USD 0.0064
+XFER ann bob 0.08
+BAL bob
+SPLIT ann 0.05 cat:1 ann:1 cat:1
+BAL cat
+WD ann 120
+TOTAL USD

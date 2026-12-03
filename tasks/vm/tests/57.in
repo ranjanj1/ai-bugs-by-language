@@ -1,0 +1,125 @@
+.input 0, -2147483648, -2147483648, 4294967295, 0, 1
+d: .word 1, -2, 0x12345678, d, e, 0x80000000
+.byte 1,2,3
+e: .text "ab\n"
+L0: lea r6, [4090]
+L1: udiv r0, r4
+L2: shl r5, r2
+L3: jc L10
+L4: ror r6, r5
+L5: jge L11
+L6: div r3, r6
+L7: jnc L8
+L8: shl r1, r2
+L9: call L15
+L10: jlt L17
+L11: push r5
+L12: in r1
+L13: xor r3, r0
+L14: cmp r6, #1
+L15: sbc r1, #0x80000000
+L16: rem r0, r6
+L17: udiv r6, r2
+L18: stb r1, [sp-2]
+L19: urem r6, r2
+L20: udiv r5, r5
+L21: push r2
+L22: xor r0, r5
+L23: tst r1, r2
+L24: jnz L32
+L25: jge L30
+L26: out r3
+L27: jc L30
+L28: pop r5
+L29: lea r3, [r1]
+L30: outu r3
+L31: pop r5
+L32: udiv r4, r3
+L33: mov r3, r0
+L34: sbc r1, r4
+L35: div r3, r3
+L36: not r5
+L37: shr r6, r3
+L38: jv L41
+L39: ja L40
+L40: jge L48
+L41: mov r6, r0
+L42: jle L44
+L43: add r4, r6
+L44: udiv r5, #0x80000000
+L45: ldb r6, [sp-2]
+L46: and r3, r0
+L47: ja L54
+L48: stb r5, [sp-3]
+L49: ld r0, [r6 + 4]
+L50: jnc L57
+L51: jv L58
+L52: sbc r6, r2
+L53: lea r3, [d+14]
+L54: ror r4, r4
+L55: stb r5, [r2 + 4]
+L56: push #1
+L57: outu r5
+L58: ld r6, [sp-2]
+L59: ldbs r5, [d+27]
+L60: cmp r0, r4
+L61: ja L67
+L62: ror r4, r1
+L63: mul r4, r6
+L64: jz L71
+L65: and r4, r4
+L66: ldb r1, [sp-9]
+L67: jz L73
+L68: sub r5, r5
+L69: jz L76
+L70: tst r4, r5
+L71: jc L77
+L72: udiv r0, r4
+L73: sbc r3, r3
+L74: rem r6, #e+4
+L75: stb r5, [4090]
+L76: st r6, [r2 + 4]
+L77: ld r1, [4090]
+L78: urem r5, r1
+L79: trap L86
+L80: sub r4, r0
+L81: sub r4, r0
+L82: urem r2, #d
+L83: jbe L89
+L84: jbe L87
+L85: udiv r3, r6
+L86: add r1, #40
+L87: ldbs r1, [r5 + 4]
+L88: mulh r1, #0x7fffffff
+L89: ror r4, r6
+L90: out r4
+L91: push r1
+L92: mov r5, #d
+L93: xor r0, r4
+L94: jz L98
+L95: ror r2, #40
+L96: out r0
+L97: adc r3, #0
+L98: st r2, [r6]
+L99: jn L102
+L100: mov r1, r1
+L101: shl r3, #40
+L102: ldbs r6, [d]
+L103: mulh r0, r6
+L104: jgt L105
+L105: jlt L108
+L106: jnc L107
+L107: outx r1
+L108: sub r5, r4
+L109: not r1
+L110: add r3, #e+4
+L111: jle L113
+L112: div r2, r1
+L113: mov r1, r0
+L114: rem r6, r4
+L115: jle L119
+L116: mov r4, r5
+L117: in r1
+L118: jle L119
+L119: jc L119
+halt

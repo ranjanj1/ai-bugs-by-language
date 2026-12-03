@@ -1,0 +1,122 @@
+NULL|NULL
+NULL|NULL
+NULL|NULL
+NULL|NULL
+NULL|NULL
+-2|-2
+1|1
+4|4
+4|4
+5|5
+(10 rows)
+ERROR VALUE
+(0 rows)
+(0 rows)
+(0 rows)
+ERROR NAME
+(0 rows)
+ERROR VALUE
+5|-1|-5|NULL
+4|1|-5|1
+(2 rows)
+NULL|NULL|7
+1|1|2
+0|0|1
+(3 rows)
+(0 rows)
+(0 rows)
+NULL|NULL|3
+NULL|NULL|ab
+NULL|NULL|zz
+(3 rows)
+(0 rows)
+-4
+(1 rows)
+ERROR VALUE
+(0 rows)
+(0 rows)
+NULL
+1
+AB
+(3 rows)
+(0 rows)
+zz|NULL|NULL|1
+ab|-2|1|1
+ab|NULL|NULL|1
+|NULL|NULL|1
+3|NULL|NULL|1
+1|4|1|1
+-1|5|NULL|1
+NULL|NULL|NULL|0
+NULL|4|NULL|0
+NULL|1|0|0
+(10 rows)
+(0 rows)
+(0 rows)
+1
+NULL
+0
+(3 rows)
+(0 rows)
+(0 rows)
+NULL|NULL|3|4
+(1 rows)
+NULL|NULL|NULL
+NULL|NULL|3
+NULL|NULL|ab
+NULL|NULL|zz
+NULL|NULL|
+-2|1|ab
+1|0|NULL
+4|NULL|NULL
+4|1|1
+5|NULL|-1
+(10 rows)
+NULL
+(1 rows)
+(0 rows)
+ERROR NAME
+1|1|NULL
+(1 rows)
+a|NULL|NULL
+(1 rows)
+ERROR NAME
+ERROR NAME
+(0 rows)
+NULL|NULL|NULL
+(1 rows)
+(0 rows)
+5|1|NULL
+4|1|1
+1|1|0
+-2|1|1
+NULL|1|NULL
+(5 rows)
+(0 rows)
+1|NULL
+1|1
+1|NULL
+1|NULL
+1|1
+1|NULL
+1|NULL
+1|0
+1|NULL
+1|NULL
+(10 rows)
+(0 rows)
+2|NULL
+NULL|NULL
+NULL|NULL
+NULL|NULL
+NULL|NULL
+NULL|NULL
+NULL|NULL
+NULL|NULL
+NULL|NULL
+NULL|NULL
+(10 rows)
+0
+NULL
+(2 rows)
+(0 rows)

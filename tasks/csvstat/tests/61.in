@@ -1,0 +1,3 @@
+SHOW last(b)
+a,b
+1,2

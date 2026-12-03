@@ -1,0 +1,386 @@
+[
+{
+"id": "book-rust-A1",
+"task": "pilot/book",
+"lang": "rust",
+"round": "A",
+"rep": 1,
+"dir": "w4720149e"
+},
+{
+"id": "meetings-cpp-B1",
+"task": "pilot/meetings",
+"lang": "cpp",
+"round": "B",
+"rep": 1,
+"dir": "w25e1d53a"
+},
+{
+"id": "book-cpp-A1",
+"task": "pilot/book",
+"lang": "cpp",
+"round": "A",
+"rep": 1,
+"dir": "w31e97201"
+},
+{
+"id": "purse-java-A1",
+"task": "pilot/purse",
+"lang": "java",
+"round": "A",
+"rep": 1,
+"dir": "w17f5e53f"
+},
+{
+"id": "sheet-java-B1",
+"task": "pilot/sheet",
+"lang": "java",
+"round": "B",
+"rep": 1,
+"dir": "wd66cb18e"
+},
+{
+"id": "sheet-go-B1",
+"task": "pilot/sheet",
+"lang": "go",
+"round": "B",
+"rep": 1,
+"dir": "we2073373"
+},
+{
+"id": "meetings-go-B1",
+"task": "pilot/meetings",
+"lang": "go",
+"round": "B",
+"rep": 1,
+"dir": "wee744c8c"
+},
+{
+"id": "meetings-go-A1",
+"task": "pilot/meetings",
+"lang": "go",
+"round": "A",
+"rep": 1,
+"dir": "w77f582ce"
+},
+{
+"id": "sheet-rust-B1",
+"task": "pilot/sheet",
+"lang": "rust",
+"round": "B",
+"rep": 1,
+"dir": "w8a625daf"
+},
+{
+"id": "meetings-python-A1",
+"task": "pilot/meetings",
+"lang": "python",
+"round": "A",
+"rep": 1,
+"dir": "w82f62fc4"
+},
+{
+"id": "sheet-typescript-B1",
+"task": "pilot/sheet",
+"lang": "typescript",
+"round": "B",
+"rep": 1,
+"dir": "wf106b4da"
+},
+{
+"id": "meetings-typescript-A1",
+"task": "pilot/meetings",
+"lang": "typescript",
+"round": "A",
+"rep": 1,
+"dir": "wd2930c7b"
+},
+{
+"id": "sheet-java-A1",
+"task": "pilot/sheet",
+"lang": "java",
+"round": "A",
+"rep": 1,
+"dir": "w40ef7623"
+},
+{
+"id": "book-typescript-A1",
+"task": "pilot/book",
+"lang": "typescript",
+"round": "A",
+"rep": 1,
+"dir": "w1f5dd124"
+},
+{
+"id": "purse-python-A1",
+"task": "pilot/purse",
+"lang": "python",
+"round": "A",
+"rep": 1,
+"dir": "w45f0d779"
+},
+{
+"id": "meetings-java-B1",
+"task": "pilot/meetings",
+"lang": "java",
+"round": "B",
+"rep": 1,
+"dir": "wb77e09dd"
+},
+{
+"id": "book-go-A1",
+"task": "pilot/book",
+"lang": "go",
+"round": "A",
+"rep": 1,
+"dir": "wa3728185"
+},
+{
+"id": "purse-cpp-A1",
+"task": "pilot/purse",
+"lang": "cpp",
+"round": "A",
+"rep": 1,
+"dir": "w78666b10"
+},
+{
+"id": "book-rust-B1",
+"task": "pilot/book",
+"lang": "rust",
+"round": "B",
+"rep": 1,
+"dir": "w0e61431b"
+},
+{
+"id": "purse-go-B1",
+"task": "pilot/purse",
+"lang": "go",
+"round": "B",
+"rep": 1,
+"dir": "w6963d73b"
+},
+{
+"id": "purse-cpp-B1",
+"task": "pilot/purse",
+"lang": "cpp",
+"round": "B",
+"rep": 1,
+"dir": "w7399bdf9"
+},
+{
+"id": "meetings-rust-B1",
+"task": "pilot/meetings",
+"lang": "rust",
+"round": "B",
+"rep": 1,
+"dir": "w5e128987"
+},
+{
+"id": "book-cpp-B1",
+"task": "pilot/book",
+"lang": "cpp",
+"round": "B",
+"rep": 1,
+"dir": "w260ee67d"
+},
+{
+"id": "book-go-B1",
+"task": "pilot/book",
+"lang": "go",
+"round": "B",
+"rep": 1,
+"dir": "wae6c8dee"
+},
+{
+"id": "book-python-B1",
+"task": "pilot/book",
+"lang": "python",
+"round": "B",
+"rep": 1,
+"dir": "wf11d3f17"
+},
+{
+"id": "purse-java-B1",
+"task": "pilot/purse",
+"lang": "java",
+"round": "B",
+"rep": 1,
+"dir": "w66077e05"
+},
+{
+"id": "meetings-python-B1",
+"task": "pilot/meetings",
+"lang": "python",
+"round": "B",
+"rep": 1,
+"dir": "wfeac7458"
+},
+{
+"id": "meetings-java-A1",
+"task": "pilot/meetings",
+"lang": "java",
+"round": "A",
+"rep": 1,
+"dir": "w35dc46dd"
+},
+{
+"id": "sheet-python-A1",
+"task": "pilot/sheet",
+"lang": "python",
+"round": "A",
+"rep": 1,
+"dir": "w59ffcef8"
+},
+{
+"id": "book-java-B1",
+"task": "pilot/book",
+"lang": "java",
+"round": "B",
+"rep": 1,
+"dir": "w9420ac36"
+},
+{
+"id": "purse-go-A1",
+"task": "pilot/purse",
+"lang": "go",
+"round": "A",
+"rep": 1,
+"dir": "wd35b45f2"
+},
+{
+"id": "meetings-typescript-B1",
+"task": "pilot/meetings",
+"lang": "typescript",
+"round": "B",
+"rep": 1,
+"dir": "w6d6ed71c"
+},
+{
+"id": "sheet-go-A1",
+"task": "pilot/sheet",
+"lang": "go",
+"round": "A",
+"rep": 1,
+"dir": "w77282700"
+},
+{
+"id": "purse-rust-B1",
+"task": "pilot/purse",
+"lang": "rust",
+"round": "B",
+"rep": 1,
+"dir": "w816c0c10"
+},
+{
+"id": "sheet-cpp-B1",
+"task": "pilot/sheet",
+"lang": "cpp",
+"round": "B",
+"rep": 1,
+"dir": "wff970978"
+},
+{
+"id": "meetings-cpp-A1",
+"task": "pilot/meetings",
+"lang": "cpp",
+"round": "A",
+"rep": 1,
+"dir": "wf96061a0"
+},
+{
+"id": "purse-typescript-A1",
+"task": "pilot/purse",
+"lang": "typescript",
+"round": "A",
+"rep": 1,
+"dir": "wf704aa05"
+},
+{
+"id": "sheet-cpp-A1",
+"task": "pilot/sheet",
+"lang": "cpp",
+"round": "A",
+"rep": 1,
+"dir": "w2d1ba0de"
+},
+{
+"id": "sheet-python-B1",
+"task": "pilot/sheet",
+"lang": "python",
+"round": "B",
+"rep": 1,
+"dir": "wec9c7e08"
+},
+{
+"id": "sheet-typescript-A1",
+"task": "pilot/sheet",
+"lang": "typescript",
+"round": "A",
+"rep": 1,
+"dir": "w777075f9"
+},
+{
+"id": "purse-typescript-B1",
+"task": "pilot/purse",
+"lang": "typescript",
+"round": "B",
+"rep": 1,
+"dir": "w4d6aac93"
+},
+{
+"id": "book-java-A1",
+"task": "pilot/book",
+"lang": "java",
+"round": "A",
+"rep": 1,
+"dir": "w5a9fb2f8"
+},
+{
+"id": "meetings-rust-A1",
+"task": "pilot/meetings",
+"lang": "rust",
+"round": "A",
+"rep": 1,
+"dir": "w4d6585a8"
+},
+{
+"id": "purse-python-B1",
+"task": "pilot/purse",
+"lang": "python",
+"round": "B",
+"rep": 1,
+"dir": "w4faf6d16"
+},
+{
+"id": "sheet-rust-A1",
+"task": "pilot/sheet",
+"lang": "rust",
+"round": "A",
+"rep": 1,
+"dir": "w5c6c4d52"
+},
+{
+"id": "book-typescript-B1",
+"task": "pilot/book",
+"lang": "typescript",
+"round": "B",
+"rep": 1,
+"dir": "w6cd24cbb"
+},
+{
+"id": "purse-rust-A1",
+"task": "pilot/purse",
+"lang": "rust",
+"round": "A",
+"rep": 1,
+"dir": "w59e92b92"
+},
+{
+"id": "book-python-A1",
+"task": "pilot/book",
+"lang": "python",
+"round": "A",
+"rep": 1,
+"dir": "w6b33642c"
+}
+]

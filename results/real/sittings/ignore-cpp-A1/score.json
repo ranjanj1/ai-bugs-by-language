@@ -1,0 +1,8 @@
+{
+ "task": "ignore",
+ "lang": "cpp",
+ "tests": {},
+ "build_rc": 1,
+ "build_msg": "main.cpp:364:5: error: no template named 'unordered_map'; did you mean 'std::unordered_map'?\n  364 |     unordered_map<string, Res> memo;  // decisions of folder prefixes, keyed by \"a/b/\"\n      |     ^~~~~~~~~~~~~\n      |     std::unordered_map\n/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/unordered_map:952:7: note: 'std::unordered_map' declared here\n  952 | class unordered_map {\n      |       ^\n1 error generated.\n",
+ "verdict": "no_compile"
+}

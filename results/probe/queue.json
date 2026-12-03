@@ -1,0 +1,1 @@
+[{"id": "probe-purse-go-A1", "task": "pilot/purse", "lang": "go", "round": "A", "rep": 1, "dir": "wd35b45f2"}, {"id": "probe-purse-rust-B1", "task": "pilot/purse", "lang": "rust", "round": "B", "rep": 1, "dir": "w816c0c10"}]

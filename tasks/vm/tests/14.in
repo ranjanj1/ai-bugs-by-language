@@ -1,0 +1,4 @@
+push #7
+pop sp
+out sp
+pop r1

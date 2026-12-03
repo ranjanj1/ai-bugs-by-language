@@ -1,0 +1,45 @@
+.input 4294967295, -1, -1, 1, 1, 77
+d: .word 1, -2, 0x12345678, d, e, 0x80000000
+.byte 1,2,3
+e: .text "ab\n"
+L0: mov r2, r4
+L1: not r4
+L2: jnc L9
+L3: udiv r5, r3
+L4: udiv r1, #-1
+L5: jnz L12
+L6: trap L8
+L7: ror r1, r5
+L8: call L12
+L9: ldb r2, [d+6]
+L10: mov r3, r0
+L11: mov r1, #1
+L12: mov r0, r6
+L13: not r0
+L14: sbc r1, r4
+L15: jz L19
+L16: ldbs r0, [sp-1]
+L17: rem r1, r4
+L18: sar r4, #-1
+L19: sar r5, #1
+L20: ldb r1, [d+1]
+L21: ld r6, [4090]
+L22: jgt L28
+L23: mulh r6, r4
+L24: ldb r1, [4090]
+L25: jc L32
+L26: mulh r1, r3
+L27: sbc r2, #1
+L28: trap L35
+L29: call L36
+L30: pop r2
+L31: jle L33
+L32: st r5, [r1]
+L33: outx r2
+L34: div r5, r2
+L35: sub r6, r1
+L36: jc L37
+L37: sub r3, r6
+L38: jnc L39
+L39: ror r1, r3
+halt

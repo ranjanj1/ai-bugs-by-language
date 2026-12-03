@@ -1,0 +1,143 @@
+UNIT min = 60 s
+UNIT h = 60 min
+UNIT day = 24h
+PREFIX k = 1000
+PREFIX M = 1e6
+PREFIX m = 1/1000
+PREFIX mi = 2
+PREFIX d = 0.1
+PREFIX da = 10
+UNIT N = kg m / s^2
+UNIT J = N m
+UNIT W = J per s
+UNIT g = kg/1000
+UNIT ft = 0.3048 m
+UNIT inch = ft/12
+UNIT yd = 3 ft
+UNIT ys = 2 s
+UNIT n = 1e-9
+UNIT bits = 3 bit
+UNIT zero = 0 m
+SHOW 5 km per 2 h
+SHOW 3 m^2
+SHOW 3m 4
+SHOW 3 (4 m)
+SHOW 3 m 4 s
+SHOW m s^-1
+SHOW 1/2 m
+SHOW 1/2m
+SHOW 6 / 2 m s
+SHOW 6 / 2 * m
+SHOW -2^2
+SHOW 2^-2
+SHOW (-2)^2
+SHOW -2 m^2
+SHOW 2^(1/2)
+SHOW 4^(1/2)
+SHOW 8^(2/3)
+SHOW (-8)^(1/3)
+SHOW (-8)^(2/3)
+SHOW (-4)^(1/2)
+SHOW (-8)^(2/6)
+SHOW 4^(2/4)
+SHOW 16^(-3/4)
+SHOW 0^0
+SHOW 0^-1
+SHOW 0^(1/2)
+SHOW 0^(-1/2)
+SHOW 0^(0/5)
+SHOW m^(1/2)
+SHOW (4 m)^(1/2)
+SHOW sqrt(2)
+SHOW sqrt(9 m^2 s^-4)
+SHOW sqrt(m)
+SHOW abs(-3 m)
+SHOW abs -3
+SHOW sqrt 4
+SHOW 1/0
+SHOW 1/(m-m)
+SHOW 5 / zero
+SHOW m + s
+SHOW m + 1
+SHOW (1 m)^60
+SHOW 1^(1/0)
+SHOW 2^1.5
+SHOW 2^(1.5/2)
+SHOW 2^x
+SHOW 2^
+SHOW 2 ^ - 3
+SHOW 2 ^ (-3/1)
+SHOW 2^(3)
+SHOW 2^(3/-1)
+SHOW 2^+2
+SHOW 2^2^2
+SHOW 5km
+SHOW 5e3m
+SHOW 5e m
+SHOW 5em
+SHOW 5e+
+SHOW 1e-3 km
+SHOW 1.5e2
+SHOW 1.
+SHOW .5
+SHOW 1e400
+SHOW 1e-400
+SHOW 1 - - 1
+SHOW 1 + + 1
+SHOW 1 * - 2
+SHOW 2 per 4
+SHOW 2 per
+SHOW per 2
+SHOW ()
+
+SHOW (
+SHOW 3)
+SHOW 3 $
+SHOW $x
+SHOW $x $y
+SHOW m m
+SHOW mm
+SHOW mmm
+SHOW kkm
+SHOW dam
+SHOW dm
+SHOW daN
+SHOW dag
+SHOW Mis
+SHOW mins
+SHOW hs
+SHOW ms
+SHOW mss
+SHOW ss
+SHOW s
+SHOW yds
+SHOW days
+SHOW inchs
+SHOW inches
+SHOW kmins
+SHOW minn
+SHOW mi
+SHOW mibit
+SHOW bits
+SHOW kbits
+SHOW n
+SHOW nn
+SHOW kn
+SHOW zzz
+SHOW IN
+SHOW 3 IN
+SHOW 3 m in
+SHOW 7 m IN m,
+SHOW 7 m IN
+SHOW 7 m IN 3
+SHOW 7 m IN m s
+SHOW 7 m IN per
+SHOW 7 m IN (m)
+SHOW x + 1/0
+SHOW 1/0 + (m+s)
+SHOW (m+s) + 1/0
+SHOW sqrt(-1) + (m + s)
+SHOW sqrt(-2)
+SHOW sqrt(1/2)
+SHOW sqrt(1/4)
+SHOW sqrt(0.25)

@@ -1,0 +1,18 @@
+"""Known-good and deliberately broken programs in all six languages; the scorer must give the expected verdict for each."""
+import sys,os,tempfile,pathlib;sys.path.insert(0,os.path.dirname(__file__));import score as S
+t=pathlib.Path(tempfile.mkdtemp(dir='/private/tmp'));(t/'tests').mkdir();(t/'spec.md').write_text('')
+for i,(a,b) in enumerate([('1 2\n','3\n'),('-5 5\n','0\n'),('2147483647 1\n','2147483648\n')]): (t/f'tests/{i:02d}.in').write_text(a);(t/f'tests/{i:02d}.out').write_text(b)
+P={
+'python':dict(clean='a,b=map(int,input().split());print(a+b)',wrong='a,b=map(int,input().split());print(a+b if a!=-5 else 1)',crash='a,b=map(int,input().split());print(a//b-a//b+a+b if a!=-5 else 1/0)',slow='while True: pass',no_compile='def f(:\n  pass',crash2='x=[]\nwhile True: x.append("a"*10_000_000+str(len(x)))'),
+'typescript':dict(clean='import * as fs from "fs";const [a,b]=fs.readFileSync(0,"utf8").split(" ").map(Number) as [number,number];console.log(a+b);',wrong='import * as fs from "fs";const [a,b]=fs.readFileSync(0,"utf8").split(" ").map(Number) as [number,number];console.log((a+b)|0);',crash='throw new Error("x");',slow='for(;;){}',no_compile='const x:number="a";console.log(x);'),
+'go':dict(clean='package main\nimport "fmt"\nfunc main(){var a,b int;fmt.Scan(&a,&b);fmt.Println(a+b)}',wrong='package main\nimport "fmt"\nfunc main(){var a,b int32;fmt.Scan(&a,&b);fmt.Println(a+b)}',crash='package main\nfunc main(){var m map[int]int;m[1]=2}',slow='package main\nfunc main(){for{}}',no_compile='package main\nfunc main(){x:=1}'),
+'rust':dict(clean='use std::io;fn main(){let mut s=String::new();io::stdin().read_line(&mut s).unwrap();let v:Vec<i64>=s.split_whitespace().map(|x|x.parse().unwrap()).collect();println!("{}",v[0]+v[1]);}',wrong='use std::io;fn main(){let mut s=String::new();io::stdin().read_line(&mut s).unwrap();let v:Vec<i32>=s.split_whitespace().map(|x|x.parse().unwrap()).collect();println!("{}",v[0]+v[1]);}',crash='fn main(){let v:Vec<i32>=std::env::args().skip(9).map(|_|1).collect();println!("{}",v[0]);}',slow='fn main(){let mut x=0u64;loop{x=std::hint::black_box(x+1);if x==0{break}}}',no_compile='fn main(){let s=String::new();let t=s;println!("{}{}",s,t);}'),
+'java':dict(clean='import java.util.*;public class Main{public static void main(String[] z){Scanner s=new Scanner(System.in);System.out.println(s.nextLong()+s.nextLong());}}',wrong='import java.util.*;public class Main{public static void main(String[] z){Scanner s=new Scanner(System.in);System.out.println(s.nextInt()+s.nextInt());}}',crash='public class Main{public static void main(String[] z){int[] a=new int[0];System.out.println(a[0]);}}',slow='public class Main{public static void main(String[] z){while(true){}}}',no_compile='public class Main{public static void main(String[] z){int x="a";}}',crash2='public class Main{static int f(int n){return f(n+1)+1;}public static void main(String[] z){System.out.println(f(0));}}'),
+'cpp':dict(clean='#include <iostream>\nint main(){long long a,b;std::cin>>a>>b;std::cout<<a+b;}',wrong='#include <iostream>\nint main(){int a,b;std::cin>>a>>b;std::cout<<(int)((unsigned)a+b);}',crash='int main(){volatile int*p=nullptr;*p=1;}',slow='int main(){volatile int x=0;for(;;)x=x+1;}',no_compile='int main(){std::cout<<1;}'),
+}
+bad=0
+for l,d in P.items():
+    for k,src in d.items():
+        f=t/S.LANGS[l]['file'];f.write_text(src);r=S.score(t,l,f);ok=r['verdict']==k.rstrip('2');bad+=not ok
+        print(l,k,r['verdict'],'ok' if ok else 'BAD',r.get('build_msg','')[:200] if not ok else '')
+r=S.score(t,'go',t/'nope');print('no_file',r['verdict']);print('BAD',bad)

@@ -1,0 +1,4 @@
+KEY k,t SHOW k,count,min(w),mean(v),dev(v),sum(w)
+k,v,w,t
+
+

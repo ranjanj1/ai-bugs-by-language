@@ -1,0 +1,6 @@
+mov r7,#100
+push r7
+push #5
+ld r1,[sp+4]
+out r1
+halt

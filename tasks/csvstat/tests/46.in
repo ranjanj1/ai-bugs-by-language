@@ -1,0 +1,6 @@
+SHOW count,first(a),last(b)
+a,b
+"x
+y",2
+
+3,"4"

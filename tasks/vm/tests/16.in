@@ -1,0 +1,2 @@
+mov sp,#0
+call 0

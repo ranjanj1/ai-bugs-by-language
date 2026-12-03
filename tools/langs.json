@@ -1,0 +1,8 @@
+{
+ "python":{"name":"Python","file":"main.py","build":null,"check":"python3 -m py_compile main.py","run":"python3 main.py","versions":"Python 3.15.1"},
+ "typescript":{"name":"TypeScript","file":"main.ts","build":"tsc --strict --target es2024 --module nodenext --types node main.ts","run":"node main.js","versions":"TypeScript 7.0.2, Node.js 26.13.0 (@types/node is installed)"},
+ "go":{"name":"Go","file":"main.go","build":"go build -o main main.go","run":"./main","versions":"Go 1.27.3"},
+ "rust":{"name":"Rust","file":"main.rs","build":"rustc --edition 2024 -O -o main main.rs","run":"./main","versions":"Rust 1.99.1"},
+ "java":{"name":"Java","file":"Main.java","build":"javac Main.java","run":"java Main","versions":"Java 25.0.5"},
+ "cpp":{"name":"C++","file":"main.cpp","build":"clang++ -std=c++23 -O2 -o main main.cpp","run":"./main","versions":"Apple clang 21.0.0, C++23"}
+}

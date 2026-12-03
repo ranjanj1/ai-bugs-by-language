@@ -1,0 +1,14 @@
+11-25 10:07:06 start: 48 of 48 to run, 3 workers
+11-25 10:08:27 book-cpp-A1 81s turns 2 out 9429 $0.291 
+11-25 10:08:42 book-rust-A1 96s turns 2 out 11470 $0.344 
+11-25 10:09:06 meetings-cpp-B1 120s turns 4 out 13290 $0.416 
+11-25 10:09:36 purse-java-A1 69s turns 2 out 8330 $0.252 
+11-25 10:10:56 meetings-go-B1 79s turns 3 out 8855 $0.277 
+11-25 10:12:10 meetings-go-A1 74s turns 2 out 8666 $0.260 
+11-25 10:14:42 sheet-go-B1 336s turns 6 out 35280 $1.050 
+11-25 10:16:02 sheet-java-B1 439s turns 5 out 43268 $1.263 
+11-25 10:16:08 meetings-python-A1 87s turns 2 out 9504 $0.282 
+11-25 10:17:28 meetings-typescript-A1 80s turns 2 out 9453 $0.282 
+11-25 10:21:50 sheet-java-A1 limit; will rerun after 12:01
+11-25 10:21:56 sheet-rust-B1 limit; will rerun after 12:01
+11-25 10:22:58 sheet-typescript-B1 limit; will rerun after 12:01

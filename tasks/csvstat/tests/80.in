@@ -1,0 +1,8 @@
+KEY k SHOW k,count,filled(w),mean(v),last(t),p90(v) SORT 2
+k,v,w,t
+,3.98,1
+,93%,2,x 
+,(5),2,"q
+r"
+
+

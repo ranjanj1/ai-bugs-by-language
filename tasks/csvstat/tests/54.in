@@ -1,0 +1,5 @@
+SHOW count,filled(b),last(a)
+a,b
+1
+,
+,,

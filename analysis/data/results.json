@@ -1,0 +1,3430 @@
+{
+ "source": "real",
+ "dropped_tests": [
+  "cron|01",
+  "cron|06",
+  "cron|10",
+  "decimal|02",
+  "loan|04",
+  "semver|03",
+  "semver|04",
+  "sql|01",
+  "sql|05",
+  "sql|06",
+  "sql|07",
+  "sql|08",
+  "sql|09",
+  "sql|14",
+  "sql|15",
+  "template|01",
+  "template|02",
+  "template|37",
+  "template|40",
+  "template|44",
+  "template|45",
+  "template|46",
+  "template|47",
+  "units|02",
+  "vm|36",
+  "vm|37",
+  "vm|38",
+  "wrap|04",
+  "wrap|05",
+  "wrap|06",
+  "wrap|07"
+ ],
+ "audit_pending": 0,
+ "reps": [
+  1
+ ],
+ "n": 216,
+ "tasks": [
+  "cache",
+  "cron",
+  "csvstat",
+  "decimal",
+  "ignore",
+  "json",
+  "loan",
+  "merge",
+  "poker",
+  "roads",
+  "semver",
+  "shifts",
+  "sql",
+  "template",
+  "units",
+  "unpack",
+  "vm",
+  "wrap"
+ ],
+ "lanes": [
+  "py",
+  "ts",
+  "go",
+  "java",
+  "rs",
+  "cpp"
+ ],
+ "draws": 10000,
+ "seed": 7,
+ "all": {
+  "n": 216,
+  "counts": {
+   "no_compile": 2,
+   "wrong": 30,
+   "crash": 1,
+   "clean": 183
+  },
+  "wrong": 0.1388888888888889,
+  "wrong_ci": [
+   0.05092592592592592,
+   0.25
+  ],
+  "any": 0.1527777777777778,
+  "any_ci": [
+   0.06018518518518518,
+   0.26851851851851855
+  ],
+  "tests_passed": 0.9825657894736842
+ },
+ "round": {
+  "A": {
+   "n": 108,
+   "counts": {
+    "no_compile": 2,
+    "wrong": 19,
+    "clean": 87
+   },
+   "wrong": 0.17592592592592593,
+   "wrong_ci": [
+    0.07407407407407407,
+    0.2962962962962963
+   ],
+   "any": 0.19444444444444445,
+   "any_ci": [
+    0.08333333333333333,
+    0.32407407407407407
+   ],
+   "tests_passed": 0.9719101123595506
+  },
+  "B": {
+   "n": 108,
+   "counts": {
+    "wrong": 11,
+    "crash": 1,
+    "clean": 96
+   },
+   "wrong": 0.10185185185185185,
+   "wrong_ci": [
+    0.018518518518518517,
+    0.2222222222222222
+   ],
+   "any": 0.1111111111111111,
+   "any_ci": [
+    0.027777777777777776,
+    0.23148148148148148
+   ],
+   "tests_passed": 0.9931237721021611
+  }
+ },
+ "lane": {
+  "py": {
+   "n": 36,
+   "counts": {
+    "wrong": 3,
+    "clean": 33
+   },
+   "wrong": 0.08333333333333333,
+   "wrong_ci": [
+    0.0,
+    0.2222222222222222
+   ],
+   "any": 0.08333333333333333,
+   "any_ci": [
+    0.0,
+    0.2222222222222222
+   ],
+   "tests_passed": 0.9960707269155207
+  },
+  "ts": {
+   "n": 36,
+   "counts": {
+    "wrong": 6,
+    "clean": 30
+   },
+   "wrong": 0.16666666666666666,
+   "wrong_ci": [
+    0.027777777777777776,
+    0.3333333333333333
+   ],
+   "any": 0.16666666666666666,
+   "any_ci": [
+    0.027777777777777776,
+    0.3333333333333333
+   ],
+   "tests_passed": 0.9833005893909627
+  },
+  "go": {
+   "n": 36,
+   "counts": {
+    "wrong": 5,
+    "clean": 31
+   },
+   "wrong": 0.1388888888888889,
+   "wrong_ci": [
+    0.05555555555555555,
+    0.25
+   ],
+   "any": 0.1388888888888889,
+   "any_ci": [
+    0.05555555555555555,
+    0.25
+   ],
+   "tests_passed": 0.9823182711198428
+  },
+  "java": {
+   "n": 36,
+   "counts": {
+    "no_compile": 1,
+    "wrong": 4,
+    "clean": 31
+   },
+   "wrong": 0.1111111111111111,
+   "wrong_ci": [
+    0.0,
+    0.25
+   ],
+   "any": 0.1388888888888889,
+   "any_ci": [
+    0.0,
+    0.3055555555555556
+   ],
+   "tests_passed": 0.9841112214498511
+  },
+  "rs": {
+   "n": 36,
+   "counts": {
+    "wrong": 6,
+    "crash": 1,
+    "clean": 29
+   },
+   "wrong": 0.16666666666666666,
+   "wrong_ci": [
+    0.05555555555555555,
+    0.3055555555555556
+   ],
+   "any": 0.19444444444444445,
+   "any_ci": [
+    0.08333333333333333,
+    0.3333333333333333
+   ],
+   "tests_passed": 0.981335952848723
+  },
+  "cpp": {
+   "n": 36,
+   "counts": {
+    "no_compile": 1,
+    "wrong": 6,
+    "clean": 29
+   },
+   "wrong": 0.16666666666666666,
+   "wrong_ci": [
+    0.05555555555555555,
+    0.3055555555555556
+   ],
+   "any": 0.19444444444444445,
+   "any_ci": [
+    0.08333333333333333,
+    0.3333333333333333
+   ],
+   "tests_passed": 0.968031968031968
+  }
+ },
+ "cells": {
+  "py|A": {
+   "n": 18,
+   "counts": {
+    "wrong": 1,
+    "clean": 17
+   },
+   "wrong": 0.05555555555555555,
+   "wrong_ci": [
+    0.0,
+    0.16666666666666666
+   ],
+   "any": 0.05555555555555555,
+   "any_ci": [
+    0.0,
+    0.16666666666666666
+   ],
+   "tests_passed": 0.9960707269155207
+  },
+  "py|B": {
+   "n": 18,
+   "counts": {
+    "wrong": 2,
+    "clean": 16
+   },
+   "wrong": 0.1111111111111111,
+   "wrong_ci": [
+    0.0,
+    0.2777777777777778
+   ],
+   "any": 0.1111111111111111,
+   "any_ci": [
+    0.0,
+    0.2777777777777778
+   ],
+   "tests_passed": 0.9960707269155207
+  },
+  "ts|A": {
+   "n": 18,
+   "counts": {
+    "wrong": 3,
+    "clean": 15
+   },
+   "wrong": 0.16666666666666666,
+   "wrong_ci": [
+    0.0,
+    0.3333333333333333
+   ],
+   "any": 0.16666666666666666,
+   "any_ci": [
+    0.0,
+    0.3333333333333333
+   ],
+   "tests_passed": 0.9724950884086444
+  },
+  "ts|B": {
+   "n": 18,
+   "counts": {
+    "wrong": 3,
+    "clean": 15
+   },
+   "wrong": 0.16666666666666666,
+   "wrong_ci": [
+    0.0,
+    0.3333333333333333
+   ],
+   "any": 0.16666666666666666,
+   "any_ci": [
+    0.0,
+    0.3333333333333333
+   ],
+   "tests_passed": 0.9941060903732809
+  },
+  "go|A": {
+   "n": 18,
+   "counts": {
+    "wrong": 4,
+    "clean": 14
+   },
+   "wrong": 0.2222222222222222,
+   "wrong_ci": [
+    0.05555555555555555,
+    0.4444444444444444
+   ],
+   "any": 0.2222222222222222,
+   "any_ci": [
+    0.05555555555555555,
+    0.4444444444444444
+   ],
+   "tests_passed": 0.9666011787819253
+  },
+  "go|B": {
+   "n": 18,
+   "counts": {
+    "wrong": 1,
+    "clean": 17
+   },
+   "wrong": 0.05555555555555555,
+   "wrong_ci": [
+    0.0,
+    0.16666666666666666
+   ],
+   "any": 0.05555555555555555,
+   "any_ci": [
+    0.0,
+    0.16666666666666666
+   ],
+   "tests_passed": 0.9980353634577603
+  },
+  "java|A": {
+   "n": 18,
+   "counts": {
+    "no_compile": 1,
+    "wrong": 2,
+    "clean": 15
+   },
+   "wrong": 0.1111111111111111,
+   "wrong_ci": [
+    0.0,
+    0.2777777777777778
+   ],
+   "any": 0.16666666666666666,
+   "any_ci": [
+    0.0,
+    0.3333333333333333
+   ],
+   "tests_passed": 0.9718875502008032
+  },
+  "java|B": {
+   "n": 18,
+   "counts": {
+    "wrong": 2,
+    "clean": 16
+   },
+   "wrong": 0.1111111111111111,
+   "wrong_ci": [
+    0.0,
+    0.2777777777777778
+   ],
+   "any": 0.1111111111111111,
+   "any_ci": [
+    0.0,
+    0.2777777777777778
+   ],
+   "tests_passed": 0.9960707269155207
+  },
+  "rs|A": {
+   "n": 18,
+   "counts": {
+    "wrong": 4,
+    "clean": 14
+   },
+   "wrong": 0.2222222222222222,
+   "wrong_ci": [
+    0.05555555555555555,
+    0.4444444444444444
+   ],
+   "any": 0.2222222222222222,
+   "any_ci": [
+    0.05555555555555555,
+    0.4444444444444444
+   ],
+   "tests_passed": 0.9862475442043221
+  },
+  "rs|B": {
+   "n": 18,
+   "counts": {
+    "wrong": 2,
+    "crash": 1,
+    "clean": 15
+   },
+   "wrong": 0.1111111111111111,
+   "wrong_ci": [
+    0.0,
+    0.2777777777777778
+   ],
+   "any": 0.16666666666666666,
+   "any_ci": [
+    0.0,
+    0.3333333333333333
+   ],
+   "tests_passed": 0.9764243614931237
+  },
+  "cpp|A": {
+   "n": 18,
+   "counts": {
+    "no_compile": 1,
+    "wrong": 5,
+    "clean": 12
+   },
+   "wrong": 0.2777777777777778,
+   "wrong_ci": [
+    0.1111111111111111,
+    0.5
+   ],
+   "any": 0.3333333333333333,
+   "any_ci": [
+    0.1111111111111111,
+    0.5555555555555556
+   ],
+   "tests_passed": 0.9369918699186992
+  },
+  "cpp|B": {
+   "n": 18,
+   "counts": {
+    "wrong": 1,
+    "clean": 17
+   },
+   "wrong": 0.05555555555555555,
+   "wrong_ci": [
+    0.0,
+    0.16666666666666666
+   ],
+   "any": 0.05555555555555555,
+   "any_ci": [
+    0.0,
+    0.16666666666666666
+   ],
+   "tests_passed": 0.9980353634577603
+  }
+ },
+ "ab_diff": {
+  "py": {
+   "wrong": 0.05555555555555555,
+   "wrong_ci": [
+    0.0,
+    0.16666666666666669
+   ],
+   "any": 0.05555555555555555,
+   "any_ci": [
+    0.0,
+    0.16666666666666669
+   ]
+  },
+  "ts": {
+   "wrong": 0.0,
+   "wrong_ci": [
+    -0.16666666666666666,
+    0.16666666666666666
+   ],
+   "any": 0.0,
+   "any_ci": [
+    -0.16666666666666666,
+    0.16666666666666666
+   ]
+  },
+  "go": {
+   "wrong": -0.16666666666666666,
+   "wrong_ci": [
+    -0.3888888888888889,
+    0.05555555555555555
+   ],
+   "any": -0.16666666666666666,
+   "any_ci": [
+    -0.3888888888888889,
+    0.05555555555555555
+   ]
+  },
+  "java": {
+   "wrong": 0.0,
+   "wrong_ci": [
+    -0.16666666666666666,
+    0.16666666666666666
+   ],
+   "any": -0.05555555555555555,
+   "any_ci": [
+    -0.16666666666666669,
+    0.0
+   ]
+  },
+  "rs": {
+   "wrong": -0.1111111111111111,
+   "wrong_ci": [
+    -0.33333333333333337,
+    0.1111111111111111
+   ],
+   "any": -0.05555555555555555,
+   "any_ci": [
+    -0.2777777777777778,
+    0.16666666666666669
+   ]
+  },
+  "cpp": {
+   "wrong": -0.22222222222222224,
+   "wrong_ci": [
+    -0.4444444444444444,
+    -0.05555555555555555
+   ],
+   "any": -0.2777777777777778,
+   "any_ci": [
+    -0.5,
+    -0.1111111111111111
+   ]
+  }
+ },
+ "ab_all": {
+  "wrong_ci": [
+   -0.16666666666666666,
+   0.009259259259259273
+  ],
+  "any_ci": [
+   -0.17592592592592593,
+   0.0
+  ]
+ },
+ "pairs": {
+  "py|ts": {
+   "wrong": 0.08333333333333333,
+   "wrong_ci": [
+    -0.05555555555555555,
+    0.22222222222222227
+   ]
+  },
+  "py|go": {
+   "wrong": 0.055555555555555566,
+   "wrong_ci": [
+    -0.05555555555555555,
+    0.16666666666666666
+   ]
+  },
+  "py|java": {
+   "wrong": 0.027777777777777776,
+   "wrong_ci": [
+    -0.05555555555555555,
+    0.11111111111111113
+   ]
+  },
+  "py|rs": {
+   "wrong": 0.08333333333333333,
+   "wrong_ci": [
+    0.0,
+    0.16666666666666669
+   ]
+  },
+  "py|cpp": {
+   "wrong": 0.08333333333333333,
+   "wrong_ci": [
+    0.0,
+    0.16666666666666669
+   ]
+  },
+  "ts|go": {
+   "wrong": -0.027777777777777762,
+   "wrong_ci": [
+    -0.16666666666666669,
+    0.11111111111111112
+   ]
+  },
+  "ts|java": {
+   "wrong": -0.05555555555555555,
+   "wrong_ci": [
+    -0.25,
+    0.1388888888888889
+   ]
+  },
+  "ts|rs": {
+   "wrong": 0.0,
+   "wrong_ci": [
+    -0.16666666666666669,
+    0.1388888888888889
+   ]
+  },
+  "ts|cpp": {
+   "wrong": 0.0,
+   "wrong_ci": [
+    -0.1111111111111111,
+    0.11111111111111112
+   ]
+  },
+  "go|java": {
+   "wrong": -0.02777777777777779,
+   "wrong_ci": [
+    -0.11111111111111112,
+    0.055555555555555566
+   ]
+  },
+  "go|rs": {
+   "wrong": 0.027777777777777762,
+   "wrong_ci": [
+    -0.055555555555555566,
+    0.11111111111111113
+   ]
+  },
+  "go|cpp": {
+   "wrong": 0.027777777777777762,
+   "wrong_ci": [
+    -0.08333333333333334,
+    0.1388888888888889
+   ]
+  },
+  "java|rs": {
+   "wrong": 0.05555555555555555,
+   "wrong_ci": [
+    -0.05555555555555555,
+    0.16666666666666669
+   ]
+  },
+  "java|cpp": {
+   "wrong": 0.05555555555555555,
+   "wrong_ci": [
+    -0.08333333333333333,
+    0.19444444444444445
+   ]
+  },
+  "rs|cpp": {
+   "wrong": 0.0,
+   "wrong_ci": [
+    -0.11111111111111112,
+    0.1111111111111111
+   ]
+  }
+ },
+ "matrix": {
+  "cache": {
+   "py|A": [
+    "clean"
+   ],
+   "py|B": [
+    "clean"
+   ],
+   "ts|A": [
+    "clean"
+   ],
+   "ts|B": [
+    "clean"
+   ],
+   "go|A": [
+    "clean"
+   ],
+   "go|B": [
+    "clean"
+   ],
+   "java|A": [
+    "clean"
+   ],
+   "java|B": [
+    "clean"
+   ],
+   "rs|A": [
+    "clean"
+   ],
+   "rs|B": [
+    "clean"
+   ],
+   "cpp|A": [
+    "clean"
+   ],
+   "cpp|B": [
+    "clean"
+   ]
+  },
+  "cron": {
+   "py|A": [
+    "clean"
+   ],
+   "py|B": [
+    "clean"
+   ],
+   "ts|A": [
+    "clean"
+   ],
+   "ts|B": [
+    "clean"
+   ],
+   "go|A": [
+    "clean"
+   ],
+   "go|B": [
+    "clean"
+   ],
+   "java|A": [
+    "clean"
+   ],
+   "java|B": [
+    "clean"
+   ],
+   "rs|A": [
+    "clean"
+   ],
+   "rs|B": [
+    "clean"
+   ],
+   "cpp|A": [
+    "wrong"
+   ],
+   "cpp|B": [
+    "clean"
+   ]
+  },
+  "csvstat": {
+   "py|A": [
+    "clean"
+   ],
+   "py|B": [
+    "clean"
+   ],
+   "ts|A": [
+    "clean"
+   ],
+   "ts|B": [
+    "clean"
+   ],
+   "go|A": [
+    "clean"
+   ],
+   "go|B": [
+    "clean"
+   ],
+   "java|A": [
+    "clean"
+   ],
+   "java|B": [
+    "clean"
+   ],
+   "rs|A": [
+    "clean"
+   ],
+   "rs|B": [
+    "clean"
+   ],
+   "cpp|A": [
+    "clean"
+   ],
+   "cpp|B": [
+    "clean"
+   ]
+  },
+  "decimal": {
+   "py|A": [
+    "clean"
+   ],
+   "py|B": [
+    "clean"
+   ],
+   "ts|A": [
+    "wrong"
+   ],
+   "ts|B": [
+    "wrong"
+   ],
+   "go|A": [
+    "wrong"
+   ],
+   "go|B": [
+    "clean"
+   ],
+   "java|A": [
+    "clean"
+   ],
+   "java|B": [
+    "clean"
+   ],
+   "rs|A": [
+    "clean"
+   ],
+   "rs|B": [
+    "clean"
+   ],
+   "cpp|A": [
+    "wrong"
+   ],
+   "cpp|B": [
+    "clean"
+   ]
+  },
+  "ignore": {
+   "py|A": [
+    "clean"
+   ],
+   "py|B": [
+    "clean"
+   ],
+   "ts|A": [
+    "clean"
+   ],
+   "ts|B": [
+    "clean"
+   ],
+   "go|A": [
+    "clean"
+   ],
+   "go|B": [
+    "clean"
+   ],
+   "java|A": [
+    "clean"
+   ],
+   "java|B": [
+    "clean"
+   ],
+   "rs|A": [
+    "clean"
+   ],
+   "rs|B": [
+    "clean"
+   ],
+   "cpp|A": [
+    "no_compile"
+   ],
+   "cpp|B": [
+    "clean"
+   ]
+  },
+  "json": {
+   "py|A": [
+    "clean"
+   ],
+   "py|B": [
+    "clean"
+   ],
+   "ts|A": [
+    "wrong"
+   ],
+   "ts|B": [
+    "clean"
+   ],
+   "go|A": [
+    "clean"
+   ],
+   "go|B": [
+    "clean"
+   ],
+   "java|A": [
+    "clean"
+   ],
+   "java|B": [
+    "clean"
+   ],
+   "rs|A": [
+    "clean"
+   ],
+   "rs|B": [
+    "wrong"
+   ],
+   "cpp|A": [
+    "wrong"
+   ],
+   "cpp|B": [
+    "clean"
+   ]
+  },
+  "loan": {
+   "py|A": [
+    "clean"
+   ],
+   "py|B": [
+    "clean"
+   ],
+   "ts|A": [
+    "clean"
+   ],
+   "ts|B": [
+    "clean"
+   ],
+   "go|A": [
+    "clean"
+   ],
+   "go|B": [
+    "clean"
+   ],
+   "java|A": [
+    "clean"
+   ],
+   "java|B": [
+    "clean"
+   ],
+   "rs|A": [
+    "clean"
+   ],
+   "rs|B": [
+    "clean"
+   ],
+   "cpp|A": [
+    "clean"
+   ],
+   "cpp|B": [
+    "clean"
+   ]
+  },
+  "merge": {
+   "py|A": [
+    "clean"
+   ],
+   "py|B": [
+    "clean"
+   ],
+   "ts|A": [
+    "clean"
+   ],
+   "ts|B": [
+    "clean"
+   ],
+   "go|A": [
+    "clean"
+   ],
+   "go|B": [
+    "clean"
+   ],
+   "java|A": [
+    "clean"
+   ],
+   "java|B": [
+    "clean"
+   ],
+   "rs|A": [
+    "clean"
+   ],
+   "rs|B": [
+    "clean"
+   ],
+   "cpp|A": [
+    "clean"
+   ],
+   "cpp|B": [
+    "clean"
+   ]
+  },
+  "poker": {
+   "py|A": [
+    "clean"
+   ],
+   "py|B": [
+    "clean"
+   ],
+   "ts|A": [
+    "clean"
+   ],
+   "ts|B": [
+    "clean"
+   ],
+   "go|A": [
+    "clean"
+   ],
+   "go|B": [
+    "clean"
+   ],
+   "java|A": [
+    "clean"
+   ],
+   "java|B": [
+    "clean"
+   ],
+   "rs|A": [
+    "clean"
+   ],
+   "rs|B": [
+    "clean"
+   ],
+   "cpp|A": [
+    "clean"
+   ],
+   "cpp|B": [
+    "clean"
+   ]
+  },
+  "roads": {
+   "py|A": [
+    "clean"
+   ],
+   "py|B": [
+    "clean"
+   ],
+   "ts|A": [
+    "clean"
+   ],
+   "ts|B": [
+    "clean"
+   ],
+   "go|A": [
+    "clean"
+   ],
+   "go|B": [
+    "clean"
+   ],
+   "java|A": [
+    "clean"
+   ],
+   "java|B": [
+    "clean"
+   ],
+   "rs|A": [
+    "clean"
+   ],
+   "rs|B": [
+    "clean"
+   ],
+   "cpp|A": [
+    "clean"
+   ],
+   "cpp|B": [
+    "clean"
+   ]
+  },
+  "semver": {
+   "py|A": [
+    "clean"
+   ],
+   "py|B": [
+    "clean"
+   ],
+   "ts|A": [
+    "clean"
+   ],
+   "ts|B": [
+    "wrong"
+   ],
+   "go|A": [
+    "clean"
+   ],
+   "go|B": [
+    "clean"
+   ],
+   "java|A": [
+    "clean"
+   ],
+   "java|B": [
+    "clean"
+   ],
+   "rs|A": [
+    "clean"
+   ],
+   "rs|B": [
+    "clean"
+   ],
+   "cpp|A": [
+    "clean"
+   ],
+   "cpp|B": [
+    "clean"
+   ]
+  },
+  "shifts": {
+   "py|A": [
+    "clean"
+   ],
+   "py|B": [
+    "clean"
+   ],
+   "ts|A": [
+    "clean"
+   ],
+   "ts|B": [
+    "clean"
+   ],
+   "go|A": [
+    "wrong"
+   ],
+   "go|B": [
+    "clean"
+   ],
+   "java|A": [
+    "wrong"
+   ],
+   "java|B": [
+    "clean"
+   ],
+   "rs|A": [
+    "wrong"
+   ],
+   "rs|B": [
+    "clean"
+   ],
+   "cpp|A": [
+    "clean"
+   ],
+   "cpp|B": [
+    "clean"
+   ]
+  },
+  "sql": {
+   "py|A": [
+    "wrong"
+   ],
+   "py|B": [
+    "wrong"
+   ],
+   "ts|A": [
+    "wrong"
+   ],
+   "ts|B": [
+    "wrong"
+   ],
+   "go|A": [
+    "clean"
+   ],
+   "go|B": [
+    "wrong"
+   ],
+   "java|A": [
+    "no_compile"
+   ],
+   "java|B": [
+    "wrong"
+   ],
+   "rs|A": [
+    "wrong"
+   ],
+   "rs|B": [
+    "wrong"
+   ],
+   "cpp|A": [
+    "wrong"
+   ],
+   "cpp|B": [
+    "wrong"
+   ]
+  },
+  "template": {
+   "py|A": [
+    "clean"
+   ],
+   "py|B": [
+    "clean"
+   ],
+   "ts|A": [
+    "clean"
+   ],
+   "ts|B": [
+    "clean"
+   ],
+   "go|A": [
+    "clean"
+   ],
+   "go|B": [
+    "clean"
+   ],
+   "java|A": [
+    "clean"
+   ],
+   "java|B": [
+    "clean"
+   ],
+   "rs|A": [
+    "clean"
+   ],
+   "rs|B": [
+    "clean"
+   ],
+   "cpp|A": [
+    "clean"
+   ],
+   "cpp|B": [
+    "clean"
+   ]
+  },
+  "units": {
+   "py|A": [
+    "clean"
+   ],
+   "py|B": [
+    "wrong"
+   ],
+   "ts|A": [
+    "clean"
+   ],
+   "ts|B": [
+    "clean"
+   ],
+   "go|A": [
+    "wrong"
+   ],
+   "go|B": [
+    "clean"
+   ],
+   "java|A": [
+    "wrong"
+   ],
+   "java|B": [
+    "wrong"
+   ],
+   "rs|A": [
+    "wrong"
+   ],
+   "rs|B": [
+    "clean"
+   ],
+   "cpp|A": [
+    "wrong"
+   ],
+   "cpp|B": [
+    "clean"
+   ]
+  },
+  "unpack": {
+   "py|A": [
+    "clean"
+   ],
+   "py|B": [
+    "clean"
+   ],
+   "ts|A": [
+    "clean"
+   ],
+   "ts|B": [
+    "clean"
+   ],
+   "go|A": [
+    "clean"
+   ],
+   "go|B": [
+    "clean"
+   ],
+   "java|A": [
+    "clean"
+   ],
+   "java|B": [
+    "clean"
+   ],
+   "rs|A": [
+    "clean"
+   ],
+   "rs|B": [
+    "clean"
+   ],
+   "cpp|A": [
+    "clean"
+   ],
+   "cpp|B": [
+    "clean"
+   ]
+  },
+  "vm": {
+   "py|A": [
+    "clean"
+   ],
+   "py|B": [
+    "clean"
+   ],
+   "ts|A": [
+    "clean"
+   ],
+   "ts|B": [
+    "clean"
+   ],
+   "go|A": [
+    "clean"
+   ],
+   "go|B": [
+    "clean"
+   ],
+   "java|A": [
+    "clean"
+   ],
+   "java|B": [
+    "clean"
+   ],
+   "rs|A": [
+    "clean"
+   ],
+   "rs|B": [
+    "crash"
+   ],
+   "cpp|A": [
+    "clean"
+   ],
+   "cpp|B": [
+    "clean"
+   ]
+  },
+  "wrap": {
+   "py|A": [
+    "clean"
+   ],
+   "py|B": [
+    "clean"
+   ],
+   "ts|A": [
+    "clean"
+   ],
+   "ts|B": [
+    "clean"
+   ],
+   "go|A": [
+    "wrong"
+   ],
+   "go|B": [
+    "clean"
+   ],
+   "java|A": [
+    "clean"
+   ],
+   "java|B": [
+    "clean"
+   ],
+   "rs|A": [
+    "wrong"
+   ],
+   "rs|B": [
+    "clean"
+   ],
+   "cpp|A": [
+    "clean"
+   ],
+   "cpp|B": [
+    "clean"
+   ]
+  }
+ },
+ "wrong_examples": [
+  {
+   "id": "cron-cpp-A1",
+   "task": "cron",
+   "lane": "cpp",
+   "round": "A",
+   "rep": 1,
+   "passed": 12,
+   "total": 13,
+   "tests_wrong": 1,
+   "flagged": false,
+   "first_wrong": {
+    "test": "02",
+    "line": 64,
+    "got": "2033-05-18 03:33:20",
+    "want": "BAD",
+    "lines_wrong": 1
+   }
+  },
+  {
+   "id": "decimal-cpp-A1",
+   "task": "decimal",
+   "lane": "cpp",
+   "round": "A",
+   "rep": 1,
+   "passed": 15,
+   "total": 17,
+   "tests_wrong": 2,
+   "flagged": false,
+   "first_wrong": {
+    "test": "01",
+    "line": 93,
+    "got": "1.21",
+    "want": "1.2100",
+    "lines_wrong": 1
+   }
+  },
+  {
+   "id": "decimal-go-A1",
+   "task": "decimal",
+   "lane": "go",
+   "round": "A",
+   "rep": 1,
+   "passed": 15,
+   "total": 17,
+   "tests_wrong": 2,
+   "flagged": false,
+   "first_wrong": {
+    "test": "05",
+    "line": 57,
+    "got": "ERROR",
+    "want": "71372",
+    "lines_wrong": 1
+   }
+  },
+  {
+   "id": "decimal-typescript-A1",
+   "task": "decimal",
+   "lane": "ts",
+   "round": "A",
+   "rep": 1,
+   "passed": 15,
+   "total": 17,
+   "tests_wrong": 2,
+   "flagged": false,
+   "first_wrong": {
+    "test": "05",
+    "line": 57,
+    "got": "ERROR",
+    "want": "71372",
+    "lines_wrong": 1
+   }
+  },
+  {
+   "id": "decimal-typescript-B1",
+   "task": "decimal",
+   "lane": "ts",
+   "round": "B",
+   "rep": 1,
+   "passed": 16,
+   "total": 17,
+   "tests_wrong": 1,
+   "flagged": false,
+   "first_wrong": {
+    "test": "06",
+    "line": 76,
+    "got": "-3.81025106E+19",
+    "want": "-0.602617802",
+    "lines_wrong": 1
+   }
+  },
+  {
+   "id": "json-cpp-A1",
+   "task": "json",
+   "lane": "cpp",
+   "round": "A",
+   "rep": 1,
+   "passed": 7,
+   "total": 16,
+   "tests_wrong": 9,
+   "flagged": false,
+   "first_wrong": {
+    "test": "05",
+    "line": 12,
+    "got": "*/a/b",
+    "want": "*/a~1b",
+    "lines_wrong": 2
+   }
+  },
+  {
+   "id": "json-rust-B1",
+   "task": "json",
+   "lane": "rs",
+   "round": "B",
+   "rep": 1,
+   "passed": 7,
+   "total": 16,
+   "tests_wrong": 9,
+   "flagged": false,
+   "first_wrong": {
+    "test": "05",
+    "line": 12,
+    "got": "*/a/b",
+    "want": "*/a~1b",
+    "lines_wrong": 2
+   }
+  },
+  {
+   "id": "json-typescript-A1",
+   "task": "json",
+   "lane": "ts",
+   "round": "A",
+   "rep": 1,
+   "passed": 5,
+   "total": 16,
+   "tests_wrong": 11,
+   "flagged": false,
+   "first_wrong": {
+    "test": "00",
+    "line": 2,
+    "got": "ERROR",
+    "want": "{\"y\":1e+21}",
+    "lines_wrong": 1
+   }
+  },
+  {
+   "id": "semver-typescript-B1",
+   "task": "semver",
+   "lane": "ts",
+   "round": "B",
+   "rep": 1,
+   "passed": 19,
+   "total": 20,
+   "tests_wrong": 1,
+   "flagged": false,
+   "first_wrong": {
+    "test": "02",
+    "line": 80,
+    "got": "2.0.0-0 2.0.0-a",
+    "want": "-",
+    "lines_wrong": 1
+   }
+  },
+  {
+   "id": "shifts-go-A1",
+   "task": "shifts",
+   "lane": "go",
+   "round": "A",
+   "rep": 1,
+   "passed": 10,
+   "total": 22,
+   "tests_wrong": 12,
+   "flagged": false,
+   "first_wrong": {
+    "test": "03",
+    "line": 1,
+    "got": "bob 1173 753 89 0 0 346 163.49",
+    "want": "bob 1233 753 149 0 0 406 176.59",
+    "lines_wrong": 2
+   }
+  },
+  {
+   "id": "shifts-java-A1",
+   "task": "shifts",
+   "lane": "java",
+   "round": "A",
+   "rep": 1,
+   "passed": 10,
+   "total": 22,
+   "tests_wrong": 12,
+   "flagged": false,
+   "first_wrong": {
+    "test": "03",
+    "line": 1,
+    "got": "bob 1173 753 89 0 0 346 163.49",
+    "want": "bob 1233 753 149 0 0 406 176.59",
+    "lines_wrong": 2
+   }
+  },
+  {
+   "id": "shifts-rust-A1",
+   "task": "shifts",
+   "lane": "rs",
+   "round": "A",
+   "rep": 1,
+   "passed": 19,
+   "total": 22,
+   "tests_wrong": 3,
+   "flagged": false,
+   "first_wrong": {
+    "test": "14",
+    "line": 1,
+    "got": "Cy 5101 731 1988 293 1256 2416 7363.42",
+    "want": "Cy 5088 734 1980 288 1253 2403 7340.02",
+    "lines_wrong": 4
+   }
+  },
+  {
+   "id": "sql-cpp-A1",
+   "task": "sql",
+   "lane": "cpp",
+   "round": "A",
+   "rep": 1,
+   "passed": 10,
+   "total": 11,
+   "tests_wrong": 1,
+   "flagged": true,
+   "first_wrong": {
+    "test": "04",
+    "line": 29,
+    "got": "ERROR NAME",
+    "want": "1",
+    "lines_wrong": 82
+   }
+  },
+  {
+   "id": "sql-cpp-B1",
+   "task": "sql",
+   "lane": "cpp",
+   "round": "B",
+   "rep": 1,
+   "passed": 10,
+   "total": 11,
+   "tests_wrong": 1,
+   "flagged": true,
+   "first_wrong": {
+    "test": "04",
+    "line": 35,
+    "got": "1",
+    "want": "ERROR NAME",
+    "lines_wrong": 77
+   }
+  },
+  {
+   "id": "sql-go-B1",
+   "task": "sql",
+   "lane": "go",
+   "round": "B",
+   "rep": 1,
+   "passed": 10,
+   "total": 11,
+   "tests_wrong": 1,
+   "flagged": true,
+   "first_wrong": {
+    "test": "04",
+    "line": 69,
+    "got": "ERROR NAME",
+    "want": "1|one",
+    "lines_wrong": 45
+   }
+  },
+  {
+   "id": "sql-java-B1",
+   "task": "sql",
+   "lane": "java",
+   "round": "B",
+   "rep": 1,
+   "passed": 10,
+   "total": 11,
+   "tests_wrong": 1,
+   "flagged": true,
+   "first_wrong": {
+    "test": "04",
+    "line": 29,
+    "got": "ERROR NAME",
+    "want": "1",
+    "lines_wrong": 82
+   }
+  },
+  {
+   "id": "sql-python-A1",
+   "task": "sql",
+   "lane": "py",
+   "round": "A",
+   "rep": 1,
+   "passed": 9,
+   "total": 11,
+   "tests_wrong": 2,
+   "flagged": false,
+   "first_wrong": {
+    "test": "16",
+    "line": 12,
+    "got": "ERROR NAME",
+    "want": "ERROR VALUE",
+    "lines_wrong": 1
+   }
+  },
+  {
+   "id": "sql-python-B1",
+   "task": "sql",
+   "lane": "py",
+   "round": "B",
+   "rep": 1,
+   "passed": 10,
+   "total": 11,
+   "tests_wrong": 1,
+   "flagged": true,
+   "first_wrong": {
+    "test": "04",
+    "line": 35,
+    "got": "1",
+    "want": "ERROR NAME",
+    "lines_wrong": 81
+   }
+  },
+  {
+   "id": "sql-rust-A1",
+   "task": "sql",
+   "lane": "rs",
+   "round": "A",
+   "rep": 1,
+   "passed": 10,
+   "total": 11,
+   "tests_wrong": 1,
+   "flagged": true,
+   "first_wrong": {
+    "test": "04",
+    "line": 69,
+    "got": "ERROR NAME",
+    "want": "1|one",
+    "lines_wrong": 45
+   }
+  },
+  {
+   "id": "sql-rust-B1",
+   "task": "sql",
+   "lane": "rs",
+   "round": "B",
+   "rep": 1,
+   "passed": 9,
+   "total": 11,
+   "tests_wrong": 2,
+   "flagged": false,
+   "first_wrong": {
+    "test": "11",
+    "line": 40,
+    "got": "NULL|NULL",
+    "want": "ERROR NAME",
+    "lines_wrong": 96
+   }
+  },
+  {
+   "id": "sql-typescript-A1",
+   "task": "sql",
+   "lane": "ts",
+   "round": "A",
+   "rep": 1,
+   "passed": 10,
+   "total": 11,
+   "tests_wrong": 1,
+   "flagged": true,
+   "first_wrong": {
+    "test": "04",
+    "line": 35,
+    "got": "1",
+    "want": "ERROR NAME",
+    "lines_wrong": 77
+   }
+  },
+  {
+   "id": "sql-typescript-B1",
+   "task": "sql",
+   "lane": "ts",
+   "round": "B",
+   "rep": 1,
+   "passed": 10,
+   "total": 11,
+   "tests_wrong": 1,
+   "flagged": true,
+   "first_wrong": {
+    "test": "04",
+    "line": 29,
+    "got": "ERROR NAME",
+    "want": "1",
+    "lines_wrong": 82
+   }
+  },
+  {
+   "id": "units-cpp-A1",
+   "task": "units",
+   "lane": "cpp",
+   "round": "A",
+   "rep": 1,
+   "passed": 0,
+   "total": 18,
+   "tests_wrong": 18,
+   "flagged": false,
+   "first_wrong": {
+    "test": "00",
+    "line": 1,
+    "got": "ERROR DIVZERO",
+    "want": "0.694444444444 m s^-1",
+    "lines_wrong": 6
+   }
+  },
+  {
+   "id": "units-go-A1",
+   "task": "units",
+   "lane": "go",
+   "round": "A",
+   "rep": 1,
+   "passed": 17,
+   "total": 18,
+   "tests_wrong": 1,
+   "flagged": false,
+   "first_wrong": {
+    "test": "04",
+    "line": 35,
+    "got": "100 s",
+    "want": "ERROR SYNTAX",
+    "lines_wrong": 26
+   }
+  },
+  {
+   "id": "units-java-A1",
+   "task": "units",
+   "lane": "java",
+   "round": "A",
+   "rep": 1,
+   "passed": 16,
+   "total": 18,
+   "tests_wrong": 2,
+   "flagged": false,
+   "first_wrong": {
+    "test": "01",
+    "line": 113,
+    "got": "ERROR NAME",
+    "want": "ERROR SYNTAX",
+    "lines_wrong": 1
+   }
+  },
+  {
+   "id": "units-java-B1",
+   "task": "units",
+   "lane": "java",
+   "round": "B",
+   "rep": 1,
+   "passed": 17,
+   "total": 18,
+   "tests_wrong": 1,
+   "flagged": false,
+   "first_wrong": {
+    "test": "04",
+    "line": 18,
+    "got": "1005 m",
+    "want": "ERROR SYNTAX",
+    "lines_wrong": 42
+   }
+  },
+  {
+   "id": "units-python-B1",
+   "task": "units",
+   "lane": "py",
+   "round": "B",
+   "rep": 1,
+   "passed": 17,
+   "total": 18,
+   "tests_wrong": 1,
+   "flagged": false,
+   "first_wrong": {
+    "test": "04",
+    "line": 18,
+    "got": "1005 m",
+    "want": "ERROR SYNTAX",
+    "lines_wrong": 42
+   }
+  },
+  {
+   "id": "units-rust-A1",
+   "task": "units",
+   "lane": "rs",
+   "round": "A",
+   "rep": 1,
+   "passed": 16,
+   "total": 18,
+   "tests_wrong": 2,
+   "flagged": false,
+   "first_wrong": {
+    "test": "01",
+    "line": 113,
+    "got": "ERROR NAME",
+    "want": "ERROR SYNTAX",
+    "lines_wrong": 1
+   }
+  },
+  {
+   "id": "wrap-go-A1",
+   "task": "wrap",
+   "lane": "go",
+   "round": "A",
+   "rep": 1,
+   "passed": 15,
+   "total": 17,
+   "tests_wrong": 2,
+   "flagged": true,
+   "first_wrong": {
+    "test": "10",
+    "line": 12,
+    "got": "...dots \u200b",
+    "want": "? .align middle",
+    "lines_wrong": 274
+   }
+  },
+  {
+   "id": "wrap-rust-A1",
+   "task": "wrap",
+   "lane": "rs",
+   "round": "A",
+   "rep": 1,
+   "passed": 16,
+   "total": 17,
+   "tests_wrong": 1,
+   "flagged": true,
+   "first_wrong": {
+    "test": "12",
+    "line": 60,
+    "got": "",
+    "want": "? .pre x",
+    "lines_wrong": 21
+   }
+  }
+ ],
+ "no_compile_examples": [
+  {
+   "id": "ignore-cpp-A1",
+   "task": "ignore",
+   "lane": "cpp",
+   "round": "A",
+   "build_msg": "main.cpp:364:5: error: no template named 'unordered_map'; did you mean 'std::unordered_map'?\n  364 |     unordered_map<string, Res> memo;  // decisions of folder prefixes, keyed by \"a/b/\"\n      |     ^~~~~~~~~~~~~\n      |     std::unordered_map\n/Applications/Xcode.app/Contents/Developer/Platforms/Ma"
+  },
+  {
+   "id": "sql-java-A1",
+   "task": "sql",
+   "lane": "java",
+   "round": "A",
+   "build_msg": "Main.java:1364: error: class, interface, annotation type, enum, record, method or field expected\n}\n^\n1 error\n"
+  }
+ ],
+ "cost": {
+  "usd_equiv": 22.75,
+  "hours": 22.4,
+  "turns_mean": 7.5,
+  "out_tokens": 17972530,
+  "by_round": {
+   "A": {
+    "turns_mean": 2.2,
+    "wall_mean_s": 339
+   },
+   "B": {
+    "turns_mean": 12.7,
+    "wall_mean_s": 409
+   }
+  }
+ },
+ "stream": [
+  {
+   "id": "ignore-cpp-B1",
+   "lane": "cpp",
+   "round": "B",
+   "task": "ignore",
+   "v": "clean"
+  },
+  {
+   "id": "wrap-cpp-A1",
+   "lane": "cpp",
+   "round": "A",
+   "task": "wrap",
+   "v": "clean"
+  },
+  {
+   "id": "cron-python-A1",
+   "lane": "py",
+   "round": "A",
+   "task": "cron",
+   "v": "clean"
+  },
+  {
+   "id": "semver-rust-A1",
+   "lane": "rs",
+   "round": "A",
+   "task": "semver",
+   "v": "clean"
+  },
+  {
+   "id": "cache-rust-B1",
+   "lane": "rs",
+   "round": "B",
+   "task": "cache",
+   "v": "clean"
+  },
+  {
+   "id": "merge-python-A1",
+   "lane": "py",
+   "round": "A",
+   "task": "merge",
+   "v": "clean"
+  },
+  {
+   "id": "template-cpp-B1",
+   "lane": "cpp",
+   "round": "B",
+   "task": "template",
+   "v": "clean"
+  },
+  {
+   "id": "ignore-go-B1",
+   "lane": "go",
+   "round": "B",
+   "task": "ignore",
+   "v": "clean"
+  },
+  {
+   "id": "sql-go-A1",
+   "lane": "go",
+   "round": "A",
+   "task": "sql",
+   "v": "clean"
+  },
+  {
+   "id": "unpack-python-A1",
+   "lane": "py",
+   "round": "A",
+   "task": "unpack",
+   "v": "clean"
+  },
+  {
+   "id": "poker-go-B1",
+   "lane": "go",
+   "round": "B",
+   "task": "poker",
+   "v": "clean"
+  },
+  {
+   "id": "semver-python-A1",
+   "lane": "py",
+   "round": "A",
+   "task": "semver",
+   "v": "clean"
+  },
+  {
+   "id": "wrap-typescript-B1",
+   "lane": "ts",
+   "round": "B",
+   "task": "wrap",
+   "v": "clean"
+  },
+  {
+   "id": "csvstat-go-A1",
+   "lane": "go",
+   "round": "A",
+   "task": "csvstat",
+   "v": "clean"
+  },
+  {
+   "id": "csvstat-cpp-A1",
+   "lane": "cpp",
+   "round": "A",
+   "task": "csvstat",
+   "v": "clean"
+  },
+  {
+   "id": "units-java-A1",
+   "lane": "java",
+   "round": "A",
+   "task": "units",
+   "v": "wrong"
+  },
+  {
+   "id": "loan-typescript-A1",
+   "lane": "ts",
+   "round": "A",
+   "task": "loan",
+   "v": "clean"
+  },
+  {
+   "id": "cron-rust-A1",
+   "lane": "rs",
+   "round": "A",
+   "task": "cron",
+   "v": "clean"
+  },
+  {
+   "id": "wrap-python-A1",
+   "lane": "py",
+   "round": "A",
+   "task": "wrap",
+   "v": "clean"
+  },
+  {
+   "id": "unpack-go-B1",
+   "lane": "go",
+   "round": "B",
+   "task": "unpack",
+   "v": "clean"
+  },
+  {
+   "id": "ignore-rust-A1",
+   "lane": "rs",
+   "round": "A",
+   "task": "ignore",
+   "v": "clean"
+  },
+  {
+   "id": "semver-typescript-A1",
+   "lane": "ts",
+   "round": "A",
+   "task": "semver",
+   "v": "clean"
+  },
+  {
+   "id": "cache-cpp-A1",
+   "lane": "cpp",
+   "round": "A",
+   "task": "cache",
+   "v": "clean"
+  },
+  {
+   "id": "cron-go-A1",
+   "lane": "go",
+   "round": "A",
+   "task": "cron",
+   "v": "clean"
+  },
+  {
+   "id": "cache-typescript-A1",
+   "lane": "ts",
+   "round": "A",
+   "task": "cache",
+   "v": "clean"
+  },
+  {
+   "id": "roads-typescript-A1",
+   "lane": "ts",
+   "round": "A",
+   "task": "roads",
+   "v": "clean"
+  },
+  {
+   "id": "template-rust-B1",
+   "lane": "rs",
+   "round": "B",
+   "task": "template",
+   "v": "clean"
+  },
+  {
+   "id": "csvstat-go-B1",
+   "lane": "go",
+   "round": "B",
+   "task": "csvstat",
+   "v": "clean"
+  },
+  {
+   "id": "semver-cpp-A1",
+   "lane": "cpp",
+   "round": "A",
+   "task": "semver",
+   "v": "clean"
+  },
+  {
+   "id": "shifts-typescript-A1",
+   "lane": "ts",
+   "round": "A",
+   "task": "shifts",
+   "v": "clean"
+  },
+  {
+   "id": "wrap-python-B1",
+   "lane": "py",
+   "round": "B",
+   "task": "wrap",
+   "v": "clean"
+  },
+  {
+   "id": "cache-typescript-B1",
+   "lane": "ts",
+   "round": "B",
+   "task": "cache",
+   "v": "clean"
+  },
+  {
+   "id": "json-rust-B1",
+   "lane": "rs",
+   "round": "B",
+   "task": "json",
+   "v": "wrong"
+  },
+  {
+   "id": "csvstat-java-B1",
+   "lane": "java",
+   "round": "B",
+   "task": "csvstat",
+   "v": "clean"
+  },
+  {
+   "id": "ignore-go-A1",
+   "lane": "go",
+   "round": "A",
+   "task": "ignore",
+   "v": "clean"
+  },
+  {
+   "id": "shifts-go-A1",
+   "lane": "go",
+   "round": "A",
+   "task": "shifts",
+   "v": "wrong"
+  },
+  {
+   "id": "shifts-rust-A1",
+   "lane": "rs",
+   "round": "A",
+   "task": "shifts",
+   "v": "wrong"
+  },
+  {
+   "id": "cache-python-A1",
+   "lane": "py",
+   "round": "A",
+   "task": "cache",
+   "v": "clean"
+  },
+  {
+   "id": "json-typescript-A1",
+   "lane": "ts",
+   "round": "A",
+   "task": "json",
+   "v": "wrong"
+  },
+  {
+   "id": "vm-cpp-A1",
+   "lane": "cpp",
+   "round": "A",
+   "task": "vm",
+   "v": "clean"
+  },
+  {
+   "id": "csvstat-cpp-B1",
+   "lane": "cpp",
+   "round": "B",
+   "task": "csvstat",
+   "v": "clean"
+  },
+  {
+   "id": "units-rust-B1",
+   "lane": "rs",
+   "round": "B",
+   "task": "units",
+   "v": "clean"
+  },
+  {
+   "id": "cache-python-B1",
+   "lane": "py",
+   "round": "B",
+   "task": "cache",
+   "v": "clean"
+  },
+  {
+   "id": "sql-cpp-B1",
+   "lane": "cpp",
+   "round": "B",
+   "task": "sql",
+   "v": "wrong"
+  },
+  {
+   "id": "decimal-cpp-A1",
+   "lane": "cpp",
+   "round": "A",
+   "task": "decimal",
+   "v": "wrong"
+  },
+  {
+   "id": "template-python-B1",
+   "lane": "py",
+   "round": "B",
+   "task": "template",
+   "v": "clean"
+  },
+  {
+   "id": "shifts-python-B1",
+   "lane": "py",
+   "round": "B",
+   "task": "shifts",
+   "v": "clean"
+  },
+  {
+   "id": "sql-python-B1",
+   "lane": "py",
+   "round": "B",
+   "task": "sql",
+   "v": "wrong"
+  },
+  {
+   "id": "sql-java-B1",
+   "lane": "java",
+   "round": "B",
+   "task": "sql",
+   "v": "wrong"
+  },
+  {
+   "id": "roads-rust-A1",
+   "lane": "rs",
+   "round": "A",
+   "task": "roads",
+   "v": "clean"
+  },
+  {
+   "id": "poker-rust-A1",
+   "lane": "rs",
+   "round": "A",
+   "task": "poker",
+   "v": "clean"
+  },
+  {
+   "id": "loan-python-B1",
+   "lane": "py",
+   "round": "B",
+   "task": "loan",
+   "v": "clean"
+  },
+  {
+   "id": "units-typescript-B1",
+   "lane": "ts",
+   "round": "B",
+   "task": "units",
+   "v": "clean"
+  },
+  {
+   "id": "template-typescript-B1",
+   "lane": "ts",
+   "round": "B",
+   "task": "template",
+   "v": "clean"
+  },
+  {
+   "id": "sql-rust-B1",
+   "lane": "rs",
+   "round": "B",
+   "task": "sql",
+   "v": "wrong"
+  },
+  {
+   "id": "decimal-python-B1",
+   "lane": "py",
+   "round": "B",
+   "task": "decimal",
+   "v": "clean"
+  },
+  {
+   "id": "merge-python-B1",
+   "lane": "py",
+   "round": "B",
+   "task": "merge",
+   "v": "clean"
+  },
+  {
+   "id": "cron-cpp-A1",
+   "lane": "cpp",
+   "round": "A",
+   "task": "cron",
+   "v": "wrong"
+  },
+  {
+   "id": "decimal-go-A1",
+   "lane": "go",
+   "round": "A",
+   "task": "decimal",
+   "v": "wrong"
+  },
+  {
+   "id": "loan-go-A1",
+   "lane": "go",
+   "round": "A",
+   "task": "loan",
+   "v": "clean"
+  },
+  {
+   "id": "csvstat-python-A1",
+   "lane": "py",
+   "round": "A",
+   "task": "csvstat",
+   "v": "clean"
+  },
+  {
+   "id": "shifts-java-A1",
+   "lane": "java",
+   "round": "A",
+   "task": "shifts",
+   "v": "wrong"
+  },
+  {
+   "id": "merge-go-A1",
+   "lane": "go",
+   "round": "A",
+   "task": "merge",
+   "v": "clean"
+  },
+  {
+   "id": "decimal-go-B1",
+   "lane": "go",
+   "round": "B",
+   "task": "decimal",
+   "v": "clean"
+  },
+  {
+   "id": "cron-java-B1",
+   "lane": "java",
+   "round": "B",
+   "task": "cron",
+   "v": "clean"
+  },
+  {
+   "id": "units-cpp-B1",
+   "lane": "cpp",
+   "round": "B",
+   "task": "units",
+   "v": "clean"
+  },
+  {
+   "id": "csvstat-typescript-A1",
+   "lane": "ts",
+   "round": "A",
+   "task": "csvstat",
+   "v": "clean"
+  },
+  {
+   "id": "template-cpp-A1",
+   "lane": "cpp",
+   "round": "A",
+   "task": "template",
+   "v": "clean"
+  },
+  {
+   "id": "sql-python-A1",
+   "lane": "py",
+   "round": "A",
+   "task": "sql",
+   "v": "wrong"
+  },
+  {
+   "id": "decimal-rust-A1",
+   "lane": "rs",
+   "round": "A",
+   "task": "decimal",
+   "v": "clean"
+  },
+  {
+   "id": "merge-typescript-A1",
+   "lane": "ts",
+   "round": "A",
+   "task": "merge",
+   "v": "clean"
+  },
+  {
+   "id": "units-python-A1",
+   "lane": "py",
+   "round": "A",
+   "task": "units",
+   "v": "clean"
+  },
+  {
+   "id": "csvstat-rust-A1",
+   "lane": "rs",
+   "round": "A",
+   "task": "csvstat",
+   "v": "clean"
+  },
+  {
+   "id": "vm-java-B1",
+   "lane": "java",
+   "round": "B",
+   "task": "vm",
+   "v": "clean"
+  },
+  {
+   "id": "merge-rust-A1",
+   "lane": "rs",
+   "round": "A",
+   "task": "merge",
+   "v": "clean"
+  },
+  {
+   "id": "unpack-typescript-A1",
+   "lane": "ts",
+   "round": "A",
+   "task": "unpack",
+   "v": "clean"
+  },
+  {
+   "id": "csvstat-java-A1",
+   "lane": "java",
+   "round": "A",
+   "task": "csvstat",
+   "v": "clean"
+  },
+  {
+   "id": "semver-java-A1",
+   "lane": "java",
+   "round": "A",
+   "task": "semver",
+   "v": "clean"
+  },
+  {
+   "id": "json-python-A1",
+   "lane": "py",
+   "round": "A",
+   "task": "json",
+   "v": "clean"
+  },
+  {
+   "id": "shifts-cpp-A1",
+   "lane": "cpp",
+   "round": "A",
+   "task": "shifts",
+   "v": "clean"
+  },
+  {
+   "id": "cron-typescript-B1",
+   "lane": "ts",
+   "round": "B",
+   "task": "cron",
+   "v": "clean"
+  },
+  {
+   "id": "roads-python-B1",
+   "lane": "py",
+   "round": "B",
+   "task": "roads",
+   "v": "clean"
+  },
+  {
+   "id": "wrap-java-B1",
+   "lane": "java",
+   "round": "B",
+   "task": "wrap",
+   "v": "clean"
+  },
+  {
+   "id": "decimal-cpp-B1",
+   "lane": "cpp",
+   "round": "B",
+   "task": "decimal",
+   "v": "clean"
+  },
+  {
+   "id": "ignore-java-A1",
+   "lane": "java",
+   "round": "A",
+   "task": "ignore",
+   "v": "clean"
+  },
+  {
+   "id": "cache-java-A1",
+   "lane": "java",
+   "round": "A",
+   "task": "cache",
+   "v": "clean"
+  },
+  {
+   "id": "poker-cpp-A1",
+   "lane": "cpp",
+   "round": "A",
+   "task": "poker",
+   "v": "clean"
+  },
+  {
+   "id": "template-go-B1",
+   "lane": "go",
+   "round": "B",
+   "task": "template",
+   "v": "clean"
+  },
+  {
+   "id": "shifts-cpp-B1",
+   "lane": "cpp",
+   "round": "B",
+   "task": "shifts",
+   "v": "clean"
+  },
+  {
+   "id": "ignore-typescript-B1",
+   "lane": "ts",
+   "round": "B",
+   "task": "ignore",
+   "v": "clean"
+  },
+  {
+   "id": "json-typescript-B1",
+   "lane": "ts",
+   "round": "B",
+   "task": "json",
+   "v": "clean"
+  },
+  {
+   "id": "roads-cpp-A1",
+   "lane": "cpp",
+   "round": "A",
+   "task": "roads",
+   "v": "clean"
+  },
+  {
+   "id": "unpack-python-B1",
+   "lane": "py",
+   "round": "B",
+   "task": "unpack",
+   "v": "clean"
+  },
+  {
+   "id": "wrap-typescript-A1",
+   "lane": "ts",
+   "round": "A",
+   "task": "wrap",
+   "v": "clean"
+  },
+  {
+   "id": "decimal-java-A1",
+   "lane": "java",
+   "round": "A",
+   "task": "decimal",
+   "v": "clean"
+  },
+  {
+   "id": "csvstat-python-B1",
+   "lane": "py",
+   "round": "B",
+   "task": "csvstat",
+   "v": "clean"
+  },
+  {
+   "id": "sql-rust-A1",
+   "lane": "rs",
+   "round": "A",
+   "task": "sql",
+   "v": "wrong"
+  },
+  {
+   "id": "ignore-cpp-A1",
+   "lane": "cpp",
+   "round": "A",
+   "task": "ignore",
+   "v": "no_compile"
+  },
+  {
+   "id": "poker-java-B1",
+   "lane": "java",
+   "round": "B",
+   "task": "poker",
+   "v": "clean"
+  },
+  {
+   "id": "poker-python-B1",
+   "lane": "py",
+   "round": "B",
+   "task": "poker",
+   "v": "clean"
+  },
+  {
+   "id": "semver-go-B1",
+   "lane": "go",
+   "round": "B",
+   "task": "semver",
+   "v": "clean"
+  },
+  {
+   "id": "units-go-A1",
+   "lane": "go",
+   "round": "A",
+   "task": "units",
+   "v": "wrong"
+  },
+  {
+   "id": "shifts-java-B1",
+   "lane": "java",
+   "round": "B",
+   "task": "shifts",
+   "v": "clean"
+  },
+  {
+   "id": "cache-java-B1",
+   "lane": "java",
+   "round": "B",
+   "task": "cache",
+   "v": "clean"
+  },
+  {
+   "id": "poker-typescript-A1",
+   "lane": "ts",
+   "round": "A",
+   "task": "poker",
+   "v": "clean"
+  },
+  {
+   "id": "wrap-rust-B1",
+   "lane": "rs",
+   "round": "B",
+   "task": "wrap",
+   "v": "clean"
+  },
+  {
+   "id": "unpack-rust-A1",
+   "lane": "rs",
+   "round": "A",
+   "task": "unpack",
+   "v": "clean"
+  },
+  {
+   "id": "roads-cpp-B1",
+   "lane": "cpp",
+   "round": "B",
+   "task": "roads",
+   "v": "clean"
+  },
+  {
+   "id": "merge-go-B1",
+   "lane": "go",
+   "round": "B",
+   "task": "merge",
+   "v": "clean"
+  },
+  {
+   "id": "poker-python-A1",
+   "lane": "py",
+   "round": "A",
+   "task": "poker",
+   "v": "clean"
+  },
+  {
+   "id": "poker-java-A1",
+   "lane": "java",
+   "round": "A",
+   "task": "poker",
+   "v": "clean"
+  },
+  {
+   "id": "semver-typescript-B1",
+   "lane": "ts",
+   "round": "B",
+   "task": "semver",
+   "v": "wrong"
+  },
+  {
+   "id": "unpack-cpp-B1",
+   "lane": "cpp",
+   "round": "B",
+   "task": "unpack",
+   "v": "clean"
+  },
+  {
+   "id": "template-java-A1",
+   "lane": "java",
+   "round": "A",
+   "task": "template",
+   "v": "clean"
+  },
+  {
+   "id": "roads-go-A1",
+   "lane": "go",
+   "round": "A",
+   "task": "roads",
+   "v": "clean"
+  },
+  {
+   "id": "unpack-typescript-B1",
+   "lane": "ts",
+   "round": "B",
+   "task": "unpack",
+   "v": "clean"
+  },
+  {
+   "id": "cron-rust-B1",
+   "lane": "rs",
+   "round": "B",
+   "task": "cron",
+   "v": "clean"
+  },
+  {
+   "id": "roads-java-B1",
+   "lane": "java",
+   "round": "B",
+   "task": "roads",
+   "v": "clean"
+  },
+  {
+   "id": "sql-cpp-A1",
+   "lane": "cpp",
+   "round": "A",
+   "task": "sql",
+   "v": "wrong"
+  },
+  {
+   "id": "cache-go-B1",
+   "lane": "go",
+   "round": "B",
+   "task": "cache",
+   "v": "clean"
+  },
+  {
+   "id": "sql-go-B1",
+   "lane": "go",
+   "round": "B",
+   "task": "sql",
+   "v": "wrong"
+  },
+  {
+   "id": "loan-typescript-B1",
+   "lane": "ts",
+   "round": "B",
+   "task": "loan",
+   "v": "clean"
+  },
+  {
+   "id": "poker-typescript-B1",
+   "lane": "ts",
+   "round": "B",
+   "task": "poker",
+   "v": "clean"
+  },
+  {
+   "id": "unpack-go-A1",
+   "lane": "go",
+   "round": "A",
+   "task": "unpack",
+   "v": "clean"
+  },
+  {
+   "id": "shifts-go-B1",
+   "lane": "go",
+   "round": "B",
+   "task": "shifts",
+   "v": "clean"
+  },
+  {
+   "id": "wrap-go-B1",
+   "lane": "go",
+   "round": "B",
+   "task": "wrap",
+   "v": "clean"
+  },
+  {
+   "id": "vm-python-B1",
+   "lane": "py",
+   "round": "B",
+   "task": "vm",
+   "v": "clean"
+  },
+  {
+   "id": "cache-go-A1",
+   "lane": "go",
+   "round": "A",
+   "task": "cache",
+   "v": "clean"
+  },
+  {
+   "id": "vm-rust-A1",
+   "lane": "rs",
+   "round": "A",
+   "task": "vm",
+   "v": "clean"
+  },
+  {
+   "id": "json-java-B1",
+   "lane": "java",
+   "round": "B",
+   "task": "json",
+   "v": "clean"
+  },
+  {
+   "id": "loan-cpp-A1",
+   "lane": "cpp",
+   "round": "A",
+   "task": "loan",
+   "v": "clean"
+  },
+  {
+   "id": "decimal-python-A1",
+   "lane": "py",
+   "round": "A",
+   "task": "decimal",
+   "v": "clean"
+  },
+  {
+   "id": "loan-cpp-B1",
+   "lane": "cpp",
+   "round": "B",
+   "task": "loan",
+   "v": "clean"
+  },
+  {
+   "id": "template-rust-A1",
+   "lane": "rs",
+   "round": "A",
+   "task": "template",
+   "v": "clean"
+  },
+  {
+   "id": "ignore-python-B1",
+   "lane": "py",
+   "round": "B",
+   "task": "ignore",
+   "v": "clean"
+  },
+  {
+   "id": "ignore-python-A1",
+   "lane": "py",
+   "round": "A",
+   "task": "ignore",
+   "v": "clean"
+  },
+  {
+   "id": "json-java-A1",
+   "lane": "java",
+   "round": "A",
+   "task": "json",
+   "v": "clean"
+  },
+  {
+   "id": "csvstat-rust-B1",
+   "lane": "rs",
+   "round": "B",
+   "task": "csvstat",
+   "v": "clean"
+  },
+  {
+   "id": "csvstat-typescript-B1",
+   "lane": "ts",
+   "round": "B",
+   "task": "csvstat",
+   "v": "clean"
+  },
+  {
+   "id": "shifts-python-A1",
+   "lane": "py",
+   "round": "A",
+   "task": "shifts",
+   "v": "clean"
+  },
+  {
+   "id": "poker-cpp-B1",
+   "lane": "cpp",
+   "round": "B",
+   "task": "poker",
+   "v": "clean"
+  },
+  {
+   "id": "decimal-typescript-A1",
+   "lane": "ts",
+   "round": "A",
+   "task": "decimal",
+   "v": "wrong"
+  },
+  {
+   "id": "loan-go-B1",
+   "lane": "go",
+   "round": "B",
+   "task": "loan",
+   "v": "clean"
+  },
+  {
+   "id": "roads-go-B1",
+   "lane": "go",
+   "round": "B",
+   "task": "roads",
+   "v": "clean"
+  },
+  {
+   "id": "json-python-B1",
+   "lane": "py",
+   "round": "B",
+   "task": "json",
+   "v": "clean"
+  },
+  {
+   "id": "semver-java-B1",
+   "lane": "java",
+   "round": "B",
+   "task": "semver",
+   "v": "clean"
+  },
+  {
+   "id": "template-typescript-A1",
+   "lane": "ts",
+   "round": "A",
+   "task": "template",
+   "v": "clean"
+  },
+  {
+   "id": "units-typescript-A1",
+   "lane": "ts",
+   "round": "A",
+   "task": "units",
+   "v": "clean"
+  },
+  {
+   "id": "semver-python-B1",
+   "lane": "py",
+   "round": "B",
+   "task": "semver",
+   "v": "clean"
+  },
+  {
+   "id": "units-python-B1",
+   "lane": "py",
+   "round": "B",
+   "task": "units",
+   "v": "wrong"
+  },
+  {
+   "id": "loan-java-B1",
+   "lane": "java",
+   "round": "B",
+   "task": "loan",
+   "v": "clean"
+  },
+  {
+   "id": "vm-java-A1",
+   "lane": "java",
+   "round": "A",
+   "task": "vm",
+   "v": "clean"
+  },
+  {
+   "id": "unpack-cpp-A1",
+   "lane": "cpp",
+   "round": "A",
+   "task": "unpack",
+   "v": "clean"
+  },
+  {
+   "id": "cron-cpp-B1",
+   "lane": "cpp",
+   "round": "B",
+   "task": "cron",
+   "v": "clean"
+  },
+  {
+   "id": "sql-typescript-B1",
+   "lane": "ts",
+   "round": "B",
+   "task": "sql",
+   "v": "wrong"
+  },
+  {
+   "id": "vm-typescript-A1",
+   "lane": "ts",
+   "round": "A",
+   "task": "vm",
+   "v": "clean"
+  },
+  {
+   "id": "wrap-rust-A1",
+   "lane": "rs",
+   "round": "A",
+   "task": "wrap",
+   "v": "wrong"
+  },
+  {
+   "id": "semver-cpp-B1",
+   "lane": "cpp",
+   "round": "B",
+   "task": "semver",
+   "v": "clean"
+  },
+  {
+   "id": "roads-typescript-B1",
+   "lane": "ts",
+   "round": "B",
+   "task": "roads",
+   "v": "clean"
+  },
+  {
+   "id": "wrap-cpp-B1",
+   "lane": "cpp",
+   "round": "B",
+   "task": "wrap",
+   "v": "clean"
+  },
+  {
+   "id": "units-cpp-A1",
+   "lane": "cpp",
+   "round": "A",
+   "task": "units",
+   "v": "wrong"
+  },
+  {
+   "id": "json-cpp-B1",
+   "lane": "cpp",
+   "round": "B",
+   "task": "json",
+   "v": "clean"
+  },
+  {
+   "id": "cache-cpp-B1",
+   "lane": "cpp",
+   "round": "B",
+   "task": "cache",
+   "v": "clean"
+  },
+  {
+   "id": "cron-python-B1",
+   "lane": "py",
+   "round": "B",
+   "task": "cron",
+   "v": "clean"
+  },
+  {
+   "id": "merge-java-B1",
+   "lane": "java",
+   "round": "B",
+   "task": "merge",
+   "v": "clean"
+  },
+  {
+   "id": "cron-typescript-A1",
+   "lane": "ts",
+   "round": "A",
+   "task": "cron",
+   "v": "clean"
+  },
+  {
+   "id": "loan-java-A1",
+   "lane": "java",
+   "round": "A",
+   "task": "loan",
+   "v": "clean"
+  },
+  {
+   "id": "merge-cpp-A1",
+   "lane": "cpp",
+   "round": "A",
+   "task": "merge",
+   "v": "clean"
+  },
+  {
+   "id": "json-rust-A1",
+   "lane": "rs",
+   "round": "A",
+   "task": "json",
+   "v": "clean"
+  },
+  {
+   "id": "vm-rust-B1",
+   "lane": "rs",
+   "round": "B",
+   "task": "vm",
+   "v": "crash"
+  },
+  {
+   "id": "vm-typescript-B1",
+   "lane": "ts",
+   "round": "B",
+   "task": "vm",
+   "v": "clean"
+  },
+  {
+   "id": "semver-rust-B1",
+   "lane": "rs",
+   "round": "B",
+   "task": "semver",
+   "v": "clean"
+  },
+  {
+   "id": "shifts-typescript-B1",
+   "lane": "ts",
+   "round": "B",
+   "task": "shifts",
+   "v": "clean"
+  },
+  {
+   "id": "vm-go-B1",
+   "lane": "go",
+   "round": "B",
+   "task": "vm",
+   "v": "clean"
+  },
+  {
+   "id": "merge-cpp-B1",
+   "lane": "cpp",
+   "round": "B",
+   "task": "merge",
+   "v": "clean"
+  },
+  {
+   "id": "roads-python-A1",
+   "lane": "py",
+   "round": "A",
+   "task": "roads",
+   "v": "clean"
+  },
+  {
+   "id": "vm-go-A1",
+   "lane": "go",
+   "round": "A",
+   "task": "vm",
+   "v": "clean"
+  },
+  {
+   "id": "units-rust-A1",
+   "lane": "rs",
+   "round": "A",
+   "task": "units",
+   "v": "wrong"
+  },
+  {
+   "id": "wrap-java-A1",
+   "lane": "java",
+   "round": "A",
+   "task": "wrap",
+   "v": "clean"
+  },
+  {
+   "id": "sql-java-A1",
+   "lane": "java",
+   "round": "A",
+   "task": "sql",
+   "v": "no_compile"
+  },
+  {
+   "id": "unpack-java-B1",
+   "lane": "java",
+   "round": "B",
+   "task": "unpack",
+   "v": "clean"
+  },
+  {
+   "id": "ignore-typescript-A1",
+   "lane": "ts",
+   "round": "A",
+   "task": "ignore",
+   "v": "clean"
+  },
+  {
+   "id": "cache-rust-A1",
+   "lane": "rs",
+   "round": "A",
+   "task": "cache",
+   "v": "clean"
+  },
+  {
+   "id": "json-go-B1",
+   "lane": "go",
+   "round": "B",
+   "task": "json",
+   "v": "clean"
+  },
+  {
+   "id": "decimal-java-B1",
+   "lane": "java",
+   "round": "B",
+   "task": "decimal",
+   "v": "clean"
+  },
+  {
+   "id": "loan-python-A1",
+   "lane": "py",
+   "round": "A",
+   "task": "loan",
+   "v": "clean"
+  },
+  {
+   "id": "semver-go-A1",
+   "lane": "go",
+   "round": "A",
+   "task": "semver",
+   "v": "clean"
+  },
+  {
+   "id": "json-go-A1",
+   "lane": "go",
+   "round": "A",
+   "task": "json",
+   "v": "clean"
+  },
+  {
+   "id": "unpack-java-A1",
+   "lane": "java",
+   "round": "A",
+   "task": "unpack",
+   "v": "clean"
+  },
+  {
+   "id": "ignore-java-B1",
+   "lane": "java",
+   "round": "B",
+   "task": "ignore",
+   "v": "clean"
+  },
+  {
+   "id": "cron-go-B1",
+   "lane": "go",
+   "round": "B",
+   "task": "cron",
+   "v": "clean"
+  },
+  {
+   "id": "decimal-typescript-B1",
+   "lane": "ts",
+   "round": "B",
+   "task": "decimal",
+   "v": "wrong"
+  },
+  {
+   "id": "units-go-B1",
+   "lane": "go",
+   "round": "B",
+   "task": "units",
+   "v": "clean"
+  },
+  {
+   "id": "template-java-B1",
+   "lane": "java",
+   "round": "B",
+   "task": "template",
+   "v": "clean"
+  },
+  {
+   "id": "roads-java-A1",
+   "lane": "java",
+   "round": "A",
+   "task": "roads",
+   "v": "clean"
+  },
+  {
+   "id": "template-python-A1",
+   "lane": "py",
+   "round": "A",
+   "task": "template",
+   "v": "clean"
+  },
+  {
+   "id": "loan-rust-B1",
+   "lane": "rs",
+   "round": "B",
+   "task": "loan",
+   "v": "clean"
+  },
+  {
+   "id": "merge-rust-B1",
+   "lane": "rs",
+   "round": "B",
+   "task": "merge",
+   "v": "clean"
+  },
+  {
+   "id": "roads-rust-B1",
+   "lane": "rs",
+   "round": "B",
+   "task": "roads",
+   "v": "clean"
+  },
+  {
+   "id": "template-go-A1",
+   "lane": "go",
+   "round": "A",
+   "task": "template",
+   "v": "clean"
+  },
+  {
+   "id": "loan-rust-A1",
+   "lane": "rs",
+   "round": "A",
+   "task": "loan",
+   "v": "clean"
+  },
+  {
+   "id": "merge-typescript-B1",
+   "lane": "ts",
+   "round": "B",
+   "task": "merge",
+   "v": "clean"
+  },
+  {
+   "id": "cron-java-A1",
+   "lane": "java",
+   "round": "A",
+   "task": "cron",
+   "v": "clean"
+  },
+  {
+   "id": "unpack-rust-B1",
+   "lane": "rs",
+   "round": "B",
+   "task": "unpack",
+   "v": "clean"
+  },
+  {
+   "id": "merge-java-A1",
+   "lane": "java",
+   "round": "A",
+   "task": "merge",
+   "v": "clean"
+  },
+  {
+   "id": "vm-cpp-B1",
+   "lane": "cpp",
+   "round": "B",
+   "task": "vm",
+   "v": "clean"
+  },
+  {
+   "id": "wrap-go-A1",
+   "lane": "go",
+   "round": "A",
+   "task": "wrap",
+   "v": "wrong"
+  },
+  {
+   "id": "shifts-rust-B1",
+   "lane": "rs",
+   "round": "B",
+   "task": "shifts",
+   "v": "clean"
+  },
+  {
+   "id": "ignore-rust-B1",
+   "lane": "rs",
+   "round": "B",
+   "task": "ignore",
+   "v": "clean"
+  },
+  {
+   "id": "decimal-rust-B1",
+   "lane": "rs",
+   "round": "B",
+   "task": "decimal",
+   "v": "clean"
+  },
+  {
+   "id": "poker-rust-B1",
+   "lane": "rs",
+   "round": "B",
+   "task": "poker",
+   "v": "clean"
+  },
+  {
+   "id": "sql-typescript-A1",
+   "lane": "ts",
+   "round": "A",
+   "task": "sql",
+   "v": "wrong"
+  },
+  {
+   "id": "json-cpp-A1",
+   "lane": "cpp",
+   "round": "A",
+   "task": "json",
+   "v": "wrong"
+  },
+  {
+   "id": "poker-go-A1",
+   "lane": "go",
+   "round": "A",
+   "task": "poker",
+   "v": "clean"
+  },
+  {
+   "id": "vm-python-A1",
+   "lane": "py",
+   "round": "A",
+   "task": "vm",
+   "v": "clean"
+  },
+  {
+   "id": "units-java-B1",
+   "lane": "java",
+   "round": "B",
+   "task": "units",
+   "v": "wrong"
+  }
+ ]
+}

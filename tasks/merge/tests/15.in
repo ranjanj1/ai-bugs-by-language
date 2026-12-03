@@ -1,0 +1,30 @@
+TRAIN 0
+a
+---
+bcb
+c cc cc
+bccbc b   a c 
+c  a abbbac baa aa c bbcabccbc  c ac
+ba   acacaa acb   aa a b caaac
+  cac ca  ac abcb ccbc cacbcaba cbcacc  a aab bb
+cc ba bc  accbccba baacba bbcbac b bc
+bb    b a c ba c baa  ac  c    abc  c abbb a cc 
+bc acbcbccb bb a
+bb  bc    bc cc ccab bbabccbb c bb cbbcaa
+abac ccccc  a b 
+ab baaaa  cbbcabacca aba  bbb bb c aab ccacb
+===
+257 268 130 86 258 289 127 172
+86 256 225 172 122 111 22 102 48
+92 261 65 258 237
+261 158 195 130 256 256 160 41
+116 128 65 163 172 67 257 258 31 281 121 257 240 192
+234 128 169 208 133 70 287 257 159 89 90 261 195 257
+15
+
+259 192 152 19 172 195 258
+152 204 172
+261
+159 237 116 35 256 128
+
+128 108 259 128 260 41 131 71 60 95 260 259

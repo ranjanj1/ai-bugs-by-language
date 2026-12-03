@@ -1,0 +1,6 @@
+KEY k SHOW k,count,dev(v),first(t),p90(v),sum(v)
+k,v,w,t
+é,-6.65,999999999999999,x
+,"1,2",0.333333,p|q
+b,31,,x 
+

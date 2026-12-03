@@ -1,0 +1,101 @@
+UNIT min = 60 s
+UNIT h = 60 min
+UNIT day = 24h
+PREFIX k = 1000
+PREFIX M = 1e6
+PREFIX m = 1/1000
+PREFIX mi = 2
+PREFIX d = 0.1
+PREFIX da = 10
+UNIT N = kg m / s^2
+UNIT J = N m
+UNIT W = J per s
+UNIT g = kg/1000
+UNIT ft = 0.3048 m
+UNIT inch = ft/12
+UNIT yd = 3 ft
+UNIT ys = 2 s
+UNIT n = 1e-9
+UNIT bits = 3 bit
+UNIT zero = 0 m
+UNIT m = 3 s
+UNIT h = 1
+UNIT foo = bar
+UNIT foo = 1/0
+UNIT foo = 3 h
+SHOW foo
+SHOW kfoo IN h
+SHOW foos
+UNIT foos = 1 s
+SHOW foos
+SHOW kfoos
+UNIT per = 1
+UNIT IN = 1
+UNIT $a = 1
+UNIT a1 = 1
+UNIT toolongnameaa = 1
+UNIT = 1
+UNIT x 1
+UNIT x =
+UNIT x = 1 2
+LET $a = 5 m
+LET $a = $a + 1 km
+SHOW $a
+LET a = 1
+LET $b = $c
+LET $c = m + s
+SHOW $c
+LET $ab=2
+SHOW $ab$a
+SHOW 2$ab
+SHOW $ab 2
+SHOW $ab(3)
+SHOW $ab^2 m
+PREFIX k = 2
+PREFIX q = 1 m
+PREFIX q = 0
+PREFIX q = 1/0
+PREFIX q = 3
+SHOW 3 qm
+SHOW qkm
+PREFIX per = 2
+PREFIX s = 100
+SHOW ss
+SHOW sss
+SHOW sm
+UNIT sm = 7 A
+SHOW sm
+UNIT kh = 1 K
+SHOW khs
+SHOW kh
+SHOW kks
+show 3
+SHOW
+SHOW FOO 3
+LET $x = sqrt(2)
+UNIT sqrt = 5 m
+SHOW sqrt
+SHOW sqrt (4)
+SHOW sqrt 4
+SHOW 3 sqrt
+SHOW sqrt * 2
+UNIT abs = 2
+SHOW abs(3)
+UNIT e = 9 s
+SHOW 5e
+SHOW 5 e
+SHOW 5e2
+SHOW 5e-
+LET $e = 1
+UNIT t = 2 t
+UNIT neg = -5 m
+SHOW 3 m IN neg
+SHOW 3 m IN neg, m
+SHOW -3 m IN neg
+UNIT half = 1/2
+SHOW 3 half IN half
+SHOW 3 IN half
+PREFIX km = 5
+SHOW kmm
+SHOW kms
+SHOW kmg

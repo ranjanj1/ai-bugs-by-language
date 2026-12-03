@@ -1,0 +1,6 @@
+.width 16
+.align justify
+.indent 2 0
+The quick brown fox jumps over ex­tra­or­di­nary dogs.
+.align right
+日本語のテキスト ok

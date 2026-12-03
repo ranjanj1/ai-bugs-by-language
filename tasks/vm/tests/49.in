@@ -1,0 +1,20 @@
+.input 0, 0, -1, 1, 77, 77
+d: .word 1, -2, 0x12345678, d, e, 0x80000000
+.byte 1,2,3
+e: .text "ab\n"
+L0: cmp r2, r4
+L1: jnz L8
+L2: jn L8
+L3: outu r3
+L4: in r2
+L5: add r6, r2
+L6: ld r3, [e]
+L7: xor r0, r1
+L8: in r4
+L9: ld r4, [r4 + 4]
+L10: trap L14
+L11: trap L14
+L12: stb r1, [sp-7]
+L13: shl r3, #7
+L14: trap L14
+halt

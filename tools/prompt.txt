@@ -1,0 +1,13 @@
+Write a complete program in {LANG} for the task below.
+
+Put the whole program in one file, {FILE}, in the current folder. Use only the {LANG} standard library. It will be built and run like this ({VERSIONS}):
+
+{COMMANDS}
+
+It reads standard input and writes standard output. It must be correct for every input the task allows; hidden tests compare its output exactly. Each run has 10 seconds and 2 GB of memory on a laptop.
+
+{ROUND}
+
+--- TASK ---
+
+{TASK}

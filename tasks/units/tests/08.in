@@ -1,0 +1,105 @@
+UNIT min = 60 s
+UNIT h = 60 min
+UNIT day = 24h
+PREFIX k = 1000
+PREFIX M = 1e6
+PREFIX m = 1/1000
+PREFIX mi = 2
+PREFIX d = 0.1
+PREFIX da = 10
+UNIT N = kg m / s^2
+UNIT J = N m
+UNIT W = J per s
+UNIT g = kg/1000
+UNIT ft = 0.3048 m
+UNIT inch = ft/12
+UNIT yd = 3 ft
+UNIT ys = 2 s
+UNIT n = 1e-9
+UNIT bits = 3 bit
+UNIT zero = 0 m
+SHOW 20.08kN per 1 J IN h, min, s
+SHOW ft
+SHOW 1e8 m per foo / 2s - 32.40 IN m
+LET $a = 1e0 N per 1e4km
+SHOW 34.86  IN km
+LET $b = 34.00 N - 1e0ft
+LET $a = $b + 3 h
+SHOW 1e-4 days / 24.60 kN IN s
+SHOW 4 J
+SHOW abs(35.87 kg)/h IN km
+SHOW ((40.06 kg)^-1 / min)^-1
+SHOW sqrt(0.66inchs)/-N / dam+1e2 kbit / 45.25kg IN kms, m, mm
+SHOW (7km)^(2/3) IN km
+SHOW n - 39.92h / 1e-5 km+kbit - 1e8 * 39.12 ms/10 min+9.87 kbit
+LET $a = 0 km + $b
+SHOW (1e9kbit)^0 IN h, min, s
+SHOW -1e-2 $a IN kms, m, mm
+SHOW abs(1e9 ) per 48.69 mW + 1e9min + 1e7 kbit IN kms, m, mm
+SHOW 4.84km IN h, min, s
+LET $b = 1e-3 kg per $a
+SHOW dam IN kms, m, mm
+LET $a = foo
+SHOW -0 min + m IN m
+SHOW 1e6 inchs - $b IN m
+LET $b = kbit+1e7 mW
+SHOW (km)^0+7 * 1e0 per foo + 1e-5m IN N
+SHOW mW - 1e-4 mW IN kms, m, mm
+SHOW 23.93 days/4 J IN h, min, s
+SHOW h * J IN m
+SHOW (1e-2km per 10 h)^0
+SHOW 1e7 h / 0 J IN N
+LET $a = (27.03 inchs)
+SHOW 4  IN km
+SHOW sqrt(8mW) IN km
+SHOW abs(((kbit)^(1/2))^-1) IN km
+LET $a = days + 2.72
+SHOW (36.23 kN)^(2/3)
+SHOW 1e3 h IN km
+SHOW 1.61 N IN N
+SHOW 1e-3 min
+SHOW -kbit
+SHOW J / 12 days * 1e1days
+SHOW (kg)
+SHOW 5  * 6 g per 1e-4h * 38.72foo IN km
+SHOW abs(1e-5 $b) IN m
+SHOW sqrt(26.67 ft+1e0h - s) IN kms, m, mm
+LET $a = -18.64 kN
+SHOW 12 m IN s
+SHOW 1e0m per (9 h) - 5.02 ft - 1e9g IN s
+SHOW kN / 1e3  IN m
+SHOW 1e3dam
+SHOW (1e3 /dam - 12 /2ms)^0 IN h, min, s
+LET $a = (5 s)^0
+LET $b = kN
+SHOW 3foo/28.86 n
+SHOW g
+SHOW s IN N
+SHOW n
+SHOW (1.73 foo)^(1/2) - 10 inchs+mW * h IN s
+SHOW 27.04kg/0km IN h, min, s
+SHOW -20219.8680 s IN day, h, min, s
+SHOW 1711189 s IN day
+SHOW 5764108 s IN day
+SHOW 4107741 s IN min, ms
+SHOW 535049 s IN ys, s
+SHOW 88439.2180 s IN h, min
+SHOW 62888.1937 s IN day
+SHOW 6112962 s IN day
+SHOW 8130515 s IN day, h, min, s
+SHOW 49706.3479 s IN day
+SHOW 1439019 s IN ys, s
+SHOW 5072704 s IN day
+SHOW 77452.0146 s IN day
+SHOW 3003622 s IN h, min
+SHOW 6691839 s IN day
+SHOW -39747.1258 s IN min, ms
+SHOW 7317652 s IN ys, s
+SHOW 922630 s IN day, h, min, s
+SHOW -1338.1208 s IN day, h, min, s
+SHOW -25115.6106 s IN day
+SHOW -50199.3174 s IN min, ms
+SHOW 15308.9896 s IN h, min
+SHOW -5709.6520 s IN h, min
+SHOW 5923.1331 s IN ys, s
+SHOW 1724084 s IN h, min

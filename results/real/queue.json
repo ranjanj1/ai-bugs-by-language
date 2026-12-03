@@ -1,0 +1,6482 @@
+[
+{
+"id": "semver-rust-A1",
+"task": "tasks/semver",
+"lang": "rust",
+"round": "A",
+"rep": 1,
+"dir": "w051e88ed",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-cpp-A1",
+"task": "tasks/wrap",
+"lang": "cpp",
+"round": "A",
+"rep": 1,
+"dir": "wdf4c9329",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-python-A1",
+"task": "tasks/cron",
+"lang": "python",
+"round": "A",
+"rep": 1,
+"dir": "w41e04cfc",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-cpp-B1",
+"task": "tasks/ignore",
+"lang": "cpp",
+"round": "B",
+"rep": 1,
+"dir": "w5cf021e5",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-rust-B1",
+"task": "tasks/cache",
+"lang": "rust",
+"round": "B",
+"rep": 1,
+"dir": "w3922ecc8",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-cpp-B1",
+"task": "tasks/template",
+"lang": "cpp",
+"round": "B",
+"rep": 1,
+"dir": "wbb68ad64",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-go-A1",
+"task": "tasks/sql",
+"lang": "go",
+"round": "A",
+"rep": 1,
+"dir": "wabd09988",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-python-A1",
+"task": "tasks/merge",
+"lang": "python",
+"round": "A",
+"rep": 1,
+"dir": "w3168822b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-go-B1",
+"task": "tasks/ignore",
+"lang": "go",
+"round": "B",
+"rep": 1,
+"dir": "wa7b8f85a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-go-B1",
+"task": "tasks/poker",
+"lang": "go",
+"round": "B",
+"rep": 1,
+"dir": "w4da84b18",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-python-A1",
+"task": "tasks/unpack",
+"lang": "python",
+"round": "A",
+"rep": 1,
+"dir": "w97139487",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-typescript-B1",
+"task": "tasks/wrap",
+"lang": "typescript",
+"round": "B",
+"rep": 1,
+"dir": "w7373a370",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-python-A1",
+"task": "tasks/semver",
+"lang": "python",
+"round": "A",
+"rep": 1,
+"dir": "w75b0fb06",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-go-A1",
+"task": "tasks/csvstat",
+"lang": "go",
+"round": "A",
+"rep": 1,
+"dir": "w3cfc969c",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-cpp-A1",
+"task": "tasks/csvstat",
+"lang": "cpp",
+"round": "A",
+"rep": 1,
+"dir": "w85926620",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-java-A1",
+"task": "tasks/units",
+"lang": "java",
+"round": "A",
+"rep": 1,
+"dir": "w72b6e283",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-rust-A1",
+"task": "tasks/cron",
+"lang": "rust",
+"round": "A",
+"rep": 1,
+"dir": "w98ecb346",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-typescript-A1",
+"task": "tasks/loan",
+"lang": "typescript",
+"round": "A",
+"rep": 1,
+"dir": "wb7122c73",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-go-B1",
+"task": "tasks/unpack",
+"lang": "go",
+"round": "B",
+"rep": 1,
+"dir": "wca318e52",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-typescript-A1",
+"task": "tasks/semver",
+"lang": "typescript",
+"round": "A",
+"rep": 1,
+"dir": "w2b6a5842",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-rust-A1",
+"task": "tasks/ignore",
+"lang": "rust",
+"round": "A",
+"rep": 1,
+"dir": "w982d3e0d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-python-A1",
+"task": "tasks/wrap",
+"lang": "python",
+"round": "A",
+"rep": 1,
+"dir": "w6502e5c9",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-go-A1",
+"task": "tasks/cron",
+"lang": "go",
+"round": "A",
+"rep": 1,
+"dir": "w3572a253",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-cpp-A1",
+"task": "tasks/cache",
+"lang": "cpp",
+"round": "A",
+"rep": 1,
+"dir": "w8ab42862",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-rust-B1",
+"task": "tasks/template",
+"lang": "rust",
+"round": "B",
+"rep": 1,
+"dir": "w38a49dd8",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-typescript-A1",
+"task": "tasks/cache",
+"lang": "typescript",
+"round": "A",
+"rep": 1,
+"dir": "w4481652d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-typescript-A1",
+"task": "tasks/roads",
+"lang": "typescript",
+"round": "A",
+"rep": 1,
+"dir": "wf5c93f43",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-cpp-A1",
+"task": "tasks/semver",
+"lang": "cpp",
+"round": "A",
+"rep": 1,
+"dir": "wfc4c822d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-go-B1",
+"task": "tasks/csvstat",
+"lang": "go",
+"round": "B",
+"rep": 1,
+"dir": "wb81c9944",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-typescript-B1",
+"task": "tasks/cache",
+"lang": "typescript",
+"round": "B",
+"rep": 1,
+"dir": "wb8bb10b4",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-typescript-A1",
+"task": "tasks/shifts",
+"lang": "typescript",
+"round": "A",
+"rep": 1,
+"dir": "w9bd8dea6",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-java-B1",
+"task": "tasks/csvstat",
+"lang": "java",
+"round": "B",
+"rep": 1,
+"dir": "w09497ce6",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-python-B1",
+"task": "tasks/wrap",
+"lang": "python",
+"round": "B",
+"rep": 1,
+"dir": "w509a05da",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-rust-B1",
+"task": "tasks/json",
+"lang": "rust",
+"round": "B",
+"rep": 1,
+"dir": "w1e38eb3c",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-go-A1",
+"task": "tasks/shifts",
+"lang": "go",
+"round": "A",
+"rep": 1,
+"dir": "wafe3472b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-go-A1",
+"task": "tasks/ignore",
+"lang": "go",
+"round": "A",
+"rep": 1,
+"dir": "w95a345e9",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-rust-A1",
+"task": "tasks/shifts",
+"lang": "rust",
+"round": "A",
+"rep": 1,
+"dir": "w90d9776d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-python-A1",
+"task": "tasks/cache",
+"lang": "python",
+"round": "A",
+"rep": 1,
+"dir": "w8d051a88",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-cpp-A1",
+"task": "tasks/vm",
+"lang": "cpp",
+"round": "A",
+"rep": 1,
+"dir": "wd14251cd",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-cpp-B1",
+"task": "tasks/csvstat",
+"lang": "cpp",
+"round": "B",
+"rep": 1,
+"dir": "w1f63dbb5",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-typescript-A1",
+"task": "tasks/json",
+"lang": "typescript",
+"round": "A",
+"rep": 1,
+"dir": "weed708eb",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-cpp-A1",
+"task": "tasks/decimal",
+"lang": "cpp",
+"round": "A",
+"rep": 1,
+"dir": "wc264f4bd",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-rust-B1",
+"task": "tasks/units",
+"lang": "rust",
+"round": "B",
+"rep": 1,
+"dir": "w112b5bfc",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-cpp-B1",
+"task": "tasks/sql",
+"lang": "cpp",
+"round": "B",
+"rep": 1,
+"dir": "w14ab6094",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-python-B1",
+"task": "tasks/cache",
+"lang": "python",
+"round": "B",
+"rep": 1,
+"dir": "w5de367be",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-python-B1",
+"task": "tasks/sql",
+"lang": "python",
+"round": "B",
+"rep": 1,
+"dir": "wdf176301",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-java-B1",
+"task": "tasks/sql",
+"lang": "java",
+"round": "B",
+"rep": 1,
+"dir": "w2f509d35",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-python-B1",
+"task": "tasks/template",
+"lang": "python",
+"round": "B",
+"rep": 1,
+"dir": "wde97bb7d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-python-B1",
+"task": "tasks/shifts",
+"lang": "python",
+"round": "B",
+"rep": 1,
+"dir": "w07f346e2",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-rust-A1",
+"task": "tasks/poker",
+"lang": "rust",
+"round": "A",
+"rep": 1,
+"dir": "wbecf3a6e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-rust-A1",
+"task": "tasks/roads",
+"lang": "rust",
+"round": "A",
+"rep": 1,
+"dir": "w2c32bfcd",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-rust-A1",
+"task": "tasks/decimal",
+"lang": "rust",
+"round": "A",
+"rep": 1,
+"dir": "web37bf05",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-python-B1",
+"task": "tasks/loan",
+"lang": "python",
+"round": "B",
+"rep": 1,
+"dir": "wd0830042",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-typescript-B1",
+"task": "tasks/units",
+"lang": "typescript",
+"round": "B",
+"rep": 1,
+"dir": "w2f0269e4",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-rust-B1",
+"task": "tasks/sql",
+"lang": "rust",
+"round": "B",
+"rep": 1,
+"dir": "wed88d871",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-python-B1",
+"task": "tasks/decimal",
+"lang": "python",
+"round": "B",
+"rep": 1,
+"dir": "w3eabaab9",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-typescript-B1",
+"task": "tasks/template",
+"lang": "typescript",
+"round": "B",
+"rep": 1,
+"dir": "waf2f01a1",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-python-B1",
+"task": "tasks/merge",
+"lang": "python",
+"round": "B",
+"rep": 1,
+"dir": "wa5c0868f",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-cpp-A1",
+"task": "tasks/cron",
+"lang": "cpp",
+"round": "A",
+"rep": 1,
+"dir": "w907e5324",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-go-A1",
+"task": "tasks/decimal",
+"lang": "go",
+"round": "A",
+"rep": 1,
+"dir": "w62ba49dc",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-go-A1",
+"task": "tasks/loan",
+"lang": "go",
+"round": "A",
+"rep": 1,
+"dir": "w13c55e47",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-python-A1",
+"task": "tasks/csvstat",
+"lang": "python",
+"round": "A",
+"rep": 1,
+"dir": "wbdf60e6a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-go-B1",
+"task": "tasks/decimal",
+"lang": "go",
+"round": "B",
+"rep": 1,
+"dir": "w7bd1885c",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-go-A1",
+"task": "tasks/merge",
+"lang": "go",
+"round": "A",
+"rep": 1,
+"dir": "w79dbc466",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-java-A1",
+"task": "tasks/shifts",
+"lang": "java",
+"round": "A",
+"rep": 1,
+"dir": "w8c9a6a59",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-cpp-B1",
+"task": "tasks/units",
+"lang": "cpp",
+"round": "B",
+"rep": 1,
+"dir": "w4b98a324",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-java-B1",
+"task": "tasks/cron",
+"lang": "java",
+"round": "B",
+"rep": 1,
+"dir": "w9e6955e2",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-typescript-A1",
+"task": "tasks/csvstat",
+"lang": "typescript",
+"round": "A",
+"rep": 1,
+"dir": "w2c31c0fa",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-cpp-A1",
+"task": "tasks/template",
+"lang": "cpp",
+"round": "A",
+"rep": 1,
+"dir": "w47a512ac",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-python-A1",
+"task": "tasks/sql",
+"lang": "python",
+"round": "A",
+"rep": 1,
+"dir": "waaebd0df",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-rust-A1",
+"task": "tasks/csvstat",
+"lang": "rust",
+"round": "A",
+"rep": 1,
+"dir": "wcd49d8a3",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-typescript-A1",
+"task": "tasks/merge",
+"lang": "typescript",
+"round": "A",
+"rep": 1,
+"dir": "wf852e0ca",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-java-B1",
+"task": "tasks/vm",
+"lang": "java",
+"round": "B",
+"rep": 1,
+"dir": "wbcfc143c",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-python-A1",
+"task": "tasks/units",
+"lang": "python",
+"round": "A",
+"rep": 1,
+"dir": "w962c076b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-rust-A1",
+"task": "tasks/merge",
+"lang": "rust",
+"round": "A",
+"rep": 1,
+"dir": "wda38a8a0",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-java-A1",
+"task": "tasks/csvstat",
+"lang": "java",
+"round": "A",
+"rep": 1,
+"dir": "w49d046c1",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-typescript-A1",
+"task": "tasks/unpack",
+"lang": "typescript",
+"round": "A",
+"rep": 1,
+"dir": "w6b89f5ae",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-java-A1",
+"task": "tasks/semver",
+"lang": "java",
+"round": "A",
+"rep": 1,
+"dir": "w6f3a29b8",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-cpp-B1",
+"task": "tasks/decimal",
+"lang": "cpp",
+"round": "B",
+"rep": 1,
+"dir": "w81e3cc71",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-python-B1",
+"task": "tasks/roads",
+"lang": "python",
+"round": "B",
+"rep": 1,
+"dir": "wde07eb0b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-typescript-B1",
+"task": "tasks/cron",
+"lang": "typescript",
+"round": "B",
+"rep": 1,
+"dir": "w856c2007",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-python-A1",
+"task": "tasks/json",
+"lang": "python",
+"round": "A",
+"rep": 1,
+"dir": "wd415ddf4",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-cpp-A1",
+"task": "tasks/shifts",
+"lang": "cpp",
+"round": "A",
+"rep": 1,
+"dir": "wca8fb86a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-java-B1",
+"task": "tasks/wrap",
+"lang": "java",
+"round": "B",
+"rep": 1,
+"dir": "we5845585",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-java-A1",
+"task": "tasks/ignore",
+"lang": "java",
+"round": "A",
+"rep": 1,
+"dir": "w46f11bb6",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-java-A1",
+"task": "tasks/cache",
+"lang": "java",
+"round": "A",
+"rep": 1,
+"dir": "w90173936",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-cpp-A1",
+"task": "tasks/poker",
+"lang": "cpp",
+"round": "A",
+"rep": 1,
+"dir": "w340cc378",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-go-B1",
+"task": "tasks/template",
+"lang": "go",
+"round": "B",
+"rep": 1,
+"dir": "wce336497",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-typescript-B1",
+"task": "tasks/ignore",
+"lang": "typescript",
+"round": "B",
+"rep": 1,
+"dir": "w8774c351",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-cpp-B1",
+"task": "tasks/shifts",
+"lang": "cpp",
+"round": "B",
+"rep": 1,
+"dir": "w84548c24",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-rust-A1",
+"task": "tasks/sql",
+"lang": "rust",
+"round": "A",
+"rep": 1,
+"dir": "w79aeaefe",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-typescript-B1",
+"task": "tasks/json",
+"lang": "typescript",
+"round": "B",
+"rep": 1,
+"dir": "wadfe78a2",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-python-B1",
+"task": "tasks/unpack",
+"lang": "python",
+"round": "B",
+"rep": 1,
+"dir": "we9ac602f",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-cpp-A1",
+"task": "tasks/roads",
+"lang": "cpp",
+"round": "A",
+"rep": 1,
+"dir": "wca7bb068",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-java-A1",
+"task": "tasks/decimal",
+"lang": "java",
+"round": "A",
+"rep": 1,
+"dir": "w248212bc",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-python-B1",
+"task": "tasks/csvstat",
+"lang": "python",
+"round": "B",
+"rep": 1,
+"dir": "wfd7a34e0",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-typescript-A1",
+"task": "tasks/wrap",
+"lang": "typescript",
+"round": "A",
+"rep": 1,
+"dir": "w2585e580",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-java-B1",
+"task": "tasks/poker",
+"lang": "java",
+"round": "B",
+"rep": 1,
+"dir": "wf2161f70",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-python-B1",
+"task": "tasks/poker",
+"lang": "python",
+"round": "B",
+"rep": 1,
+"dir": "w8672d101",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-cpp-A1",
+"task": "tasks/ignore",
+"lang": "cpp",
+"round": "A",
+"rep": 1,
+"dir": "w7e595170",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-go-B1",
+"task": "tasks/semver",
+"lang": "go",
+"round": "B",
+"rep": 1,
+"dir": "we392f12d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-go-A1",
+"task": "tasks/units",
+"lang": "go",
+"round": "A",
+"rep": 1,
+"dir": "w63eadf34",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-typescript-B1",
+"task": "tasks/semver",
+"lang": "typescript",
+"round": "B",
+"rep": 1,
+"dir": "wd039a3a0",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-java-B1",
+"task": "tasks/shifts",
+"lang": "java",
+"round": "B",
+"rep": 1,
+"dir": "w6d2a65d9",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-cpp-B1",
+"task": "tasks/roads",
+"lang": "cpp",
+"round": "B",
+"rep": 1,
+"dir": "we9973592",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-java-B1",
+"task": "tasks/cache",
+"lang": "java",
+"round": "B",
+"rep": 1,
+"dir": "w37c3da15",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-typescript-A1",
+"task": "tasks/poker",
+"lang": "typescript",
+"round": "A",
+"rep": 1,
+"dir": "wc28283ec",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-rust-A1",
+"task": "tasks/unpack",
+"lang": "rust",
+"round": "A",
+"rep": 1,
+"dir": "wf57596cd",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-rust-B1",
+"task": "tasks/wrap",
+"lang": "rust",
+"round": "B",
+"rep": 1,
+"dir": "wb677ec90",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-java-A1",
+"task": "tasks/poker",
+"lang": "java",
+"round": "A",
+"rep": 1,
+"dir": "wbfe8564d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-python-A1",
+"task": "tasks/poker",
+"lang": "python",
+"round": "A",
+"rep": 1,
+"dir": "w69f6c8bf",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-go-B1",
+"task": "tasks/merge",
+"lang": "go",
+"round": "B",
+"rep": 1,
+"dir": "we3635342",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-cpp-A1",
+"task": "tasks/sql",
+"lang": "cpp",
+"round": "A",
+"rep": 1,
+"dir": "wefae40e9",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-java-A1",
+"task": "tasks/template",
+"lang": "java",
+"round": "A",
+"rep": 1,
+"dir": "w3a33c912",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-cpp-B1",
+"task": "tasks/unpack",
+"lang": "cpp",
+"round": "B",
+"rep": 1,
+"dir": "w2433b286",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-rust-B1",
+"task": "tasks/cron",
+"lang": "rust",
+"round": "B",
+"rep": 1,
+"dir": "w1d22314b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-go-A1",
+"task": "tasks/roads",
+"lang": "go",
+"round": "A",
+"rep": 1,
+"dir": "wa41e472c",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-typescript-B1",
+"task": "tasks/unpack",
+"lang": "typescript",
+"round": "B",
+"rep": 1,
+"dir": "w63b2981c",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-java-B1",
+"task": "tasks/roads",
+"lang": "java",
+"round": "B",
+"rep": 1,
+"dir": "wa17cd427",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-go-B1",
+"task": "tasks/sql",
+"lang": "go",
+"round": "B",
+"rep": 1,
+"dir": "we471ac47",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-typescript-B1",
+"task": "tasks/poker",
+"lang": "typescript",
+"round": "B",
+"rep": 1,
+"dir": "w69825d0a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-go-B1",
+"task": "tasks/cache",
+"lang": "go",
+"round": "B",
+"rep": 1,
+"dir": "w404a7b15",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-typescript-B1",
+"task": "tasks/loan",
+"lang": "typescript",
+"round": "B",
+"rep": 1,
+"dir": "w95fbb386",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-go-B1",
+"task": "tasks/shifts",
+"lang": "go",
+"round": "B",
+"rep": 1,
+"dir": "w37c32550",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-python-B1",
+"task": "tasks/vm",
+"lang": "python",
+"round": "B",
+"rep": 1,
+"dir": "wcf66be45",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-go-B1",
+"task": "tasks/wrap",
+"lang": "go",
+"round": "B",
+"rep": 1,
+"dir": "w74f09093",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-go-A1",
+"task": "tasks/unpack",
+"lang": "go",
+"round": "A",
+"rep": 1,
+"dir": "wd0258622",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-rust-A1",
+"task": "tasks/vm",
+"lang": "rust",
+"round": "A",
+"rep": 1,
+"dir": "wc2324f7d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-python-B1",
+"task": "tasks/ignore",
+"lang": "python",
+"round": "B",
+"rep": 1,
+"dir": "w0c4dc1ce",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-go-A1",
+"task": "tasks/cache",
+"lang": "go",
+"round": "A",
+"rep": 1,
+"dir": "wc349974d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-python-A1",
+"task": "tasks/decimal",
+"lang": "python",
+"round": "A",
+"rep": 1,
+"dir": "wf607d238",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-java-B1",
+"task": "tasks/json",
+"lang": "java",
+"round": "B",
+"rep": 1,
+"dir": "w373a6007",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-rust-A1",
+"task": "tasks/template",
+"lang": "rust",
+"round": "A",
+"rep": 1,
+"dir": "we1f85a36",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-cpp-A1",
+"task": "tasks/loan",
+"lang": "cpp",
+"round": "A",
+"rep": 1,
+"dir": "w0f2d7227",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-cpp-B1",
+"task": "tasks/loan",
+"lang": "cpp",
+"round": "B",
+"rep": 1,
+"dir": "w0c70a8bd",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-rust-B1",
+"task": "tasks/csvstat",
+"lang": "rust",
+"round": "B",
+"rep": 1,
+"dir": "w9d1eda81",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-python-A1",
+"task": "tasks/ignore",
+"lang": "python",
+"round": "A",
+"rep": 1,
+"dir": "w614d7520",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-typescript-A1",
+"task": "tasks/decimal",
+"lang": "typescript",
+"round": "A",
+"rep": 1,
+"dir": "w5ad90d35",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-java-A1",
+"task": "tasks/json",
+"lang": "java",
+"round": "A",
+"rep": 1,
+"dir": "wdffed702",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-typescript-B1",
+"task": "tasks/csvstat",
+"lang": "typescript",
+"round": "B",
+"rep": 1,
+"dir": "wc132c10e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-python-A1",
+"task": "tasks/shifts",
+"lang": "python",
+"round": "A",
+"rep": 1,
+"dir": "w15836e29",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-cpp-B1",
+"task": "tasks/poker",
+"lang": "cpp",
+"round": "B",
+"rep": 1,
+"dir": "wefcf2903",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-go-B1",
+"task": "tasks/roads",
+"lang": "go",
+"round": "B",
+"rep": 1,
+"dir": "w80b71aac",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-go-B1",
+"task": "tasks/loan",
+"lang": "go",
+"round": "B",
+"rep": 1,
+"dir": "w3ee8e724",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-python-B1",
+"task": "tasks/json",
+"lang": "python",
+"round": "B",
+"rep": 1,
+"dir": "w454c3f1d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-java-B1",
+"task": "tasks/semver",
+"lang": "java",
+"round": "B",
+"rep": 1,
+"dir": "w4750ace3",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-typescript-A1",
+"task": "tasks/template",
+"lang": "typescript",
+"round": "A",
+"rep": 1,
+"dir": "wce700b87",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-python-B1",
+"task": "tasks/units",
+"lang": "python",
+"round": "B",
+"rep": 1,
+"dir": "w72647c0d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-typescript-A1",
+"task": "tasks/units",
+"lang": "typescript",
+"round": "A",
+"rep": 1,
+"dir": "w806fb814",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-python-B1",
+"task": "tasks/semver",
+"lang": "python",
+"round": "B",
+"rep": 1,
+"dir": "w0d446726",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-typescript-B1",
+"task": "tasks/sql",
+"lang": "typescript",
+"round": "B",
+"rep": 1,
+"dir": "w6e86b878",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-java-A1",
+"task": "tasks/vm",
+"lang": "java",
+"round": "A",
+"rep": 1,
+"dir": "wa6c66518",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-java-B1",
+"task": "tasks/loan",
+"lang": "java",
+"round": "B",
+"rep": 1,
+"dir": "w5506ccc0",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-cpp-B1",
+"task": "tasks/cron",
+"lang": "cpp",
+"round": "B",
+"rep": 1,
+"dir": "w1be27a19",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-cpp-A1",
+"task": "tasks/unpack",
+"lang": "cpp",
+"round": "A",
+"rep": 1,
+"dir": "w439567b9",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-cpp-A1",
+"task": "tasks/units",
+"lang": "cpp",
+"round": "A",
+"rep": 1,
+"dir": "w86187b32",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-typescript-B1",
+"task": "tasks/roads",
+"lang": "typescript",
+"round": "B",
+"rep": 1,
+"dir": "w42acd6e1",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-typescript-A1",
+"task": "tasks/vm",
+"lang": "typescript",
+"round": "A",
+"rep": 1,
+"dir": "wbb4e64af",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-cpp-B1",
+"task": "tasks/semver",
+"lang": "cpp",
+"round": "B",
+"rep": 1,
+"dir": "w26b9d828",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-rust-A1",
+"task": "tasks/wrap",
+"lang": "rust",
+"round": "A",
+"rep": 1,
+"dir": "we3a62016",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-python-B1",
+"task": "tasks/cron",
+"lang": "python",
+"round": "B",
+"rep": 1,
+"dir": "w5e3477e6",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-cpp-B1",
+"task": "tasks/wrap",
+"lang": "cpp",
+"round": "B",
+"rep": 1,
+"dir": "w12d0855d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-cpp-B1",
+"task": "tasks/json",
+"lang": "cpp",
+"round": "B",
+"rep": 1,
+"dir": "w9b7dd771",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-cpp-B1",
+"task": "tasks/cache",
+"lang": "cpp",
+"round": "B",
+"rep": 1,
+"dir": "w643606ba",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-java-B1",
+"task": "tasks/merge",
+"lang": "java",
+"round": "B",
+"rep": 1,
+"dir": "w03bf0976",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-typescript-A1",
+"task": "tasks/cron",
+"lang": "typescript",
+"round": "A",
+"rep": 1,
+"dir": "wab5d5e3e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-java-A1",
+"task": "tasks/loan",
+"lang": "java",
+"round": "A",
+"rep": 1,
+"dir": "w36a4ad86",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-cpp-A1",
+"task": "tasks/merge",
+"lang": "cpp",
+"round": "A",
+"rep": 1,
+"dir": "w5066ad10",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-rust-B1",
+"task": "tasks/vm",
+"lang": "rust",
+"round": "B",
+"rep": 1,
+"dir": "waa5f5c06",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-rust-A1",
+"task": "tasks/json",
+"lang": "rust",
+"round": "A",
+"rep": 1,
+"dir": "w81182b57",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-typescript-B1",
+"task": "tasks/vm",
+"lang": "typescript",
+"round": "B",
+"rep": 1,
+"dir": "w4b9ca396",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-rust-B1",
+"task": "tasks/semver",
+"lang": "rust",
+"round": "B",
+"rep": 1,
+"dir": "w79b18826",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-typescript-B1",
+"task": "tasks/shifts",
+"lang": "typescript",
+"round": "B",
+"rep": 1,
+"dir": "w994e9613",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-java-A1",
+"task": "tasks/sql",
+"lang": "java",
+"round": "A",
+"rep": 1,
+"dir": "wa26c6798",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-go-B1",
+"task": "tasks/vm",
+"lang": "go",
+"round": "B",
+"rep": 1,
+"dir": "w058e522a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-cpp-B1",
+"task": "tasks/merge",
+"lang": "cpp",
+"round": "B",
+"rep": 1,
+"dir": "w48349517",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-rust-A1",
+"task": "tasks/units",
+"lang": "rust",
+"round": "A",
+"rep": 1,
+"dir": "w515794b4",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-go-A1",
+"task": "tasks/vm",
+"lang": "go",
+"round": "A",
+"rep": 1,
+"dir": "w13e877d4",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-python-A1",
+"task": "tasks/roads",
+"lang": "python",
+"round": "A",
+"rep": 1,
+"dir": "w74b6c5eb",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-java-A1",
+"task": "tasks/wrap",
+"lang": "java",
+"round": "A",
+"rep": 1,
+"dir": "wa99cf122",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-java-B1",
+"task": "tasks/unpack",
+"lang": "java",
+"round": "B",
+"rep": 1,
+"dir": "wc01c98f8",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-typescript-A1",
+"task": "tasks/ignore",
+"lang": "typescript",
+"round": "A",
+"rep": 1,
+"dir": "w6d4e99ef",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-java-B1",
+"task": "tasks/decimal",
+"lang": "java",
+"round": "B",
+"rep": 1,
+"dir": "w29cd7f06",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-typescript-B1",
+"task": "tasks/decimal",
+"lang": "typescript",
+"round": "B",
+"rep": 1,
+"dir": "w4bddaaf5",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-rust-A1",
+"task": "tasks/cache",
+"lang": "rust",
+"round": "A",
+"rep": 1,
+"dir": "w97cb26a6",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-go-B1",
+"task": "tasks/json",
+"lang": "go",
+"round": "B",
+"rep": 1,
+"dir": "w9c98d0c7",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-go-A1",
+"task": "tasks/semver",
+"lang": "go",
+"round": "A",
+"rep": 1,
+"dir": "wf72c3566",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-python-A1",
+"task": "tasks/loan",
+"lang": "python",
+"round": "A",
+"rep": 1,
+"dir": "we0b7c002",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-go-A1",
+"task": "tasks/json",
+"lang": "go",
+"round": "A",
+"rep": 1,
+"dir": "w49653d53",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-java-A1",
+"task": "tasks/unpack",
+"lang": "java",
+"round": "A",
+"rep": 1,
+"dir": "wc85a4bd5",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-go-B1",
+"task": "tasks/cron",
+"lang": "go",
+"round": "B",
+"rep": 1,
+"dir": "w99b5a612",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-go-B1",
+"task": "tasks/units",
+"lang": "go",
+"round": "B",
+"rep": 1,
+"dir": "w06678467",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-java-B1",
+"task": "tasks/ignore",
+"lang": "java",
+"round": "B",
+"rep": 1,
+"dir": "w9e36e511",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-java-B1",
+"task": "tasks/template",
+"lang": "java",
+"round": "B",
+"rep": 1,
+"dir": "w4823afd0",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-python-A1",
+"task": "tasks/template",
+"lang": "python",
+"round": "A",
+"rep": 1,
+"dir": "w971b33bb",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-java-A1",
+"task": "tasks/roads",
+"lang": "java",
+"round": "A",
+"rep": 1,
+"dir": "wbdde6e20",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-rust-B1",
+"task": "tasks/loan",
+"lang": "rust",
+"round": "B",
+"rep": 1,
+"dir": "wf5458eb2",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-typescript-B1",
+"task": "tasks/merge",
+"lang": "typescript",
+"round": "B",
+"rep": 1,
+"dir": "w8fbbaf07",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-rust-B1",
+"task": "tasks/roads",
+"lang": "rust",
+"round": "B",
+"rep": 1,
+"dir": "w9c825282",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-rust-B1",
+"task": "tasks/merge",
+"lang": "rust",
+"round": "B",
+"rep": 1,
+"dir": "w7d802af0",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-go-A1",
+"task": "tasks/template",
+"lang": "go",
+"round": "A",
+"rep": 1,
+"dir": "w72daefc9",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-rust-A1",
+"task": "tasks/loan",
+"lang": "rust",
+"round": "A",
+"rep": 1,
+"dir": "w1e7c990a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-java-A1",
+"task": "tasks/cron",
+"lang": "java",
+"round": "A",
+"rep": 1,
+"dir": "wc45c9f96",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-rust-B1",
+"task": "tasks/unpack",
+"lang": "rust",
+"round": "B",
+"rep": 1,
+"dir": "w59b5a661",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-cpp-B1",
+"task": "tasks/vm",
+"lang": "cpp",
+"round": "B",
+"rep": 1,
+"dir": "weaaf317e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-rust-B1",
+"task": "tasks/decimal",
+"lang": "rust",
+"round": "B",
+"rep": 1,
+"dir": "wb5532e49",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-java-A1",
+"task": "tasks/merge",
+"lang": "java",
+"round": "A",
+"rep": 1,
+"dir": "wd61ff76d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-rust-B1",
+"task": "tasks/shifts",
+"lang": "rust",
+"round": "B",
+"rep": 1,
+"dir": "wf90daa9a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-go-A1",
+"task": "tasks/wrap",
+"lang": "go",
+"round": "A",
+"rep": 1,
+"dir": "we10864d1",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-rust-B1",
+"task": "tasks/poker",
+"lang": "rust",
+"round": "B",
+"rep": 1,
+"dir": "wb044ebfb",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-rust-B1",
+"task": "tasks/ignore",
+"lang": "rust",
+"round": "B",
+"rep": 1,
+"dir": "w35c2285a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-typescript-A1",
+"task": "tasks/sql",
+"lang": "typescript",
+"round": "A",
+"rep": 1,
+"dir": "w7ad28fca",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-go-A1",
+"task": "tasks/poker",
+"lang": "go",
+"round": "A",
+"rep": 1,
+"dir": "w35eca4aa",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-cpp-A1",
+"task": "tasks/json",
+"lang": "cpp",
+"round": "A",
+"rep": 1,
+"dir": "w6dff9a3d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-java-B1",
+"task": "tasks/units",
+"lang": "java",
+"round": "B",
+"rep": 1,
+"dir": "w82802c1e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-python-A1",
+"task": "tasks/vm",
+"lang": "python",
+"round": "A",
+"rep": 1,
+"dir": "w0b522f20",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-cpp-A2",
+"task": "tasks/decimal",
+"lang": "cpp",
+"round": "A",
+"rep": 2,
+"dir": "w1a396e97",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-python-A2",
+"task": "tasks/json",
+"lang": "python",
+"round": "A",
+"rep": 2,
+"dir": "w987e5c8e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-rust-B2",
+"task": "tasks/cron",
+"lang": "rust",
+"round": "B",
+"rep": 2,
+"dir": "w704b764d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-java-B2",
+"task": "tasks/json",
+"lang": "java",
+"round": "B",
+"rep": 2,
+"dir": "wc66f7a39",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-cpp-B2",
+"task": "tasks/csvstat",
+"lang": "cpp",
+"round": "B",
+"rep": 2,
+"dir": "w6ed4f65f",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-java-A2",
+"task": "tasks/template",
+"lang": "java",
+"round": "A",
+"rep": 2,
+"dir": "w1444f118",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-cpp-B2",
+"task": "tasks/cache",
+"lang": "cpp",
+"round": "B",
+"rep": 2,
+"dir": "w42eaa740",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-cpp-A2",
+"task": "tasks/cron",
+"lang": "cpp",
+"round": "A",
+"rep": 2,
+"dir": "w31ba871b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-java-B2",
+"task": "tasks/loan",
+"lang": "java",
+"round": "B",
+"rep": 2,
+"dir": "w4fe2ca13",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-java-A2",
+"task": "tasks/json",
+"lang": "java",
+"round": "A",
+"rep": 2,
+"dir": "w7c2a485c",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-python-B2",
+"task": "tasks/units",
+"lang": "python",
+"round": "B",
+"rep": 2,
+"dir": "w223b50d5",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-python-B2",
+"task": "tasks/ignore",
+"lang": "python",
+"round": "B",
+"rep": 2,
+"dir": "w18834188",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-rust-B2",
+"task": "tasks/loan",
+"lang": "rust",
+"round": "B",
+"rep": 2,
+"dir": "w8d45960e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-typescript-B2",
+"task": "tasks/shifts",
+"lang": "typescript",
+"round": "B",
+"rep": 2,
+"dir": "wffb872c6",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-cpp-A2",
+"task": "tasks/merge",
+"lang": "cpp",
+"round": "A",
+"rep": 2,
+"dir": "wf3bf7d3f",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-typescript-A2",
+"task": "tasks/loan",
+"lang": "typescript",
+"round": "A",
+"rep": 2,
+"dir": "w5c642c8c",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-python-A2",
+"task": "tasks/vm",
+"lang": "python",
+"round": "A",
+"rep": 2,
+"dir": "wadbeac43",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-rust-A2",
+"task": "tasks/wrap",
+"lang": "rust",
+"round": "A",
+"rep": 2,
+"dir": "w85d70457",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-cpp-B2",
+"task": "tasks/unpack",
+"lang": "cpp",
+"round": "B",
+"rep": 2,
+"dir": "w937e0b56",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-java-B2",
+"task": "tasks/units",
+"lang": "java",
+"round": "B",
+"rep": 2,
+"dir": "w9032127c",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-go-B2",
+"task": "tasks/roads",
+"lang": "go",
+"round": "B",
+"rep": 2,
+"dir": "w31c42460",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-cpp-B2",
+"task": "tasks/units",
+"lang": "cpp",
+"round": "B",
+"rep": 2,
+"dir": "w4f145ae1",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-python-A2",
+"task": "tasks/roads",
+"lang": "python",
+"round": "A",
+"rep": 2,
+"dir": "wd24e5b7c",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-python-B2",
+"task": "tasks/template",
+"lang": "python",
+"round": "B",
+"rep": 2,
+"dir": "w963d777f",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-cpp-B2",
+"task": "tasks/roads",
+"lang": "cpp",
+"round": "B",
+"rep": 2,
+"dir": "w29f9fa94",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-java-A2",
+"task": "tasks/unpack",
+"lang": "java",
+"round": "A",
+"rep": 2,
+"dir": "wf3e539f3",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-typescript-A2",
+"task": "tasks/shifts",
+"lang": "typescript",
+"round": "A",
+"rep": 2,
+"dir": "w4a761c87",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-python-A2",
+"task": "tasks/merge",
+"lang": "python",
+"round": "A",
+"rep": 2,
+"dir": "w8e531cd6",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-python-A2",
+"task": "tasks/csvstat",
+"lang": "python",
+"round": "A",
+"rep": 2,
+"dir": "w00a11e80",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-typescript-A2",
+"task": "tasks/ignore",
+"lang": "typescript",
+"round": "A",
+"rep": 2,
+"dir": "wfa6a37a7",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-cpp-A2",
+"task": "tasks/poker",
+"lang": "cpp",
+"round": "A",
+"rep": 2,
+"dir": "wfeb372f1",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-java-A2",
+"task": "tasks/loan",
+"lang": "java",
+"round": "A",
+"rep": 2,
+"dir": "wd8349194",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-java-A2",
+"task": "tasks/cache",
+"lang": "java",
+"round": "A",
+"rep": 2,
+"dir": "wd528abcc",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-cpp-A2",
+"task": "tasks/vm",
+"lang": "cpp",
+"round": "A",
+"rep": 2,
+"dir": "wb079d10f",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-python-B2",
+"task": "tasks/roads",
+"lang": "python",
+"round": "B",
+"rep": 2,
+"dir": "wa5a9f62d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-go-A2",
+"task": "tasks/template",
+"lang": "go",
+"round": "A",
+"rep": 2,
+"dir": "w227460c5",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-cpp-B2",
+"task": "tasks/semver",
+"lang": "cpp",
+"round": "B",
+"rep": 2,
+"dir": "wc9661f28",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-typescript-B2",
+"task": "tasks/sql",
+"lang": "typescript",
+"round": "B",
+"rep": 2,
+"dir": "w9d9d1ba9",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-cpp-A2",
+"task": "tasks/units",
+"lang": "cpp",
+"round": "A",
+"rep": 2,
+"dir": "w69b3861d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-java-B2",
+"task": "tasks/unpack",
+"lang": "java",
+"round": "B",
+"rep": 2,
+"dir": "w54394461",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-go-A2",
+"task": "tasks/decimal",
+"lang": "go",
+"round": "A",
+"rep": 2,
+"dir": "w10d25b4d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-go-B2",
+"task": "tasks/json",
+"lang": "go",
+"round": "B",
+"rep": 2,
+"dir": "w3bfd1c06",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-typescript-A2",
+"task": "tasks/poker",
+"lang": "typescript",
+"round": "A",
+"rep": 2,
+"dir": "w1cb72345",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-python-B2",
+"task": "tasks/json",
+"lang": "python",
+"round": "B",
+"rep": 2,
+"dir": "wee772614",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-java-B2",
+"task": "tasks/decimal",
+"lang": "java",
+"round": "B",
+"rep": 2,
+"dir": "we911ae27",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-rust-A2",
+"task": "tasks/json",
+"lang": "rust",
+"round": "A",
+"rep": 2,
+"dir": "wca85d185",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-rust-B2",
+"task": "tasks/sql",
+"lang": "rust",
+"round": "B",
+"rep": 2,
+"dir": "wf869e954",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-rust-A2",
+"task": "tasks/ignore",
+"lang": "rust",
+"round": "A",
+"rep": 2,
+"dir": "wb90e3397",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-rust-A2",
+"task": "tasks/poker",
+"lang": "rust",
+"round": "A",
+"rep": 2,
+"dir": "w0e5c1765",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-typescript-B2",
+"task": "tasks/loan",
+"lang": "typescript",
+"round": "B",
+"rep": 2,
+"dir": "wfe91fd88",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-java-A2",
+"task": "tasks/cron",
+"lang": "java",
+"round": "A",
+"rep": 2,
+"dir": "w5a2f2203",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-typescript-B2",
+"task": "tasks/json",
+"lang": "typescript",
+"round": "B",
+"rep": 2,
+"dir": "wc51b0e74",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-typescript-A2",
+"task": "tasks/semver",
+"lang": "typescript",
+"round": "A",
+"rep": 2,
+"dir": "w18d0a240",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-java-B2",
+"task": "tasks/wrap",
+"lang": "java",
+"round": "B",
+"rep": 2,
+"dir": "wc8e48326",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-cpp-A2",
+"task": "tasks/unpack",
+"lang": "cpp",
+"round": "A",
+"rep": 2,
+"dir": "w3234acbd",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-java-A2",
+"task": "tasks/semver",
+"lang": "java",
+"round": "A",
+"rep": 2,
+"dir": "w60aa7768",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-go-B2",
+"task": "tasks/vm",
+"lang": "go",
+"round": "B",
+"rep": 2,
+"dir": "wf9cfa85a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-rust-B2",
+"task": "tasks/template",
+"lang": "rust",
+"round": "B",
+"rep": 2,
+"dir": "w52e37732",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-rust-B2",
+"task": "tasks/wrap",
+"lang": "rust",
+"round": "B",
+"rep": 2,
+"dir": "w68d2f8b4",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-typescript-A2",
+"task": "tasks/merge",
+"lang": "typescript",
+"round": "A",
+"rep": 2,
+"dir": "w38a4c8e8",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-python-B2",
+"task": "tasks/shifts",
+"lang": "python",
+"round": "B",
+"rep": 2,
+"dir": "w1ede5bed",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-java-A2",
+"task": "tasks/merge",
+"lang": "java",
+"round": "A",
+"rep": 2,
+"dir": "w436256f6",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-rust-B2",
+"task": "tasks/shifts",
+"lang": "rust",
+"round": "B",
+"rep": 2,
+"dir": "w2484b552",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-rust-A2",
+"task": "tasks/csvstat",
+"lang": "rust",
+"round": "A",
+"rep": 2,
+"dir": "wad27b560",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-cpp-B2",
+"task": "tasks/merge",
+"lang": "cpp",
+"round": "B",
+"rep": 2,
+"dir": "w7e82c7f2",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-rust-A2",
+"task": "tasks/template",
+"lang": "rust",
+"round": "A",
+"rep": 2,
+"dir": "w04c60e39",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-python-A2",
+"task": "tasks/decimal",
+"lang": "python",
+"round": "A",
+"rep": 2,
+"dir": "w5e3bc6cd",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-rust-A2",
+"task": "tasks/sql",
+"lang": "rust",
+"round": "A",
+"rep": 2,
+"dir": "w87d0eab7",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-typescript-B2",
+"task": "tasks/unpack",
+"lang": "typescript",
+"round": "B",
+"rep": 2,
+"dir": "w79380466",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-java-A2",
+"task": "tasks/wrap",
+"lang": "java",
+"round": "A",
+"rep": 2,
+"dir": "w69723230",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-go-A2",
+"task": "tasks/loan",
+"lang": "go",
+"round": "A",
+"rep": 2,
+"dir": "wd640daf9",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-typescript-B2",
+"task": "tasks/vm",
+"lang": "typescript",
+"round": "B",
+"rep": 2,
+"dir": "wb1d61411",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-go-B2",
+"task": "tasks/wrap",
+"lang": "go",
+"round": "B",
+"rep": 2,
+"dir": "w50023876",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-go-B2",
+"task": "tasks/sql",
+"lang": "go",
+"round": "B",
+"rep": 2,
+"dir": "w47e61c45",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-rust-A2",
+"task": "tasks/cache",
+"lang": "rust",
+"round": "A",
+"rep": 2,
+"dir": "w4ca2f372",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-go-A2",
+"task": "tasks/cron",
+"lang": "go",
+"round": "A",
+"rep": 2,
+"dir": "w8668c03e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-go-A2",
+"task": "tasks/csvstat",
+"lang": "go",
+"round": "A",
+"rep": 2,
+"dir": "wbe8e6856",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-java-A2",
+"task": "tasks/ignore",
+"lang": "java",
+"round": "A",
+"rep": 2,
+"dir": "wcf77c90e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-python-B2",
+"task": "tasks/unpack",
+"lang": "python",
+"round": "B",
+"rep": 2,
+"dir": "w15aa7b07",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-rust-A2",
+"task": "tasks/units",
+"lang": "rust",
+"round": "A",
+"rep": 2,
+"dir": "w4dfad66e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-typescript-B2",
+"task": "tasks/csvstat",
+"lang": "typescript",
+"round": "B",
+"rep": 2,
+"dir": "w405af70b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-rust-B2",
+"task": "tasks/ignore",
+"lang": "rust",
+"round": "B",
+"rep": 2,
+"dir": "w3fe89a24",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-typescript-A2",
+"task": "tasks/csvstat",
+"lang": "typescript",
+"round": "A",
+"rep": 2,
+"dir": "w43d274e8",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-typescript-A2",
+"task": "tasks/units",
+"lang": "typescript",
+"round": "A",
+"rep": 2,
+"dir": "wc1225f0a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-rust-A2",
+"task": "tasks/semver",
+"lang": "rust",
+"round": "A",
+"rep": 2,
+"dir": "wb8f5bb77",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-cpp-B2",
+"task": "tasks/ignore",
+"lang": "cpp",
+"round": "B",
+"rep": 2,
+"dir": "w56fc2df9",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-java-B2",
+"task": "tasks/merge",
+"lang": "java",
+"round": "B",
+"rep": 2,
+"dir": "w197d5bc3",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-rust-A2",
+"task": "tasks/cron",
+"lang": "rust",
+"round": "A",
+"rep": 2,
+"dir": "w8146100d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-cpp-A2",
+"task": "tasks/shifts",
+"lang": "cpp",
+"round": "A",
+"rep": 2,
+"dir": "w0b9fc93b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-cpp-B2",
+"task": "tasks/vm",
+"lang": "cpp",
+"round": "B",
+"rep": 2,
+"dir": "w5adf4d8f",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-python-B2",
+"task": "tasks/semver",
+"lang": "python",
+"round": "B",
+"rep": 2,
+"dir": "wb56b3da0",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-java-B2",
+"task": "tasks/cache",
+"lang": "java",
+"round": "B",
+"rep": 2,
+"dir": "wead198db",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-cpp-B2",
+"task": "tasks/sql",
+"lang": "cpp",
+"round": "B",
+"rep": 2,
+"dir": "w167afe90",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-python-A2",
+"task": "tasks/template",
+"lang": "python",
+"round": "A",
+"rep": 2,
+"dir": "wcff31b46",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-python-A2",
+"task": "tasks/cache",
+"lang": "python",
+"round": "A",
+"rep": 2,
+"dir": "w535d3661",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-python-A2",
+"task": "tasks/poker",
+"lang": "python",
+"round": "A",
+"rep": 2,
+"dir": "wa0db5ed4",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-java-B2",
+"task": "tasks/poker",
+"lang": "java",
+"round": "B",
+"rep": 2,
+"dir": "w6fe75951",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-go-A2",
+"task": "tasks/wrap",
+"lang": "go",
+"round": "A",
+"rep": 2,
+"dir": "w3b8f26af",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-java-B2",
+"task": "tasks/vm",
+"lang": "java",
+"round": "B",
+"rep": 2,
+"dir": "w32fb5f38",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-typescript-A2",
+"task": "tasks/cron",
+"lang": "typescript",
+"round": "A",
+"rep": 2,
+"dir": "w7b562886",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-typescript-B2",
+"task": "tasks/poker",
+"lang": "typescript",
+"round": "B",
+"rep": 2,
+"dir": "wc6caa765",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-go-A2",
+"task": "tasks/semver",
+"lang": "go",
+"round": "A",
+"rep": 2,
+"dir": "w3162fe93",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-java-B2",
+"task": "tasks/ignore",
+"lang": "java",
+"round": "B",
+"rep": 2,
+"dir": "w08f72eea",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-rust-B2",
+"task": "tasks/decimal",
+"lang": "rust",
+"round": "B",
+"rep": 2,
+"dir": "w5552afed",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-go-A2",
+"task": "tasks/units",
+"lang": "go",
+"round": "A",
+"rep": 2,
+"dir": "wfae5fca3",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-rust-A2",
+"task": "tasks/loan",
+"lang": "rust",
+"round": "A",
+"rep": 2,
+"dir": "w214bc98e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-cpp-B2",
+"task": "tasks/cron",
+"lang": "cpp",
+"round": "B",
+"rep": 2,
+"dir": "w906a85cf",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-java-B2",
+"task": "tasks/sql",
+"lang": "java",
+"round": "B",
+"rep": 2,
+"dir": "we99104ca",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-python-A2",
+"task": "tasks/sql",
+"lang": "python",
+"round": "A",
+"rep": 2,
+"dir": "w52f08f8d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-typescript-B2",
+"task": "tasks/wrap",
+"lang": "typescript",
+"round": "B",
+"rep": 2,
+"dir": "w181c855b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-python-B2",
+"task": "tasks/loan",
+"lang": "python",
+"round": "B",
+"rep": 2,
+"dir": "w0cf64c23",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-cpp-A2",
+"task": "tasks/cache",
+"lang": "cpp",
+"round": "A",
+"rep": 2,
+"dir": "wcb0309e9",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-go-B2",
+"task": "tasks/cron",
+"lang": "go",
+"round": "B",
+"rep": 2,
+"dir": "w3c3bfbd0",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-python-B2",
+"task": "tasks/wrap",
+"lang": "python",
+"round": "B",
+"rep": 2,
+"dir": "w5c13d31f",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-cpp-A2",
+"task": "tasks/semver",
+"lang": "cpp",
+"round": "A",
+"rep": 2,
+"dir": "w6a6e2a14",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-rust-B2",
+"task": "tasks/json",
+"lang": "rust",
+"round": "B",
+"rep": 2,
+"dir": "w54df1b82",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-go-B2",
+"task": "tasks/loan",
+"lang": "go",
+"round": "B",
+"rep": 2,
+"dir": "w4b7e1804",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-rust-A2",
+"task": "tasks/decimal",
+"lang": "rust",
+"round": "A",
+"rep": 2,
+"dir": "w9ecb6d8a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-cpp-B2",
+"task": "tasks/poker",
+"lang": "cpp",
+"round": "B",
+"rep": 2,
+"dir": "w47499ef1",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-typescript-B2",
+"task": "tasks/merge",
+"lang": "typescript",
+"round": "B",
+"rep": 2,
+"dir": "w34a56eea",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-go-A2",
+"task": "tasks/poker",
+"lang": "go",
+"round": "A",
+"rep": 2,
+"dir": "w7b40c786",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-cpp-B2",
+"task": "tasks/json",
+"lang": "cpp",
+"round": "B",
+"rep": 2,
+"dir": "wdb5f6f01",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-go-A2",
+"task": "tasks/merge",
+"lang": "go",
+"round": "A",
+"rep": 2,
+"dir": "w63b3be94",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-typescript-B2",
+"task": "tasks/units",
+"lang": "typescript",
+"round": "B",
+"rep": 2,
+"dir": "wf252761c",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-python-B2",
+"task": "tasks/csvstat",
+"lang": "python",
+"round": "B",
+"rep": 2,
+"dir": "w311f2c21",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-go-A2",
+"task": "tasks/roads",
+"lang": "go",
+"round": "A",
+"rep": 2,
+"dir": "w24be1cd6",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-go-A2",
+"task": "tasks/vm",
+"lang": "go",
+"round": "A",
+"rep": 2,
+"dir": "w10e421b5",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-go-A2",
+"task": "tasks/ignore",
+"lang": "go",
+"round": "A",
+"rep": 2,
+"dir": "wd03121f7",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-python-B2",
+"task": "tasks/cache",
+"lang": "python",
+"round": "B",
+"rep": 2,
+"dir": "w084bd41a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-go-B2",
+"task": "tasks/ignore",
+"lang": "go",
+"round": "B",
+"rep": 2,
+"dir": "wea17b3a1",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-python-A2",
+"task": "tasks/shifts",
+"lang": "python",
+"round": "A",
+"rep": 2,
+"dir": "w92947129",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-rust-A2",
+"task": "tasks/merge",
+"lang": "rust",
+"round": "A",
+"rep": 2,
+"dir": "w01c84abe",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-rust-A2",
+"task": "tasks/unpack",
+"lang": "rust",
+"round": "A",
+"rep": 2,
+"dir": "wfd7e709e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-python-B2",
+"task": "tasks/cron",
+"lang": "python",
+"round": "B",
+"rep": 2,
+"dir": "w3531b2de",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-python-B2",
+"task": "tasks/sql",
+"lang": "python",
+"round": "B",
+"rep": 2,
+"dir": "wcaf7c9a0",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-typescript-A2",
+"task": "tasks/template",
+"lang": "typescript",
+"round": "A",
+"rep": 2,
+"dir": "wdeda1282",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-cpp-A2",
+"task": "tasks/csvstat",
+"lang": "cpp",
+"round": "A",
+"rep": 2,
+"dir": "w16e75e6a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-cpp-B2",
+"task": "tasks/loan",
+"lang": "cpp",
+"round": "B",
+"rep": 2,
+"dir": "w71d3c809",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-typescript-B2",
+"task": "tasks/cache",
+"lang": "typescript",
+"round": "B",
+"rep": 2,
+"dir": "w3a45d009",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-cpp-B2",
+"task": "tasks/wrap",
+"lang": "cpp",
+"round": "B",
+"rep": 2,
+"dir": "w8736b0a1",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-python-B2",
+"task": "tasks/vm",
+"lang": "python",
+"round": "B",
+"rep": 2,
+"dir": "wa08fbc3a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-cpp-A2",
+"task": "tasks/template",
+"lang": "cpp",
+"round": "A",
+"rep": 2,
+"dir": "w7324dcb0",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-cpp-B2",
+"task": "tasks/decimal",
+"lang": "cpp",
+"round": "B",
+"rep": 2,
+"dir": "w26241534",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-typescript-A2",
+"task": "tasks/cache",
+"lang": "typescript",
+"round": "A",
+"rep": 2,
+"dir": "w575be764",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-java-A2",
+"task": "tasks/poker",
+"lang": "java",
+"round": "A",
+"rep": 2,
+"dir": "w0689938d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-typescript-A2",
+"task": "tasks/json",
+"lang": "typescript",
+"round": "A",
+"rep": 2,
+"dir": "w72b5bec0",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-python-A2",
+"task": "tasks/ignore",
+"lang": "python",
+"round": "A",
+"rep": 2,
+"dir": "w6b03aa1a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-java-B2",
+"task": "tasks/shifts",
+"lang": "java",
+"round": "B",
+"rep": 2,
+"dir": "w9a235164",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-typescript-B2",
+"task": "tasks/roads",
+"lang": "typescript",
+"round": "B",
+"rep": 2,
+"dir": "wd9b5b9a1",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-cpp-A2",
+"task": "tasks/wrap",
+"lang": "cpp",
+"round": "A",
+"rep": 2,
+"dir": "w88c1a9a1",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-go-B2",
+"task": "tasks/cache",
+"lang": "go",
+"round": "B",
+"rep": 2,
+"dir": "w29ba5248",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-python-A2",
+"task": "tasks/cron",
+"lang": "python",
+"round": "A",
+"rep": 2,
+"dir": "wb37dc65b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-typescript-A2",
+"task": "tasks/roads",
+"lang": "typescript",
+"round": "A",
+"rep": 2,
+"dir": "w1cf07926",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-cpp-A2",
+"task": "tasks/ignore",
+"lang": "cpp",
+"round": "A",
+"rep": 2,
+"dir": "w45abca30",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-python-A2",
+"task": "tasks/semver",
+"lang": "python",
+"round": "A",
+"rep": 2,
+"dir": "wfc127921",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-go-A2",
+"task": "tasks/json",
+"lang": "go",
+"round": "A",
+"rep": 2,
+"dir": "wf39d40a2",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-rust-A2",
+"task": "tasks/roads",
+"lang": "rust",
+"round": "A",
+"rep": 2,
+"dir": "w3dc62eb5",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-java-B2",
+"task": "tasks/semver",
+"lang": "java",
+"round": "B",
+"rep": 2,
+"dir": "wb5b59fe8",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-python-B2",
+"task": "tasks/merge",
+"lang": "python",
+"round": "B",
+"rep": 2,
+"dir": "w26e87a3a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-java-B2",
+"task": "tasks/csvstat",
+"lang": "java",
+"round": "B",
+"rep": 2,
+"dir": "we0c8f03c",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-python-A2",
+"task": "tasks/units",
+"lang": "python",
+"round": "A",
+"rep": 2,
+"dir": "we25fb4a8",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-rust-A2",
+"task": "tasks/vm",
+"lang": "rust",
+"round": "A",
+"rep": 2,
+"dir": "w2f5fb782",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-cpp-A2",
+"task": "tasks/roads",
+"lang": "cpp",
+"round": "A",
+"rep": 2,
+"dir": "w47833fbb",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-go-B2",
+"task": "tasks/decimal",
+"lang": "go",
+"round": "B",
+"rep": 2,
+"dir": "w3fb51e82",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-cpp-A2",
+"task": "tasks/json",
+"lang": "cpp",
+"round": "A",
+"rep": 2,
+"dir": "w74f93086",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-java-B2",
+"task": "tasks/template",
+"lang": "java",
+"round": "B",
+"rep": 2,
+"dir": "wb50d424d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-rust-B2",
+"task": "tasks/csvstat",
+"lang": "rust",
+"round": "B",
+"rep": 2,
+"dir": "we9830fc1",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-python-A2",
+"task": "tasks/wrap",
+"lang": "python",
+"round": "A",
+"rep": 2,
+"dir": "wbe3ad239",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-java-A2",
+"task": "tasks/roads",
+"lang": "java",
+"round": "A",
+"rep": 2,
+"dir": "we217c0d9",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-rust-B2",
+"task": "tasks/poker",
+"lang": "rust",
+"round": "B",
+"rep": 2,
+"dir": "w70b0f423",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-rust-B2",
+"task": "tasks/merge",
+"lang": "rust",
+"round": "B",
+"rep": 2,
+"dir": "wbf61936e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-rust-B2",
+"task": "tasks/semver",
+"lang": "rust",
+"round": "B",
+"rep": 2,
+"dir": "wac4f90d4",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-rust-B2",
+"task": "tasks/vm",
+"lang": "rust",
+"round": "B",
+"rep": 2,
+"dir": "w53ed7c63",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-java-B2",
+"task": "tasks/roads",
+"lang": "java",
+"round": "B",
+"rep": 2,
+"dir": "w05ed102d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-java-B2",
+"task": "tasks/cron",
+"lang": "java",
+"round": "B",
+"rep": 2,
+"dir": "w658baa98",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-typescript-B2",
+"task": "tasks/semver",
+"lang": "typescript",
+"round": "B",
+"rep": 2,
+"dir": "w9f56acb7",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-go-A2",
+"task": "tasks/shifts",
+"lang": "go",
+"round": "A",
+"rep": 2,
+"dir": "wf97dc811",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-go-B2",
+"task": "tasks/template",
+"lang": "go",
+"round": "B",
+"rep": 2,
+"dir": "w072500e1",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-rust-A2",
+"task": "tasks/shifts",
+"lang": "rust",
+"round": "A",
+"rep": 2,
+"dir": "w84073d14",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-java-A2",
+"task": "tasks/units",
+"lang": "java",
+"round": "A",
+"rep": 2,
+"dir": "w77c68f69",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-go-B2",
+"task": "tasks/semver",
+"lang": "go",
+"round": "B",
+"rep": 2,
+"dir": "wf3b6c201",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-go-A2",
+"task": "tasks/sql",
+"lang": "go",
+"round": "A",
+"rep": 2,
+"dir": "wea0ead32",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-go-B2",
+"task": "tasks/merge",
+"lang": "go",
+"round": "B",
+"rep": 2,
+"dir": "w920594f6",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-typescript-A2",
+"task": "tasks/wrap",
+"lang": "typescript",
+"round": "A",
+"rep": 2,
+"dir": "w834a461b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-typescript-A2",
+"task": "tasks/vm",
+"lang": "typescript",
+"round": "A",
+"rep": 2,
+"dir": "w4f514878",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-cpp-A2",
+"task": "tasks/sql",
+"lang": "cpp",
+"round": "A",
+"rep": 2,
+"dir": "w9c793025",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-go-B2",
+"task": "tasks/units",
+"lang": "go",
+"round": "B",
+"rep": 2,
+"dir": "we4ef1091",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-go-A2",
+"task": "tasks/cache",
+"lang": "go",
+"round": "A",
+"rep": 2,
+"dir": "wf1efee1c",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-go-B2",
+"task": "tasks/unpack",
+"lang": "go",
+"round": "B",
+"rep": 2,
+"dir": "wdceeecaa",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-cpp-B2",
+"task": "tasks/shifts",
+"lang": "cpp",
+"round": "B",
+"rep": 2,
+"dir": "wc97f59cb",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-typescript-A2",
+"task": "tasks/decimal",
+"lang": "typescript",
+"round": "A",
+"rep": 2,
+"dir": "w785feb88",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-typescript-A2",
+"task": "tasks/unpack",
+"lang": "typescript",
+"round": "A",
+"rep": 2,
+"dir": "wf2fe137e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-python-B2",
+"task": "tasks/poker",
+"lang": "python",
+"round": "B",
+"rep": 2,
+"dir": "w7b6d638f",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-rust-B2",
+"task": "tasks/units",
+"lang": "rust",
+"round": "B",
+"rep": 2,
+"dir": "wf0abc322",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-typescript-B2",
+"task": "tasks/ignore",
+"lang": "typescript",
+"round": "B",
+"rep": 2,
+"dir": "w644f9f63",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-rust-B2",
+"task": "tasks/roads",
+"lang": "rust",
+"round": "B",
+"rep": 2,
+"dir": "w2cb2dfc4",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-java-A2",
+"task": "tasks/csvstat",
+"lang": "java",
+"round": "A",
+"rep": 2,
+"dir": "wd3fb5f12",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-rust-B2",
+"task": "tasks/unpack",
+"lang": "rust",
+"round": "B",
+"rep": 2,
+"dir": "w4dd9815b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-python-A2",
+"task": "tasks/loan",
+"lang": "python",
+"round": "A",
+"rep": 2,
+"dir": "w9e5387dc",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-cpp-A2",
+"task": "tasks/loan",
+"lang": "cpp",
+"round": "A",
+"rep": 2,
+"dir": "wf7a5cbbd",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-go-A2",
+"task": "tasks/unpack",
+"lang": "go",
+"round": "A",
+"rep": 2,
+"dir": "w7ec29d28",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-java-A2",
+"task": "tasks/sql",
+"lang": "java",
+"round": "A",
+"rep": 2,
+"dir": "w87d2c48a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-java-A2",
+"task": "tasks/decimal",
+"lang": "java",
+"round": "A",
+"rep": 2,
+"dir": "w65c96cd2",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-go-B2",
+"task": "tasks/csvstat",
+"lang": "go",
+"round": "B",
+"rep": 2,
+"dir": "w0763c42f",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-python-A2",
+"task": "tasks/unpack",
+"lang": "python",
+"round": "A",
+"rep": 2,
+"dir": "w406785c7",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-typescript-B2",
+"task": "tasks/template",
+"lang": "typescript",
+"round": "B",
+"rep": 2,
+"dir": "w3ce6ecc6",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-java-A2",
+"task": "tasks/shifts",
+"lang": "java",
+"round": "A",
+"rep": 2,
+"dir": "w8080f51e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-typescript-A2",
+"task": "tasks/sql",
+"lang": "typescript",
+"round": "A",
+"rep": 2,
+"dir": "wc63ca6d6",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-go-B2",
+"task": "tasks/shifts",
+"lang": "go",
+"round": "B",
+"rep": 2,
+"dir": "we9622f33",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-cpp-B2",
+"task": "tasks/template",
+"lang": "cpp",
+"round": "B",
+"rep": 2,
+"dir": "w63620a90",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-python-B2",
+"task": "tasks/decimal",
+"lang": "python",
+"round": "B",
+"rep": 2,
+"dir": "w7bdf279b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-go-B2",
+"task": "tasks/poker",
+"lang": "go",
+"round": "B",
+"rep": 2,
+"dir": "w19eb3b50",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-typescript-B2",
+"task": "tasks/cron",
+"lang": "typescript",
+"round": "B",
+"rep": 2,
+"dir": "w3be57c41",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-rust-B2",
+"task": "tasks/cache",
+"lang": "rust",
+"round": "B",
+"rep": 2,
+"dir": "wf1936a3e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-typescript-B2",
+"task": "tasks/decimal",
+"lang": "typescript",
+"round": "B",
+"rep": 2,
+"dir": "we9d33d9a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-java-A2",
+"task": "tasks/vm",
+"lang": "java",
+"round": "A",
+"rep": 2,
+"dir": "wbbe847a1",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-cpp-A3",
+"task": "tasks/wrap",
+"lang": "cpp",
+"round": "A",
+"rep": 3,
+"dir": "w2bf4095f",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-cpp-B3",
+"task": "tasks/semver",
+"lang": "cpp",
+"round": "B",
+"rep": 3,
+"dir": "wbc0d8754",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-typescript-A3",
+"task": "tasks/units",
+"lang": "typescript",
+"round": "A",
+"rep": 3,
+"dir": "w3cb68706",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-typescript-B3",
+"task": "tasks/json",
+"lang": "typescript",
+"round": "B",
+"rep": 3,
+"dir": "wbf891d18",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-go-B3",
+"task": "tasks/unpack",
+"lang": "go",
+"round": "B",
+"rep": 3,
+"dir": "w5c6db5fb",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-typescript-A3",
+"task": "tasks/unpack",
+"lang": "typescript",
+"round": "A",
+"rep": 3,
+"dir": "w3d84418c",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-typescript-B3",
+"task": "tasks/unpack",
+"lang": "typescript",
+"round": "B",
+"rep": 3,
+"dir": "w09ce6d2f",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-cpp-A3",
+"task": "tasks/roads",
+"lang": "cpp",
+"round": "A",
+"rep": 3,
+"dir": "w89a87808",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-rust-B3",
+"task": "tasks/template",
+"lang": "rust",
+"round": "B",
+"rep": 3,
+"dir": "wc7da9693",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-rust-A3",
+"task": "tasks/template",
+"lang": "rust",
+"round": "A",
+"rep": 3,
+"dir": "w2650cf39",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-python-A3",
+"task": "tasks/merge",
+"lang": "python",
+"round": "A",
+"rep": 3,
+"dir": "we12d2c68",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-go-A3",
+"task": "tasks/loan",
+"lang": "go",
+"round": "A",
+"rep": 3,
+"dir": "w5d88a23c",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-python-A3",
+"task": "tasks/roads",
+"lang": "python",
+"round": "A",
+"rep": 3,
+"dir": "w77a4f400",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-typescript-B3",
+"task": "tasks/sql",
+"lang": "typescript",
+"round": "B",
+"rep": 3,
+"dir": "w49a4644e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-python-B3",
+"task": "tasks/cron",
+"lang": "python",
+"round": "B",
+"rep": 3,
+"dir": "wd88112b4",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-rust-B3",
+"task": "tasks/units",
+"lang": "rust",
+"round": "B",
+"rep": 3,
+"dir": "w5f63bfee",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-java-B3",
+"task": "tasks/poker",
+"lang": "java",
+"round": "B",
+"rep": 3,
+"dir": "w53b8e751",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-rust-B3",
+"task": "tasks/shifts",
+"lang": "rust",
+"round": "B",
+"rep": 3,
+"dir": "w6230cbcb",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-cpp-B3",
+"task": "tasks/poker",
+"lang": "cpp",
+"round": "B",
+"rep": 3,
+"dir": "wd0e77e0a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-rust-A3",
+"task": "tasks/shifts",
+"lang": "rust",
+"round": "A",
+"rep": 3,
+"dir": "wc5283a6a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-python-A3",
+"task": "tasks/decimal",
+"lang": "python",
+"round": "A",
+"rep": 3,
+"dir": "wdbfed3c9",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-typescript-B3",
+"task": "tasks/shifts",
+"lang": "typescript",
+"round": "B",
+"rep": 3,
+"dir": "wc572ba58",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-cpp-B3",
+"task": "tasks/cron",
+"lang": "cpp",
+"round": "B",
+"rep": 3,
+"dir": "w0f9dda06",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-python-B3",
+"task": "tasks/units",
+"lang": "python",
+"round": "B",
+"rep": 3,
+"dir": "wa9ebe70b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-typescript-B3",
+"task": "tasks/loan",
+"lang": "typescript",
+"round": "B",
+"rep": 3,
+"dir": "w7ecb667c",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-cpp-A3",
+"task": "tasks/template",
+"lang": "cpp",
+"round": "A",
+"rep": 3,
+"dir": "w1b83b26c",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-go-B3",
+"task": "tasks/sql",
+"lang": "go",
+"round": "B",
+"rep": 3,
+"dir": "w409d841a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-go-B3",
+"task": "tasks/decimal",
+"lang": "go",
+"round": "B",
+"rep": 3,
+"dir": "wd81e19c8",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-python-B3",
+"task": "tasks/roads",
+"lang": "python",
+"round": "B",
+"rep": 3,
+"dir": "wb748667b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-java-B3",
+"task": "tasks/decimal",
+"lang": "java",
+"round": "B",
+"rep": 3,
+"dir": "w23fb3d33",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-java-B3",
+"task": "tasks/template",
+"lang": "java",
+"round": "B",
+"rep": 3,
+"dir": "we6f66a15",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-go-A3",
+"task": "tasks/units",
+"lang": "go",
+"round": "A",
+"rep": 3,
+"dir": "w576823c4",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-go-A3",
+"task": "tasks/csvstat",
+"lang": "go",
+"round": "A",
+"rep": 3,
+"dir": "w991f7a86",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-typescript-A3",
+"task": "tasks/loan",
+"lang": "typescript",
+"round": "A",
+"rep": 3,
+"dir": "wf3cbf429",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-cpp-B3",
+"task": "tasks/cache",
+"lang": "cpp",
+"round": "B",
+"rep": 3,
+"dir": "w5cdf7d2e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-cpp-A3",
+"task": "tasks/units",
+"lang": "cpp",
+"round": "A",
+"rep": 3,
+"dir": "w220572dd",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-cpp-B3",
+"task": "tasks/loan",
+"lang": "cpp",
+"round": "B",
+"rep": 3,
+"dir": "wbb17b0f4",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-go-B3",
+"task": "tasks/vm",
+"lang": "go",
+"round": "B",
+"rep": 3,
+"dir": "w9c0431f6",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-java-B3",
+"task": "tasks/csvstat",
+"lang": "java",
+"round": "B",
+"rep": 3,
+"dir": "wbd3aa836",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-rust-B3",
+"task": "tasks/sql",
+"lang": "rust",
+"round": "B",
+"rep": 3,
+"dir": "wc8a888d4",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-cpp-B3",
+"task": "tasks/roads",
+"lang": "cpp",
+"round": "B",
+"rep": 3,
+"dir": "w118c2615",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-typescript-B3",
+"task": "tasks/cache",
+"lang": "typescript",
+"round": "B",
+"rep": 3,
+"dir": "w63c1a1a8",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-typescript-B3",
+"task": "tasks/roads",
+"lang": "typescript",
+"round": "B",
+"rep": 3,
+"dir": "w9c8dd110",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-java-A3",
+"task": "tasks/json",
+"lang": "java",
+"round": "A",
+"rep": 3,
+"dir": "wa4228379",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-typescript-B3",
+"task": "tasks/vm",
+"lang": "typescript",
+"round": "B",
+"rep": 3,
+"dir": "w070fc256",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-go-A3",
+"task": "tasks/sql",
+"lang": "go",
+"round": "A",
+"rep": 3,
+"dir": "wdbdffcec",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-java-A3",
+"task": "tasks/cache",
+"lang": "java",
+"round": "A",
+"rep": 3,
+"dir": "w8fc7b029",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-rust-B3",
+"task": "tasks/vm",
+"lang": "rust",
+"round": "B",
+"rep": 3,
+"dir": "w4966944e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-python-A3",
+"task": "tasks/cron",
+"lang": "python",
+"round": "A",
+"rep": 3,
+"dir": "w15b63d18",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-python-A3",
+"task": "tasks/csvstat",
+"lang": "python",
+"round": "A",
+"rep": 3,
+"dir": "w54c780ec",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-cpp-B3",
+"task": "tasks/wrap",
+"lang": "cpp",
+"round": "B",
+"rep": 3,
+"dir": "wff1c6925",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-rust-A3",
+"task": "tasks/json",
+"lang": "rust",
+"round": "A",
+"rep": 3,
+"dir": "w447c0146",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-python-B3",
+"task": "tasks/vm",
+"lang": "python",
+"round": "B",
+"rep": 3,
+"dir": "w624a5e2b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-typescript-B3",
+"task": "tasks/csvstat",
+"lang": "typescript",
+"round": "B",
+"rep": 3,
+"dir": "wa1c1df21",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-rust-A3",
+"task": "tasks/cron",
+"lang": "rust",
+"round": "A",
+"rep": 3,
+"dir": "w4d6298ba",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-java-A3",
+"task": "tasks/template",
+"lang": "java",
+"round": "A",
+"rep": 3,
+"dir": "w9d8295fe",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-typescript-A3",
+"task": "tasks/csvstat",
+"lang": "typescript",
+"round": "A",
+"rep": 3,
+"dir": "w3561fee6",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-typescript-B3",
+"task": "tasks/semver",
+"lang": "typescript",
+"round": "B",
+"rep": 3,
+"dir": "wd165a9e3",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-java-B3",
+"task": "tasks/loan",
+"lang": "java",
+"round": "B",
+"rep": 3,
+"dir": "w0061a9be",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-go-B3",
+"task": "tasks/csvstat",
+"lang": "go",
+"round": "B",
+"rep": 3,
+"dir": "w5cc1c95f",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-java-A3",
+"task": "tasks/unpack",
+"lang": "java",
+"round": "A",
+"rep": 3,
+"dir": "w07b4540a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-python-B3",
+"task": "tasks/decimal",
+"lang": "python",
+"round": "B",
+"rep": 3,
+"dir": "wd936221f",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-python-B3",
+"task": "tasks/ignore",
+"lang": "python",
+"round": "B",
+"rep": 3,
+"dir": "w5e5b5a07",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-python-B3",
+"task": "tasks/merge",
+"lang": "python",
+"round": "B",
+"rep": 3,
+"dir": "w76784944",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-cpp-B3",
+"task": "tasks/merge",
+"lang": "cpp",
+"round": "B",
+"rep": 3,
+"dir": "w775cabde",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-java-A3",
+"task": "tasks/decimal",
+"lang": "java",
+"round": "A",
+"rep": 3,
+"dir": "w2af5b61b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-typescript-A3",
+"task": "tasks/poker",
+"lang": "typescript",
+"round": "A",
+"rep": 3,
+"dir": "wc8a7cd9a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-typescript-A3",
+"task": "tasks/semver",
+"lang": "typescript",
+"round": "A",
+"rep": 3,
+"dir": "w8eb73d7b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-cpp-A3",
+"task": "tasks/loan",
+"lang": "cpp",
+"round": "A",
+"rep": 3,
+"dir": "wbc2681c5",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-cpp-A3",
+"task": "tasks/decimal",
+"lang": "cpp",
+"round": "A",
+"rep": 3,
+"dir": "wc1215b88",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-typescript-A3",
+"task": "tasks/cache",
+"lang": "typescript",
+"round": "A",
+"rep": 3,
+"dir": "wb036c3d1",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-java-B3",
+"task": "tasks/semver",
+"lang": "java",
+"round": "B",
+"rep": 3,
+"dir": "wc631d694",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-go-B3",
+"task": "tasks/cache",
+"lang": "go",
+"round": "B",
+"rep": 3,
+"dir": "w82306bb1",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-cpp-B3",
+"task": "tasks/json",
+"lang": "cpp",
+"round": "B",
+"rep": 3,
+"dir": "w5da948e8",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-java-B3",
+"task": "tasks/unpack",
+"lang": "java",
+"round": "B",
+"rep": 3,
+"dir": "w7f32f315",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-rust-A3",
+"task": "tasks/merge",
+"lang": "rust",
+"round": "A",
+"rep": 3,
+"dir": "w4c2471bf",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-python-A3",
+"task": "tasks/units",
+"lang": "python",
+"round": "A",
+"rep": 3,
+"dir": "w87949e66",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-typescript-B3",
+"task": "tasks/merge",
+"lang": "typescript",
+"round": "B",
+"rep": 3,
+"dir": "w10aa976e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-java-B3",
+"task": "tasks/units",
+"lang": "java",
+"round": "B",
+"rep": 3,
+"dir": "w138c6a79",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-rust-B3",
+"task": "tasks/unpack",
+"lang": "rust",
+"round": "B",
+"rep": 3,
+"dir": "wc01450ca",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-go-B3",
+"task": "tasks/wrap",
+"lang": "go",
+"round": "B",
+"rep": 3,
+"dir": "wa3b5f3d4",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-cpp-A3",
+"task": "tasks/shifts",
+"lang": "cpp",
+"round": "A",
+"rep": 3,
+"dir": "wfe33141b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-rust-B3",
+"task": "tasks/csvstat",
+"lang": "rust",
+"round": "B",
+"rep": 3,
+"dir": "w5e1cb025",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-python-B3",
+"task": "tasks/csvstat",
+"lang": "python",
+"round": "B",
+"rep": 3,
+"dir": "w38c59833",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-java-A3",
+"task": "tasks/roads",
+"lang": "java",
+"round": "A",
+"rep": 3,
+"dir": "w89c9ba1d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-cpp-A3",
+"task": "tasks/sql",
+"lang": "cpp",
+"round": "A",
+"rep": 3,
+"dir": "wada901cf",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-typescript-A3",
+"task": "tasks/ignore",
+"lang": "typescript",
+"round": "A",
+"rep": 3,
+"dir": "wdc11a948",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-java-B3",
+"task": "tasks/vm",
+"lang": "java",
+"round": "B",
+"rep": 3,
+"dir": "wd09d4ddd",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-go-A3",
+"task": "tasks/ignore",
+"lang": "go",
+"round": "A",
+"rep": 3,
+"dir": "w7212b534",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-python-B3",
+"task": "tasks/wrap",
+"lang": "python",
+"round": "B",
+"rep": 3,
+"dir": "wefc786a6",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-python-A3",
+"task": "tasks/poker",
+"lang": "python",
+"round": "A",
+"rep": 3,
+"dir": "w35e64b60",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-rust-A3",
+"task": "tasks/poker",
+"lang": "rust",
+"round": "A",
+"rep": 3,
+"dir": "w42c566dc",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-python-A3",
+"task": "tasks/loan",
+"lang": "python",
+"round": "A",
+"rep": 3,
+"dir": "waebd0645",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-rust-A3",
+"task": "tasks/sql",
+"lang": "rust",
+"round": "A",
+"rep": 3,
+"dir": "w11fa85e5",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-go-A3",
+"task": "tasks/poker",
+"lang": "go",
+"round": "A",
+"rep": 3,
+"dir": "wdc0cb6d2",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-go-A3",
+"task": "tasks/decimal",
+"lang": "go",
+"round": "A",
+"rep": 3,
+"dir": "wae79e92d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-python-A3",
+"task": "tasks/shifts",
+"lang": "python",
+"round": "A",
+"rep": 3,
+"dir": "w7ecc84ff",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-cpp-A3",
+"task": "tasks/csvstat",
+"lang": "cpp",
+"round": "A",
+"rep": 3,
+"dir": "w4dc87859",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-cpp-A3",
+"task": "tasks/merge",
+"lang": "cpp",
+"round": "A",
+"rep": 3,
+"dir": "w5d9501fd",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-typescript-B3",
+"task": "tasks/poker",
+"lang": "typescript",
+"round": "B",
+"rep": 3,
+"dir": "w0e0efd4a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-cpp-A3",
+"task": "tasks/ignore",
+"lang": "cpp",
+"round": "A",
+"rep": 3,
+"dir": "w583f2266",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-typescript-A3",
+"task": "tasks/vm",
+"lang": "typescript",
+"round": "A",
+"rep": 3,
+"dir": "waf03d965",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-rust-B3",
+"task": "tasks/semver",
+"lang": "rust",
+"round": "B",
+"rep": 3,
+"dir": "w732f8036",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-typescript-A3",
+"task": "tasks/merge",
+"lang": "typescript",
+"round": "A",
+"rep": 3,
+"dir": "w9178b7cb",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-java-B3",
+"task": "tasks/roads",
+"lang": "java",
+"round": "B",
+"rep": 3,
+"dir": "w367e10dd",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-python-A3",
+"task": "tasks/vm",
+"lang": "python",
+"round": "A",
+"rep": 3,
+"dir": "w05aed057",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-go-B3",
+"task": "tasks/semver",
+"lang": "go",
+"round": "B",
+"rep": 3,
+"dir": "w07ee2fe3",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-cpp-A3",
+"task": "tasks/cron",
+"lang": "cpp",
+"round": "A",
+"rep": 3,
+"dir": "w5d347b17",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-rust-A3",
+"task": "tasks/csvstat",
+"lang": "rust",
+"round": "A",
+"rep": 3,
+"dir": "w2e3d5d80",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-java-A3",
+"task": "tasks/units",
+"lang": "java",
+"round": "A",
+"rep": 3,
+"dir": "waba4625e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-rust-A3",
+"task": "tasks/semver",
+"lang": "rust",
+"round": "A",
+"rep": 3,
+"dir": "waa36f979",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-python-A3",
+"task": "tasks/ignore",
+"lang": "python",
+"round": "A",
+"rep": 3,
+"dir": "w8a74a04a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-cpp-B3",
+"task": "tasks/shifts",
+"lang": "cpp",
+"round": "B",
+"rep": 3,
+"dir": "wdbeb2c73",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-cpp-A3",
+"task": "tasks/poker",
+"lang": "cpp",
+"round": "A",
+"rep": 3,
+"dir": "w1ca8af06",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-cpp-B3",
+"task": "tasks/ignore",
+"lang": "cpp",
+"round": "B",
+"rep": 3,
+"dir": "w10d69b1b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-go-B3",
+"task": "tasks/roads",
+"lang": "go",
+"round": "B",
+"rep": 3,
+"dir": "w7e88d019",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-python-B3",
+"task": "tasks/loan",
+"lang": "python",
+"round": "B",
+"rep": 3,
+"dir": "wd510e202",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-go-A3",
+"task": "tasks/cache",
+"lang": "go",
+"round": "A",
+"rep": 3,
+"dir": "w6f75950a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-cpp-B3",
+"task": "tasks/units",
+"lang": "cpp",
+"round": "B",
+"rep": 3,
+"dir": "w70df78bf",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-typescript-B3",
+"task": "tasks/cron",
+"lang": "typescript",
+"round": "B",
+"rep": 3,
+"dir": "w9bc66616",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-java-B3",
+"task": "tasks/cron",
+"lang": "java",
+"round": "B",
+"rep": 3,
+"dir": "w2979ee48",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-java-A3",
+"task": "tasks/sql",
+"lang": "java",
+"round": "A",
+"rep": 3,
+"dir": "w8c8fc7d4",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-go-A3",
+"task": "tasks/roads",
+"lang": "go",
+"round": "A",
+"rep": 3,
+"dir": "wba9c1ba3",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-cpp-A3",
+"task": "tasks/json",
+"lang": "cpp",
+"round": "A",
+"rep": 3,
+"dir": "w4e1db1b2",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-rust-A3",
+"task": "tasks/vm",
+"lang": "rust",
+"round": "A",
+"rep": 3,
+"dir": "wf013e6b6",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-cpp-B3",
+"task": "tasks/vm",
+"lang": "cpp",
+"round": "B",
+"rep": 3,
+"dir": "wfa7d023d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-cpp-A3",
+"task": "tasks/cache",
+"lang": "cpp",
+"round": "A",
+"rep": 3,
+"dir": "w9f432dfd",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-typescript-A3",
+"task": "tasks/cron",
+"lang": "typescript",
+"round": "A",
+"rep": 3,
+"dir": "w9830cf89",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-java-B3",
+"task": "tasks/sql",
+"lang": "java",
+"round": "B",
+"rep": 3,
+"dir": "wfdd4dbdf",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-rust-A3",
+"task": "tasks/decimal",
+"lang": "rust",
+"round": "A",
+"rep": 3,
+"dir": "w427f3017",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-go-B3",
+"task": "tasks/shifts",
+"lang": "go",
+"round": "B",
+"rep": 3,
+"dir": "w806ec6d7",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-cpp-A3",
+"task": "tasks/vm",
+"lang": "cpp",
+"round": "A",
+"rep": 3,
+"dir": "wd5464b6f",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-rust-A3",
+"task": "tasks/roads",
+"lang": "rust",
+"round": "A",
+"rep": 3,
+"dir": "w9a4bb716",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-python-B3",
+"task": "tasks/cache",
+"lang": "python",
+"round": "B",
+"rep": 3,
+"dir": "w64fc9b0e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-rust-A3",
+"task": "tasks/unpack",
+"lang": "rust",
+"round": "A",
+"rep": 3,
+"dir": "w426690e5",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-go-A3",
+"task": "tasks/semver",
+"lang": "go",
+"round": "A",
+"rep": 3,
+"dir": "w7d5951b5",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-typescript-B3",
+"task": "tasks/ignore",
+"lang": "typescript",
+"round": "B",
+"rep": 3,
+"dir": "waee379f7",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-typescript-A3",
+"task": "tasks/decimal",
+"lang": "typescript",
+"round": "A",
+"rep": 3,
+"dir": "w03152c98",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-typescript-A3",
+"task": "tasks/template",
+"lang": "typescript",
+"round": "A",
+"rep": 3,
+"dir": "w66f1fe0c",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-rust-B3",
+"task": "tasks/json",
+"lang": "rust",
+"round": "B",
+"rep": 3,
+"dir": "w764b0924",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-rust-B3",
+"task": "tasks/loan",
+"lang": "rust",
+"round": "B",
+"rep": 3,
+"dir": "w450b13aa",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-typescript-A3",
+"task": "tasks/wrap",
+"lang": "typescript",
+"round": "A",
+"rep": 3,
+"dir": "w0b1cef52",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-java-B3",
+"task": "tasks/shifts",
+"lang": "java",
+"round": "B",
+"rep": 3,
+"dir": "wbb39e9a6",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-rust-B3",
+"task": "tasks/wrap",
+"lang": "rust",
+"round": "B",
+"rep": 3,
+"dir": "w29fb5bab",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-typescript-A3",
+"task": "tasks/sql",
+"lang": "typescript",
+"round": "A",
+"rep": 3,
+"dir": "w75449e8a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-go-B3",
+"task": "tasks/template",
+"lang": "go",
+"round": "B",
+"rep": 3,
+"dir": "w9d38ce33",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-typescript-A3",
+"task": "tasks/json",
+"lang": "typescript",
+"round": "A",
+"rep": 3,
+"dir": "wbec2d9de",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-python-B3",
+"task": "tasks/unpack",
+"lang": "python",
+"round": "B",
+"rep": 3,
+"dir": "wfce5d008",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-python-B3",
+"task": "tasks/shifts",
+"lang": "python",
+"round": "B",
+"rep": 3,
+"dir": "wef16fb9b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-go-A3",
+"task": "tasks/json",
+"lang": "go",
+"round": "A",
+"rep": 3,
+"dir": "wbe7a2e6c",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-python-B3",
+"task": "tasks/sql",
+"lang": "python",
+"round": "B",
+"rep": 3,
+"dir": "w2afd99e9",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-go-A3",
+"task": "tasks/vm",
+"lang": "go",
+"round": "A",
+"rep": 3,
+"dir": "w0494cbd1",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-python-A3",
+"task": "tasks/semver",
+"lang": "python",
+"round": "A",
+"rep": 3,
+"dir": "wcc38498f",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-go-A3",
+"task": "tasks/cron",
+"lang": "go",
+"round": "A",
+"rep": 3,
+"dir": "w20b9f182",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-typescript-B3",
+"task": "tasks/decimal",
+"lang": "typescript",
+"round": "B",
+"rep": 3,
+"dir": "wd9479d77",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-java-A3",
+"task": "tasks/shifts",
+"lang": "java",
+"round": "A",
+"rep": 3,
+"dir": "wdbd8f178",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-typescript-B3",
+"task": "tasks/units",
+"lang": "typescript",
+"round": "B",
+"rep": 3,
+"dir": "w41c8a0c4",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-python-A3",
+"task": "tasks/json",
+"lang": "python",
+"round": "A",
+"rep": 3,
+"dir": "w12168046",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-java-A3",
+"task": "tasks/merge",
+"lang": "java",
+"round": "A",
+"rep": 3,
+"dir": "w61b5841c",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-python-B3",
+"task": "tasks/semver",
+"lang": "python",
+"round": "B",
+"rep": 3,
+"dir": "w9481368f",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-go-A3",
+"task": "tasks/template",
+"lang": "go",
+"round": "A",
+"rep": 3,
+"dir": "wc75f3d63",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-go-B3",
+"task": "tasks/ignore",
+"lang": "go",
+"round": "B",
+"rep": 3,
+"dir": "w0d37fb7b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-rust-A3",
+"task": "tasks/ignore",
+"lang": "rust",
+"round": "A",
+"rep": 3,
+"dir": "wc9098290",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-java-B3",
+"task": "tasks/json",
+"lang": "java",
+"round": "B",
+"rep": 3,
+"dir": "w25775ad2",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-python-A3",
+"task": "tasks/sql",
+"lang": "python",
+"round": "A",
+"rep": 3,
+"dir": "wf521ed2d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-rust-B3",
+"task": "tasks/roads",
+"lang": "rust",
+"round": "B",
+"rep": 3,
+"dir": "w3d607916",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-cpp-B3",
+"task": "tasks/template",
+"lang": "cpp",
+"round": "B",
+"rep": 3,
+"dir": "wdd8df33a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-go-B3",
+"task": "tasks/merge",
+"lang": "go",
+"round": "B",
+"rep": 3,
+"dir": "w367d684c",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-go-A3",
+"task": "tasks/wrap",
+"lang": "go",
+"round": "A",
+"rep": 3,
+"dir": "w1e075882",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "vm-java-A3",
+"task": "tasks/vm",
+"lang": "java",
+"round": "A",
+"rep": 3,
+"dir": "wfcb37aac",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-typescript-A3",
+"task": "tasks/shifts",
+"lang": "typescript",
+"round": "A",
+"rep": 3,
+"dir": "w93b27d2c",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-python-A3",
+"task": "tasks/wrap",
+"lang": "python",
+"round": "A",
+"rep": 3,
+"dir": "we169e716",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-go-B3",
+"task": "tasks/units",
+"lang": "go",
+"round": "B",
+"rep": 3,
+"dir": "w2932dbad",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-rust-A3",
+"task": "tasks/loan",
+"lang": "rust",
+"round": "A",
+"rep": 3,
+"dir": "wb98104ed",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-rust-B3",
+"task": "tasks/poker",
+"lang": "rust",
+"round": "B",
+"rep": 3,
+"dir": "w9fc5499e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-rust-A3",
+"task": "tasks/wrap",
+"lang": "rust",
+"round": "A",
+"rep": 3,
+"dir": "w0cba99cf",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-java-B3",
+"task": "tasks/merge",
+"lang": "java",
+"round": "B",
+"rep": 3,
+"dir": "w8c1d4de1",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-rust-B3",
+"task": "tasks/cron",
+"lang": "rust",
+"round": "B",
+"rep": 3,
+"dir": "w18013a6e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-go-B3",
+"task": "tasks/json",
+"lang": "go",
+"round": "B",
+"rep": 3,
+"dir": "w5f7c369d",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-python-B3",
+"task": "tasks/template",
+"lang": "python",
+"round": "B",
+"rep": 3,
+"dir": "w7f3e83f7",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "json-python-B3",
+"task": "tasks/json",
+"lang": "python",
+"round": "B",
+"rep": 3,
+"dir": "wfb91b18b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-java-A3",
+"task": "tasks/cron",
+"lang": "java",
+"round": "A",
+"rep": 3,
+"dir": "w4e54ba43",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-go-A3",
+"task": "tasks/merge",
+"lang": "go",
+"round": "A",
+"rep": 3,
+"dir": "wda5d00a8",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "merge-rust-B3",
+"task": "tasks/merge",
+"lang": "rust",
+"round": "B",
+"rep": 3,
+"dir": "wbfbba2da",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "shifts-go-A3",
+"task": "tasks/shifts",
+"lang": "go",
+"round": "A",
+"rep": 3,
+"dir": "w7e5296b4",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-python-B3",
+"task": "tasks/poker",
+"lang": "python",
+"round": "B",
+"rep": 3,
+"dir": "w0f60057a",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-rust-B3",
+"task": "tasks/cache",
+"lang": "rust",
+"round": "B",
+"rep": 3,
+"dir": "w218ba0d9",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cron-go-B3",
+"task": "tasks/cron",
+"lang": "go",
+"round": "B",
+"rep": 3,
+"dir": "w10bc2055",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-rust-B3",
+"task": "tasks/ignore",
+"lang": "rust",
+"round": "B",
+"rep": 3,
+"dir": "wa709c2c0",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-cpp-B3",
+"task": "tasks/csvstat",
+"lang": "cpp",
+"round": "B",
+"rep": 3,
+"dir": "w79d642e4",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-python-A3",
+"task": "tasks/template",
+"lang": "python",
+"round": "A",
+"rep": 3,
+"dir": "wc366dcec",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-python-A3",
+"task": "tasks/unpack",
+"lang": "python",
+"round": "A",
+"rep": 3,
+"dir": "w3f2d1ca8",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-go-B3",
+"task": "tasks/loan",
+"lang": "go",
+"round": "B",
+"rep": 3,
+"dir": "w03f66cb5",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-java-B3",
+"task": "tasks/cache",
+"lang": "java",
+"round": "B",
+"rep": 3,
+"dir": "wa023845e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-typescript-B3",
+"task": "tasks/wrap",
+"lang": "typescript",
+"round": "B",
+"rep": 3,
+"dir": "w4964f049",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-cpp-A3",
+"task": "tasks/semver",
+"lang": "cpp",
+"round": "A",
+"rep": 3,
+"dir": "w66790350",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-java-B3",
+"task": "tasks/wrap",
+"lang": "java",
+"round": "B",
+"rep": 3,
+"dir": "wca83b531",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-java-A3",
+"task": "tasks/ignore",
+"lang": "java",
+"round": "A",
+"rep": 3,
+"dir": "w4e71fe3f",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "wrap-java-A3",
+"task": "tasks/wrap",
+"lang": "java",
+"round": "A",
+"rep": 3,
+"dir": "w0f0008a3",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "units-rust-A3",
+"task": "tasks/units",
+"lang": "rust",
+"round": "A",
+"rep": 3,
+"dir": "wadae6f50",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "template-typescript-B3",
+"task": "tasks/template",
+"lang": "typescript",
+"round": "B",
+"rep": 3,
+"dir": "wbde7d5b0",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "csvstat-java-A3",
+"task": "tasks/csvstat",
+"lang": "java",
+"round": "A",
+"rep": 3,
+"dir": "wef69d206",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-cpp-B3",
+"task": "tasks/unpack",
+"lang": "cpp",
+"round": "B",
+"rep": 3,
+"dir": "wd730fa3c",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "roads-typescript-A3",
+"task": "tasks/roads",
+"lang": "typescript",
+"round": "A",
+"rep": 3,
+"dir": "w01939311",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "sql-cpp-B3",
+"task": "tasks/sql",
+"lang": "cpp",
+"round": "B",
+"rep": 3,
+"dir": "wc43d60e6",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-go-A3",
+"task": "tasks/unpack",
+"lang": "go",
+"round": "A",
+"rep": 3,
+"dir": "wb502b21e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-go-B3",
+"task": "tasks/poker",
+"lang": "go",
+"round": "B",
+"rep": 3,
+"dir": "w31c47273",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-python-A3",
+"task": "tasks/cache",
+"lang": "python",
+"round": "A",
+"rep": 3,
+"dir": "wafb879cf",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "semver-java-A3",
+"task": "tasks/semver",
+"lang": "java",
+"round": "A",
+"rep": 3,
+"dir": "w156f01cc",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "ignore-java-B3",
+"task": "tasks/ignore",
+"lang": "java",
+"round": "B",
+"rep": 3,
+"dir": "wd8ef6f4b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "poker-java-A3",
+"task": "tasks/poker",
+"lang": "java",
+"round": "A",
+"rep": 3,
+"dir": "w4bfdf543",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-cpp-B3",
+"task": "tasks/decimal",
+"lang": "cpp",
+"round": "B",
+"rep": 3,
+"dir": "wc0352a1e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "cache-rust-A3",
+"task": "tasks/cache",
+"lang": "rust",
+"round": "A",
+"rep": 3,
+"dir": "w36fd235e",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "decimal-rust-B3",
+"task": "tasks/decimal",
+"lang": "rust",
+"round": "B",
+"rep": 3,
+"dir": "w1025dcc1",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "unpack-cpp-A3",
+"task": "tasks/unpack",
+"lang": "cpp",
+"round": "A",
+"rep": 3,
+"dir": "wd5567922",
+"model": "claude-haiku-5-5",
+"effort": "high"
+},
+{
+"id": "loan-java-A3",
+"task": "tasks/loan",
+"lang": "java",
+"round": "A",
+"rep": 3,
+"dir": "w9e445e8b",
+"model": "claude-haiku-5-5",
+"effort": "high"
+}
+]

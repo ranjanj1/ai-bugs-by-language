@@ -1,0 +1,23 @@
+; sum of squares
+.input 3, -4, 5
+total: .word 0
+loop: in r1
+      jc done
+      mov r2, r1
+      mul r2, r1
+      ld r3, [total]
+      add r3, r2
+      st r3, [total]
+      jmp loop
+done: ld r0, [total]
+      out r0
+      mov r4, #0x7fffffff
+      add r4, #1
+      trap bad
+      udiv r4, #0
+      halt
+bad:  mov r5, #msg+1
+      ldb r6, [r5]
+      outc r6
+      halt
+msg: .text "hé\n"

@@ -1,0 +1,109 @@
+TRAIN 3
+a
+b
+ a     b a bac   acaa  aac
+a bba
+ bb 
+ cc bbacc bcbccabcbaccbca c c b ababbcaa cb bb    aacaaaacb bababc acccca 
+
+bbc 
+abb
+ b aa b a  c baba aabaac 
+bbc baccac 
+ca cc
+ccab c cbc  cc b acba c accccc bcbb bb
+bc aa ab ababcaa  cabcacaabcabacbcccaac bbc b aabacbcbaaabbccb aabb
+b 
+b
+ 
+c  c cbcc bc cb b  ac aaccc abaab b acaccaca bb ccc cabcaabc c bcbca cc cc   a  cbac 
+ bbbaacbb cbaaa
+bccaaabccaabcca baab  
+bab
+c ac baca cbba cccca bbba bcba c  cbb abcbbb bcbca cbb ac ccaa   a cbaacc abaa caabbaacc c
+b ca  ba   babcc a 
+cbcca cab  cb aacab aab
+ cbb 
+acc
+ aa 
+ccaab   abacb  c a   babb bcbbaccabc cbb aabbab
+ c a ca    c bcaaa
+c accaba aaaacbbcccabbbca abaa cbcbacc bccbacaacbcbababcc cccbc  bcacaccacaa  baabaccb b  c   a c   abbb  cbccacb  c
+a bbcbbbba
+ babccab acacabaaccccbab aa  c bac cc bc aabcb a cbccc aaa abbaa bb  aaccacaccc bba
+ 
+a
+c abc c    a c c cc  abacaab
+
+b  c
+
+cc b cccb caaab b
+babc  bb c  aba ab
+ a caaacb ca caab b bc 
+ cccccabb cbaccab cb  bb ccacb b abaaabcba b cc ba   ca bc ca aa bcbcbbccbaac aacab bb bcbccaca
+  cb
+b  b accbaa ababb bcacaa bcaa b cc  cca bc  baa  b cbabbacacab bcabbbccbb acbca ba abcbcb  aac  b
+cbac
+
+  ac bb acbbbcaaa c  b cb  c abcccbccabbbc caab  ab abab bb 
+ac
+ac cccbaacbcbcabcbaa bbbb
+ caa a aca a cc bcaabcbacb 
+baabbbba cacb
+cc  ccaaababbaab
+bb  
+caca
+ acc bcc acb a ab aa  aababacbcbbcbcc acac bcb bbbaabcacaa cbbabccc c caacbb acb aaa  bba cbbaa cbcaba ba cccbcba
+  
+caaccccca c bc bbbacc
+ bba c
+bbbbc
+bba aabaccbacb
+cacbaab  c aaba
+cca
+c ba bbaaaac ca
+
+cc 
+ abb abb cabcbb cbac a acccc   aabca a a  acacaacb a b bc  aaa bccbaccbcccc aabbcabac acb  aaaac a c c baa b cc
+cb
+abca cc acbba a
+a c 
+ bccc  cbccc aabcacaca cb  ab c ccaccc  ba bccabbacbac acccb abcabb  a  a a    bbacaacb ca   c caa bc ab bcb
+accbcbbcb aa  c   c baba abbac bccaaacb bca bb bcc bcbbcbcca ac  ab  bbcaaaccbbca  cc c b  c ab
+cababbccab bc abb bbccbcabca ab ab cbc bcabbaac bccac ba  a a b bbcbac a caba bca acc
+b   cca bccbc a ccabb  cbcbca cb  bba  bc abaaccabb bbc  b cbbc   acbbacccb abcbc
+cbc
+
+ ab bbc a ccca
+b cbbcbaaacbacccab  bcb bbbca bbb abb aa bbbbb  cacbabababcc  bcabbbbc acbabbac c c b aa bcccbccbcbbc cca c
+abcaacb abaa bbcb bbbc b
+  bca
+b b
+---
+b bcc  caacab
+bbbbc bccbccbcccacaab b  cbabb  c bba
+a
+ cb cc baa     cc bab  c ba a ba accab cbc cacab
+  bcb   aaa    a
+bab bc aca bccbabcba 
+aab  ccbabca a 
+ccaa c cac babbcc cabbccbbcacbba aa bbcc cc c
+cba bc a bbaacaabbcb a ab b cac  acb
+cbba b cba cbacb abca b  bacbc acb ba  ab
+  abbbcaa  c a ca  cb bb c  ac aaaca
+ bb aaaa
+===
+107 260 257 152 261
+261 153 160 233 257 260 195 172 259 258 192 257 258 69
+71 26 261 159 251 83 82 9 259 260 52 261 155
+257 0
+142 244 240
+101 260 33 152 237 28 256 191 237 260 160
+9 259 13
+259 260 258 261 226 137 233 116
+252 235 17 147 22
+258 120 226 258 13 260 72 20 228 109 286
+82 176 128 1 240 195 257 100
+261 257 260 13 84 63 162
+226 258 260 152 16 105
+261 195 14 49 264 179 74 240 44

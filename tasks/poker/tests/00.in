@@ -1,0 +1,10 @@
+BOARD * Ts 9h 2c 2d
+ann 100 IN As Ks
+bob 250 IN 8s 7s
+cat 40 FOLD
+dan 301 IN * Jh
+
+BOARD 2c 3d 4h 9s Ks
+ann 0 IN Ac 5c
+bob 7 IN Ad 5d
+cat 7 IN Ah 5h

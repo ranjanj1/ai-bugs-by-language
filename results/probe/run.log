@@ -1,0 +1,4 @@
+11-25 10:03:07 start: 2 of 2 to run, 2 workers
+11-25 10:04:16 probe-purse-go-A1 69s turns 2 out 8635 $0.267 
+11-25 10:06:55 probe-purse-rust-B1 228s turns 6 out 20626 $0.667 
+11-25 10:06:55 queue finished

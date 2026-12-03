@@ -1,0 +1,5 @@
+KEY k SHOW k,count,sum(v),mean(w),dev(w),uniq(t)
+k,v,w,t
+é,"1,2",0.333333,p|q
+b,-38,,""
+b,25,1

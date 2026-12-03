@@ -1,0 +1,73 @@
+      a  a
+
+    b [outer]
+ c
+  - one
+  - 2
+  - 
+  - true
+x
+b  false         q a
+
+  b [outer]
+ c
+- one
+- 2
+- 
+- true
+    q   1,2,3     a
+
+  b [outer]
+ c
+- one
+- 2
+- 
+- true
+
+q
+q
+q
+1,2,3 x
+q
+q
+q
+1,2,3 x
+q
+c
+ <cn>
+ x  <cn>
+ one,2,,true w w  cn x   a
+
+  b [o1]
+ c
+- one
+- 2
+- 
+- true
+  x  <cn>
+ one,2,,true w w  cn x   a
+
+  b [o2]
+ c
+- one
+- 2
+- 
+- true
+  x  <cn>
+ one,2,,true w w  cn x   a
+
+  b [cn]
+ c
+- one
+- 2
+- 
+- true
+ 
+ cn w cn w cn w cn w    w 2 w   xcn w cn w cn w cn w    w 2 w   xcn w cn w cn w cn w    w 2 w   xcn w cn w cn w cn w    w 2 w   x
+ q
+q
+q
+1,2,3 x
+q
+   x
+  x

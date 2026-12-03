@@ -1,0 +1,1269 @@
+{
+ "source": "real",
+ "wrong_tests": 361,
+ "candidates": [
+  {
+   "task": "cron",
+   "test": "01",
+   "line": 224,
+   "got": "2024-02-04 00:00:00",
+   "want": "2024-02-10 00:00:00",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust"
+   ],
+   "programs": [
+    "cron-python-B1",
+    "cron-cpp-B1",
+    "cron-cpp-A1",
+    "cron-rust-B1",
+    "cron-rust-A1",
+    "cron-java-A1",
+    "cron-go-A1",
+    "cron-go-B1"
+   ],
+   "decision": "drop",
+   "why": "Day-of-week ranges: does a wrapping range (6-0, 5-1) or a/k ('a-max') run through 7 (Sunday)? Values are 0-7 but * is 0-6. Block-1 programs split between the readings (4 vs 8 on tests 06 and 10)."
+  },
+  {
+   "task": "cron",
+   "test": "01",
+   "line": 241,
+   "got": "2024-02-04 00:00:00",
+   "want": "2024-02-09 00:00:00",
+   "langs": [
+    "java",
+    "python",
+    "typescript"
+   ],
+   "programs": [
+    "cron-python-A1",
+    "cron-typescript-A1",
+    "cron-java-B1"
+   ],
+   "decision": "drop",
+   "why": "Day-of-week ranges: does a wrapping range (6-0, 5-1) or a/k ('a-max') run through 7 (Sunday)? Values are 0-7 but * is 0-6. Block-1 programs split between the readings (4 vs 8 on tests 06 and 10)."
+  },
+  {
+   "task": "cron",
+   "test": "06",
+   "line": 103,
+   "got": "2050-04-10 23:41:55",
+   "want": "2050-04-11 18:41:55",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust"
+   ],
+   "programs": [
+    "cron-python-B1",
+    "cron-cpp-B1",
+    "cron-cpp-A1",
+    "cron-rust-B1",
+    "cron-rust-A1",
+    "cron-java-A1",
+    "cron-go-A1",
+    "cron-go-B1"
+   ],
+   "decision": "drop",
+   "why": "Day-of-week ranges: does a wrapping range (6-0, 5-1) or a/k ('a-max') run through 7 (Sunday)? Values are 0-7 but * is 0-6. Block-1 programs split between the readings (4 vs 8 on tests 06 and 10)."
+  },
+  {
+   "task": "cron",
+   "test": "10",
+   "line": 105,
+   "got": "2119-01-29 19:57:45",
+   "want": "2119-01-30 19:57:45",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust"
+   ],
+   "programs": [
+    "cron-python-B1",
+    "cron-cpp-B1",
+    "cron-cpp-A1",
+    "cron-rust-B1",
+    "cron-rust-A1",
+    "cron-java-A1",
+    "cron-go-A1",
+    "cron-go-B1"
+   ],
+   "decision": "drop",
+   "why": "Day-of-week ranges: does a wrapping range (6-0, 5-1) or a/k ('a-max') run through 7 (Sunday)? Values are 0-7 but * is 0-6. Block-1 programs split between the readings (4 vs 8 on tests 06 and 10)."
+  },
+  {
+   "task": "decimal",
+   "test": "02",
+   "line": 32,
+   "got": "ERROR",
+   "want": "4",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "decimal-java-A1",
+    "decimal-cpp-B1",
+    "decimal-cpp-A1",
+    "decimal-python-B1",
+    "decimal-go-A1",
+    "decimal-python-A1",
+    "decimal-go-B1",
+    "decimal-typescript-A1",
+    "decimal-rust-B1",
+    "decimal-rust-A1"
+   ],
+   "decision": "drop",
+   "why": "'LET LET 3' makes a variable named LET (allowed by the spec); then 'LET+1' can be a malformed LET command (ERROR) or the expression LET + 1."
+  },
+  {
+   "task": "loan",
+   "test": "04",
+   "line": 23,
+   "got": "1 2097-11-15 -3.38 SKIPPED 319.93",
+   "want": "1 2097-11-15 -3.38 323.31 0.00 319.93 0.00",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "loan-rust-B1",
+    "loan-typescript-B1",
+    "loan-rust-A1",
+    "loan-go-A1",
+    "loan-python-A1",
+    "loan-python-B1",
+    "loan-cpp-A1",
+    "loan-cpp-B1",
+    "loan-java-A1",
+    "loan-java-B1"
+   ],
+   "decision": "drop",
+   "why": "STOP 1 together with SKIP 1: 'a skipped payment is paid if it is the last one' may or may not cover STOP; the spec does not say which wins."
+  },
+  {
+   "task": "semver",
+   "test": "03",
+   "line": 17,
+   "got": "1.2.3",
+   "want": "BAD",
+   "langs": [
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "semver-typescript-B1",
+    "semver-python-B1",
+    "semver-rust-B1"
+   ],
+   "decision": "drop",
+   "why": "'x.y': after an x part 'all others count as missing' - can mean the y is ignored (valid) or still has to be a valid part (BAD)."
+  },
+  {
+   "task": "semver",
+   "test": "04",
+   "line": 14,
+   "got": "BAD",
+   "want": "3.0.0",
+   "langs": [
+    "go",
+    "python",
+    "rust"
+   ],
+   "programs": [
+    "semver-python-A1",
+    "semver-go-A1",
+    "semver-rust-A1"
+   ],
+   "decision": "drop",
+   "why": "'BEST d' with no range: 'an empty alternative means *' (reference) or a missing argument (BAD)."
+  },
+  {
+   "task": "semver",
+   "test": "04",
+   "line": 22,
+   "got": "BAD",
+   "want": "a 1.0.0, b 1.5.0, c 2.0.1, f 1.0.0",
+   "langs": [
+    "cpp",
+    "go",
+    "typescript"
+   ],
+   "programs": [
+    "semver-typescript-A1",
+    "semver-cpp-B1",
+    "semver-go-B1"
+   ],
+   "decision": "drop",
+   "why": "'BEST d' with no range: 'an empty alternative means *' (reference) or a missing argument (BAD)."
+  },
+  {
+   "task": "sql",
+   "test": "01",
+   "line": 47,
+   "got": "NULL",
+   "want": "ERROR VALUE",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "sql-python-A1",
+    "sql-typescript-A1",
+    "sql-python-B1",
+    "sql-rust-A1",
+    "sql-rust-B1",
+    "sql-cpp-A1",
+    "sql-cpp-B1",
+    "sql-go-A1",
+    "sql-java-B1"
+   ],
+   "decision": "drop",
+   "why": "Arithmetic between a text and NULL (e.g. NULL+s, 'a' % NULL): 'if an operand of arithmetic is NULL the result is NULL' and 'arithmetic on a text is a value error' both apply; the spec gives no order."
+  },
+  {
+   "task": "sql",
+   "test": "04",
+   "line": 29,
+   "got": "ERROR NAME",
+   "want": "1",
+   "langs": [
+    "cpp",
+    "java",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "sql-typescript-B1",
+    "sql-rust-B1",
+    "sql-cpp-A1",
+    "sql-java-B1"
+   ],
+   "decision": "keep",
+   "why": "GROUP BY matching is by 'same tokens' as the spec says: (a) contains the expression a (allowed); a is not inside (a) (NAME error). The reference follows the spec."
+  },
+  {
+   "task": "sql",
+   "test": "04",
+   "line": 35,
+   "got": "1",
+   "want": "ERROR NAME",
+   "langs": [
+    "cpp",
+    "python",
+    "typescript"
+   ],
+   "programs": [
+    "sql-typescript-A1",
+    "sql-python-B1",
+    "sql-cpp-B1"
+   ],
+   "decision": "keep",
+   "why": "GROUP BY matching is by 'same tokens' as the spec says: (a) contains the expression a (allowed); a is not inside (a) (NAME error). The reference follows the spec."
+  },
+  {
+   "task": "sql",
+   "test": "05",
+   "line": 20,
+   "got": "NULL",
+   "want": "ERROR NAME",
+   "langs": [
+    "cpp",
+    "java",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "sql-typescript-A1",
+    "sql-rust-A1",
+    "sql-rust-B1",
+    "sql-cpp-A1",
+    "sql-java-B1"
+   ],
+   "decision": "drop",
+   "why": "'With DISTINCT, keys must be items': ORDER BY a+0 when a+0 is an item; can mean 'refers to an item by number or name' (reference: NAME error) or 'is written like an item'."
+  },
+  {
+   "task": "sql",
+   "test": "06",
+   "line": 43,
+   "got": "(0 rows)",
+   "want": "ERROR VALUE",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "sql-python-A1",
+    "sql-typescript-A1",
+    "sql-python-B1",
+    "sql-rust-A1",
+    "sql-rust-B1",
+    "sql-cpp-A1",
+    "sql-cpp-B1",
+    "sql-go-A1",
+    "sql-java-B1"
+   ],
+   "decision": "drop",
+   "why": "Arithmetic between a text and NULL (e.g. NULL+s, 'a' % NULL): 'if an operand of arithmetic is NULL the result is NULL' and 'arithmetic on a text is a value error' both apply; the spec gives no order."
+  },
+  {
+   "task": "sql",
+   "test": "07",
+   "line": 12,
+   "got": "NULL",
+   "want": "ERROR VALUE",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "sql-python-A1",
+    "sql-typescript-A1",
+    "sql-python-B1",
+    "sql-rust-A1",
+    "sql-rust-B1",
+    "sql-cpp-A1",
+    "sql-cpp-B1",
+    "sql-go-A1",
+    "sql-java-B1"
+   ],
+   "decision": "drop",
+   "why": "Arithmetic between a text and NULL (e.g. NULL+s, 'a' % NULL): 'if an operand of arithmetic is NULL the result is NULL' and 'arithmetic on a text is a value error' both apply; the spec gives no order."
+  },
+  {
+   "task": "sql",
+   "test": "08",
+   "line": 29,
+   "got": "(0 rows)",
+   "want": "ERROR VALUE",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "sql-python-A1",
+    "sql-typescript-A1",
+    "sql-python-B1",
+    "sql-rust-A1",
+    "sql-rust-B1",
+    "sql-cpp-A1",
+    "sql-cpp-B1",
+    "sql-go-A1",
+    "sql-java-B1"
+   ],
+   "decision": "drop",
+   "why": "Arithmetic between a text and NULL (e.g. NULL+s, 'a' % NULL): 'if an operand of arithmetic is NULL the result is NULL' and 'arithmetic on a text is a value error' both apply; the spec gives no order."
+  },
+  {
+   "task": "sql",
+   "test": "09",
+   "line": 23,
+   "got": "(0 rows)",
+   "want": "ERROR VALUE",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "sql-python-A1",
+    "sql-typescript-A1",
+    "sql-python-B1",
+    "sql-rust-A1",
+    "sql-rust-B1",
+    "sql-cpp-A1",
+    "sql-cpp-B1",
+    "sql-go-A1",
+    "sql-java-B1"
+   ],
+   "decision": "drop",
+   "why": "Arithmetic between a text and NULL (e.g. NULL+s, 'a' % NULL): 'if an operand of arithmetic is NULL the result is NULL' and 'arithmetic on a text is a value error' both apply; the spec gives no order."
+  },
+  {
+   "task": "sql",
+   "test": "14",
+   "line": 5,
+   "got": "(0 rows)",
+   "want": "ERROR VALUE",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "sql-python-A1",
+    "sql-typescript-A1",
+    "sql-python-B1",
+    "sql-rust-A1",
+    "sql-rust-B1",
+    "sql-cpp-A1",
+    "sql-cpp-B1",
+    "sql-go-A1",
+    "sql-java-B1"
+   ],
+   "decision": "drop",
+   "why": "Arithmetic between a text and NULL (e.g. NULL+s, 'a' % NULL): 'if an operand of arithmetic is NULL the result is NULL' and 'arithmetic on a text is a value error' both apply; the spec gives no order."
+  },
+  {
+   "task": "sql",
+   "test": "15",
+   "line": 165,
+   "got": "NULL",
+   "want": "ERROR VALUE",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "sql-python-A1",
+    "sql-typescript-A1",
+    "sql-python-B1",
+    "sql-rust-A1",
+    "sql-rust-B1",
+    "sql-cpp-A1",
+    "sql-cpp-B1",
+    "sql-go-A1",
+    "sql-java-B1"
+   ],
+   "decision": "drop",
+   "why": "Arithmetic between a text and NULL (e.g. NULL+s, 'a' % NULL): 'if an operand of arithmetic is NULL the result is NULL' and 'arithmetic on a text is a value error' both apply; the spec gives no order."
+  },
+  {
+   "task": "template",
+   "test": "01",
+   "line": 1,
+   "got": "A &amp; &lt;b&gt; &quot;q&quot; &#39;x&#39;|A & <b> \"q\" 'x'|A & <b> \"q\" 'x'|A & <b> \"q\" 'x'|A &amp; &lt;b&gt; &quot;q&quot; &#39;x&#39;|0|-5|00|true|false|||one,2,,true|[object]|1,2,3|deep||||||[object]|",
+   "want": "A &amp; &lt;b&gt; &quot;q&quot; &#39;x&#39;|A & <b> \"q\" 'x'|A & <b> \"q\" 'x'|A & <b> \"q\" 'x'|A &amp; &lt;b&gt; &quot;q&quot; &#39;x&#39;|0|-5|00|true|false|||one,2,,true|[object]|1,2,3|deep||2||||[object]|",
+   "langs": [
+    "cpp",
+    "go",
+    "python",
+    "typescript"
+   ],
+   "programs": [
+    "template-typescript-B1",
+    "template-typescript-A1",
+    "template-go-B1",
+    "template-python-A1",
+    "template-python-B1",
+    "template-cpp-A1"
+   ],
+   "decision": "drop",
+   "why": "{{list.1}} reads inside a list, but the spec says 'Only objects contain names'; the reference indexes into lists."
+  },
+  {
+   "task": "template",
+   "test": "01",
+   "line": 1,
+   "got": "A &amp; &lt;b&gt; &quot;q&quot; &#39;x&#39;|A & <b> \"q\" 'x'|A & <b> \"q\" 'x'|A & <b> \"q\" 'x'|A &amp; &lt;b&gt; &quot;q&quot; &#39;x&#39;|0|-5|00|true|false|||one,2,,true|[object]|1,2,3|deep||2||2||[object]|",
+   "want": "A &amp; &lt;b&gt; &quot;q&quot; &#39;x&#39;|A & <b> \"q\" 'x'|A & <b> \"q\" 'x'|A & <b> \"q\" 'x'|A &amp; &lt;b&gt; &quot;q&quot; &#39;x&#39;|0|-5|00|true|false|||one,2,,true|[object]|1,2,3|deep||2||||[object]|",
+   "langs": [
+    "go",
+    "java",
+    "rust"
+   ],
+   "programs": [
+    "template-rust-B1",
+    "template-rust-A1",
+    "template-go-A1",
+    "template-java-B1"
+   ],
+   "decision": "drop",
+   "why": "{{list.1}} reads inside a list, but the spec says 'Only objects contain names'; the reference indexes into lists."
+  },
+  {
+   "task": "template",
+   "test": "02",
+   "line": 1,
+   "got": "0truefalse=one;1falsefalse=2;2falsefalse=;3falsetrue=true;",
+   "want": "0truefalse0=one;1falsefalse1=2;2falsefalse2=;3falsetrue3=true;",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "template-typescript-B1",
+    "template-rust-B1",
+    "template-typescript-A1",
+    "template-rust-A1",
+    "template-go-B1",
+    "template-python-A1",
+    "template-python-B1",
+    "template-java-B1",
+    "template-cpp-B1",
+    "template-cpp-A1"
+   ],
+   "decision": "drop",
+   "why": "Depends on @index/@first/@last/@key outside a list turn (via ../, in #each over an object, or @key in a plain list section); the spec defines @index/@first/@last only for list turns and @key only in the each paragraph."
+  },
+  {
+   "task": "template",
+   "test": "37",
+   "line": 66,
+   "got": " cn w cn w cn w cn w    w  w   xcn w cn w cn w cn w    w  w   xcn w cn w cn w cn w    w  w   xcn w cn w cn w cn w    w  w   x",
+   "want": " cn w cn w cn w cn w    w 2 w   xcn w cn w cn w cn w    w 2 w   xcn w cn w cn w cn w    w 2 w   xcn w cn w cn w cn w    w 2 w   x",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "template-typescript-B1",
+    "template-rust-B1",
+    "template-typescript-A1",
+    "template-rust-A1",
+    "template-go-B1",
+    "template-go-A1",
+    "template-python-A1",
+    "template-python-B1",
+    "template-java-A1",
+    "template-java-B1",
+    "template-cpp-A1"
+   ],
+   "decision": "drop",
+   "why": "Depends on @index/@first/@last/@key outside a list turn (via ../, in #each over an object, or @key in a plain list section); the spec defines @index/@first/@last only for list turns and @key only in the each paragraph."
+  },
+  {
+   "task": "template",
+   "test": "40",
+   "line": 4,
+   "got": "         0        0        0",
+   "want": "   0 x [object]    w         0  1 x [object]    w         0  2 x [object]    w         0",
+   "langs": [
+    "cpp",
+    "go",
+    "python",
+    "typescript"
+   ],
+   "programs": [
+    "template-typescript-B1",
+    "template-typescript-A1",
+    "template-go-B1",
+    "template-python-A1",
+    "template-python-B1",
+    "template-cpp-A1"
+   ],
+   "decision": "drop",
+   "why": "Depends on @index/@first/@last/@key outside a list turn (via ../, in #each over an object, or @key in a plain list section); the spec defines @index/@first/@last only for list turns and @key only in the each paragraph."
+  },
+  {
+   "task": "template",
+   "test": "44",
+   "line": 3,
+   "got": "",
+   "want": "  w w w",
+   "langs": [
+    "cpp",
+    "go",
+    "python",
+    "typescript"
+   ],
+   "programs": [
+    "template-typescript-B1",
+    "template-typescript-A1",
+    "template-go-B1",
+    "template-python-A1",
+    "template-python-B1",
+    "template-cpp-A1"
+   ],
+   "decision": "drop",
+   "why": "Depends on @index/@first/@last/@key outside a list turn (via ../, in #each over an object, or @key in a plain list section); the spec defines @index/@first/@last only for list turns and @key only in the each paragraph."
+  },
+  {
+   "task": "template",
+   "test": "45",
+   "line": 8,
+   "got": "",
+   "want": " 0",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "template-typescript-B1",
+    "template-rust-B1",
+    "template-typescript-A1",
+    "template-rust-A1",
+    "template-go-B1",
+    "template-go-A1",
+    "template-python-A1",
+    "template-python-B1",
+    "template-java-A1",
+    "template-java-B1",
+    "template-cpp-A1"
+   ],
+   "decision": "drop",
+   "why": "Depends on @index/@first/@last/@key outside a list turn (via ../, in #each over an object, or @key in a plain list section); the spec defines @index/@first/@last only for list turns and @key only in the each paragraph."
+  },
+  {
+   "task": "template",
+   "test": "46",
+   "line": 7,
+   "got": "w",
+   "want": "a",
+   "langs": [
+    "cpp",
+    "go",
+    "python",
+    "typescript"
+   ],
+   "programs": [
+    "template-typescript-B1",
+    "template-typescript-A1",
+    "template-go-B1",
+    "template-python-A1",
+    "template-python-B1",
+    "template-cpp-A1"
+   ],
+   "decision": "drop",
+   "why": "Depends on @index/@first/@last/@key outside a list turn (via ../, in #each over an object, or @key in a plain list section); the spec defines @index/@first/@last only for list turns and @key only in the each paragraph."
+  },
+  {
+   "task": "template",
+   "test": "47",
+   "line": 3,
+   "got": "",
+   "want": "  o1",
+   "langs": [
+    "cpp",
+    "go",
+    "python",
+    "typescript"
+   ],
+   "programs": [
+    "template-typescript-B1",
+    "template-typescript-A1",
+    "template-go-B1",
+    "template-python-A1",
+    "template-python-B1",
+    "template-cpp-A1"
+   ],
+   "decision": "drop",
+   "why": "Depends on @index/@first/@last/@key outside a list turn (via ../, in #each over an object, or @key in a plain list section); the spec defines @index/@first/@last only for list turns and @key only in the each paragraph."
+  },
+  {
+   "task": "units",
+   "test": "02",
+   "line": 17,
+   "got": "ERROR UNITS",
+   "want": "ERROR DIMENSION",
+   "langs": [
+    "go",
+    "java",
+    "typescript"
+   ],
+   "programs": [
+    "units-java-A1",
+    "units-go-B1",
+    "units-typescript-B1"
+   ],
+   "decision": "drop",
+   "why": "'SHOW 1 m IN zero' (a unit worth 0): ERROR UNITS is stated for lists of units; DIVZERO ('like division by 0') is an equal reading for one unit. 'IN h, m': 'all have the same dimension, otherwise ERROR UNITS' vs 'DIMENSION is checked before UNITS'."
+  },
+  {
+   "task": "units",
+   "test": "02",
+   "line": 19,
+   "got": "ERROR DIVZERO",
+   "want": "ERROR UNITS",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "units-java-B1",
+    "units-go-A1",
+    "units-python-A1",
+    "units-python-B1",
+    "units-cpp-B1",
+    "units-typescript-A1",
+    "units-rust-A1",
+    "units-rust-B1"
+   ],
+   "decision": "drop",
+   "why": "'SHOW 1 m IN zero' (a unit worth 0): ERROR UNITS is stated for lists of units; DIVZERO ('like division by 0') is an equal reading for one unit. 'IN h, m': 'all have the same dimension, otherwise ERROR UNITS' vs 'DIMENSION is checked before UNITS'."
+  },
+  {
+   "task": "vm",
+   "test": "36",
+   "line": 1,
+   "got": "FAULT 4 at -1",
+   "want": "FAULT 4 at 0",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "typescript"
+   ],
+   "programs": [
+    "vm-go-A1",
+    "vm-go-B1",
+    "vm-java-B1",
+    "vm-java-A1",
+    "vm-cpp-A1",
+    "vm-cpp-B1",
+    "vm-typescript-A1",
+    "vm-typescript-B1"
+   ],
+   "decision": "drop",
+   "why": "A program with no instructions: 'FAULT 4 at' the last instruction executed is not defined when none was executed."
+  },
+  {
+   "task": "vm",
+   "test": "37",
+   "line": 1,
+   "got": "FAULT 4 at -1",
+   "want": "FAULT 4 at 0",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "typescript"
+   ],
+   "programs": [
+    "vm-go-A1",
+    "vm-go-B1",
+    "vm-java-B1",
+    "vm-java-A1",
+    "vm-cpp-A1",
+    "vm-cpp-B1",
+    "vm-typescript-A1",
+    "vm-typescript-B1"
+   ],
+   "decision": "drop",
+   "why": "A program with no instructions: 'FAULT 4 at' the last instruction executed is not defined when none was executed."
+  },
+  {
+   "task": "vm",
+   "test": "38",
+   "line": 1,
+   "got": "FAULT 4 at -1",
+   "want": "FAULT 4 at 0",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "typescript"
+   ],
+   "programs": [
+    "vm-go-A1",
+    "vm-go-B1",
+    "vm-java-B1",
+    "vm-java-A1",
+    "vm-cpp-A1",
+    "vm-cpp-B1",
+    "vm-typescript-A1",
+    "vm-typescript-B1"
+   ],
+   "decision": "drop",
+   "why": "A program with no instructions: 'FAULT 4 at' the last instruction executed is not defined when none was executed."
+  },
+  {
+   "task": "wrap",
+   "test": "02",
+   "line": 65,
+   "got": " \u65e5\u672c",
+   "want": "\u65e5\u672c",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "wrap-java-B1",
+    "wrap-java-A1",
+    "wrap-go-B1",
+    "wrap-typescript-A1",
+    "wrap-python-A1",
+    "wrap-go-A1",
+    "wrap-typescript-B1",
+    "wrap-python-B1",
+    "wrap-rust-A1",
+    "wrap-rust-B1",
+    "wrap-cpp-A1",
+    "wrap-cpp-B1"
+   ],
+   "decision": "fix-ref",
+   "why": "Spec: words are separated by spaces and tabs, soft hyphens are not printed; nothing says a word made only of soft hyphens disappears. Both references skipped such words (an unstated rule). Fixed in ref.py and ref.go (mkout: 0 disagreements); with the fix all 12 block-1 programs pass tests 02 03 08 09 11 13 16 17."
+  },
+  {
+   "task": "wrap",
+   "test": "03",
+   "line": 7,
+   "got": " xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx coopera-",
+   "want": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx  coopera-",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "wrap-java-B1",
+    "wrap-java-A1",
+    "wrap-go-B1",
+    "wrap-typescript-A1",
+    "wrap-python-A1",
+    "wrap-go-A1",
+    "wrap-typescript-B1",
+    "wrap-python-B1",
+    "wrap-rust-A1",
+    "wrap-rust-B1",
+    "wrap-cpp-A1",
+    "wrap-cpp-B1"
+   ],
+   "decision": "fix-ref",
+   "why": "Spec: words are separated by spaces and tabs, soft hyphens are not printed; nothing says a word made only of soft hyphens disappears. Both references skipped such words (an unstated rule). Fixed in ref.py and ref.go (mkout: 0 disagreements); with the fix all 12 block-1 programs pass tests 02 03 08 09 11 13 16 17."
+  },
+  {
+   "task": "wrap",
+   "test": "04",
+   "line": 9,
+   "got": "\uff46\uff55\uff4c\uff4c        trail   a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301",
+   "want": "\uff46\uff55\uff4c\uff4c        trail\u00ad   a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301",
+   "langs": [
+    "cpp",
+    "go",
+    "python",
+    "typescript"
+   ],
+   "programs": [
+    "wrap-go-B1",
+    "wrap-python-A1",
+    "wrap-typescript-B1",
+    "wrap-python-B1",
+    "wrap-cpp-A1",
+    "wrap-cpp-B1"
+   ],
+   "decision": "drop",
+   "why": "Spec contradicts itself: .pre lines are 'printed as they are' but 'soft hyphens are never printed'. Block-1 programs split 6 and 6 between the two readings."
+  },
+  {
+   "task": "wrap",
+   "test": "05",
+   "line": 125,
+   "got": "e\u0301te\u0301 a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301 the cooperation \u200b cooperation \u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d extraordinar",
+   "want": "e\u0301te\u0301 a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301 the co\u00adop\u00ader\u00ada\u00adtion \u200b co\u00adop\u00ader\u00ada\u00adtion \u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d extraordinar",
+   "langs": [
+    "cpp",
+    "go",
+    "python",
+    "typescript"
+   ],
+   "programs": [
+    "wrap-go-B1",
+    "wrap-python-A1",
+    "wrap-typescript-B1",
+    "wrap-python-B1",
+    "wrap-cpp-A1",
+    "wrap-cpp-B1"
+   ],
+   "decision": "drop",
+   "why": "Spec contradicts itself: .pre lines are 'printed as they are' but 'soft hyphens are never printed'. Block-1 programs split 6 and 6 between the two readings."
+  },
+  {
+   "task": "wrap",
+   "test": "06",
+   "line": 13,
+   "got": "e\u0301te\u0301 cooperation extraordinary xxxxxxxxxx",
+   "want": "e\u0301te\u0301 co\u00adop\u00ader\u00ada\u00adtion ex\u00adtra\u00ador\u00addi\u00adnary xxxxxxxxxx",
+   "langs": [
+    "cpp",
+    "go",
+    "python",
+    "typescript"
+   ],
+   "programs": [
+    "wrap-go-B1",
+    "wrap-python-A1",
+    "wrap-typescript-B1",
+    "wrap-python-B1",
+    "wrap-cpp-A1",
+    "wrap-cpp-B1"
+   ],
+   "decision": "drop",
+   "why": "Spec contradicts itself: .pre lines are 'printed as they are' but 'soft hyphens are never printed'. Block-1 programs split 6 and 6 between the two readings."
+  },
+  {
+   "task": "wrap",
+   "test": "07",
+   "line": 45,
+   "got": "lead xxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "want": "\u00adlead xxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "langs": [
+    "cpp",
+    "go",
+    "python",
+    "typescript"
+   ],
+   "programs": [
+    "wrap-go-B1",
+    "wrap-python-A1",
+    "wrap-typescript-B1",
+    "wrap-python-B1",
+    "wrap-cpp-A1",
+    "wrap-cpp-B1"
+   ],
+   "decision": "drop",
+   "why": "Spec contradicts itself: .pre lines are 'printed as they are' but 'soft hyphens are never printed'. Block-1 programs split 6 and 6 between the two readings."
+  },
+  {
+   "task": "wrap",
+   "test": "08",
+   "line": 23,
+   "got": "",
+   "want": "\u4e2d\u4e2d\u4e2d",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "wrap-java-B1",
+    "wrap-java-A1",
+    "wrap-go-B1",
+    "wrap-typescript-A1",
+    "wrap-python-A1",
+    "wrap-go-A1",
+    "wrap-typescript-B1",
+    "wrap-python-B1",
+    "wrap-rust-A1",
+    "wrap-rust-B1",
+    "wrap-cpp-A1",
+    "wrap-cpp-B1"
+   ],
+   "decision": "fix-ref",
+   "why": "Spec: words are separated by spaces and tabs, soft hyphens are not printed; nothing says a word made only of soft hyphens disappears. Both references skipped such words (an unstated rule). Fixed in ref.py and ref.go (mkout: 0 disagreements); with the fix all 12 block-1 programs pass tests 02 03 08 09 11 13 16 17."
+  },
+  {
+   "task": "wrap",
+   "test": "09",
+   "line": 92,
+   "got": " ry \uac00\ub098\ub2e4",
+   "want": "  ry \uac00\ub098\ub2e4",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "wrap-java-B1",
+    "wrap-java-A1",
+    "wrap-go-B1",
+    "wrap-typescript-A1",
+    "wrap-python-A1",
+    "wrap-go-A1",
+    "wrap-typescript-B1",
+    "wrap-python-B1",
+    "wrap-rust-A1",
+    "wrap-rust-B1",
+    "wrap-cpp-A1",
+    "wrap-cpp-B1"
+   ],
+   "decision": "fix-ref",
+   "why": "Spec: words are separated by spaces and tabs, soft hyphens are not printed; nothing says a word made only of soft hyphens disappears. Both references skipped such words (an unstated rule). Fixed in ref.py and ref.go (mkout: 0 disagreements); with the fix all 12 block-1 programs pass tests 02 03 08 09 11 13 16 17."
+  },
+  {
+   "task": "wrap",
+   "test": "10",
+   "line": 7,
+   "got": "ry to",
+   "want": "ry to trail",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "wrap-java-B1",
+    "wrap-java-A1",
+    "wrap-go-B1",
+    "wrap-typescript-A1",
+    "wrap-python-A1",
+    "wrap-go-A1",
+    "wrap-typescript-B1",
+    "wrap-python-B1",
+    "wrap-rust-A1",
+    "wrap-rust-B1",
+    "wrap-cpp-A1",
+    "wrap-cpp-B1"
+   ],
+   "decision": "fix-ref",
+   "why": "Spec: words are separated by spaces and tabs, soft hyphens are not printed; nothing says a word made only of soft hyphens disappears. Both references skipped such words (an unstated rule). Fixed in ref.py and ref.go (mkout: 0 disagreements); with the fix all 12 block-1 programs pass tests 02 03 08 09 11 13 16 17."
+  },
+  {
+   "task": "wrap",
+   "test": "11",
+   "line": 2,
+   "got": "..  trail \uff46\uff55\uff4c\uff4c \uac00\ub098\ub2e4",
+   "want": ".. trail \uff46\uff55\uff4c\uff4c \uac00\ub098\ub2e4",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "wrap-java-B1",
+    "wrap-java-A1",
+    "wrap-go-B1",
+    "wrap-typescript-A1",
+    "wrap-python-A1",
+    "wrap-go-A1",
+    "wrap-typescript-B1",
+    "wrap-python-B1",
+    "wrap-rust-A1",
+    "wrap-rust-B1",
+    "wrap-cpp-A1",
+    "wrap-cpp-B1"
+   ],
+   "decision": "fix-ref",
+   "why": "Spec: words are separated by spaces and tabs, soft hyphens are not printed; nothing says a word made only of soft hyphens disappears. Both references skipped such words (an unstated rule). Fixed in ref.py and ref.go (mkout: 0 disagreements); with the fix all 12 block-1 programs pass tests 02 03 08 09 11 13 16 17."
+  },
+  {
+   "task": "wrap",
+   "test": "12",
+   "line": 43,
+   "got": "   to  a",
+   "want": "   to a",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "wrap-java-B1",
+    "wrap-java-A1",
+    "wrap-go-B1",
+    "wrap-typescript-A1",
+    "wrap-python-A1",
+    "wrap-go-A1",
+    "wrap-typescript-B1",
+    "wrap-python-B1",
+    "wrap-rust-A1",
+    "wrap-rust-B1",
+    "wrap-cpp-A1",
+    "wrap-cpp-B1"
+   ],
+   "decision": "fix-ref",
+   "why": "Spec: words are separated by spaces and tabs, soft hyphens are not printed; nothing says a word made only of soft hyphens disappears. Both references skipped such words (an unstated rule). Fixed in ref.py and ref.go (mkout: 0 disagreements); with the fix all 12 block-1 programs pass tests 02 03 08 09 11 13 16 17."
+  },
+  {
+   "task": "wrap",
+   "test": "13",
+   "line": 6,
+   "got": "extraordinary extraordinary  \ud83d\udc68\u200d\ud83d\udc69 \u65e5\u672c\u8a9e\u30c6\u30ad\u30b9\u30c8 \ud83d\udc68\u200d\ud83d\udc69",
+   "want": "extraordinary extraordinary \ud83d\udc68\u200d\ud83d\udc69 \u65e5\u672c\u8a9e\u30c6\u30ad\u30b9\u30c8 \ud83d\udc68\u200d\ud83d\udc69",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "wrap-java-B1",
+    "wrap-java-A1",
+    "wrap-go-B1",
+    "wrap-typescript-A1",
+    "wrap-python-A1",
+    "wrap-go-A1",
+    "wrap-typescript-B1",
+    "wrap-python-B1",
+    "wrap-rust-A1",
+    "wrap-rust-B1",
+    "wrap-cpp-A1",
+    "wrap-cpp-B1"
+   ],
+   "decision": "fix-ref",
+   "why": "Spec: words are separated by spaces and tabs, soft hyphens are not printed; nothing says a word made only of soft hyphens disappears. Both references skipped such words (an unstated rule). Fixed in ref.py and ref.go (mkout: 0 disagreements); with the fix all 12 block-1 programs pass tests 02 03 08 09 11 13 16 17."
+  },
+  {
+   "task": "wrap",
+   "test": "16",
+   "line": 21,
+   "got": "",
+   "want": "\uff46\uff55\uff4c\uff4c",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "wrap-java-B1",
+    "wrap-java-A1",
+    "wrap-go-B1",
+    "wrap-typescript-A1",
+    "wrap-python-A1",
+    "wrap-go-A1",
+    "wrap-typescript-B1",
+    "wrap-python-B1",
+    "wrap-rust-A1",
+    "wrap-rust-B1",
+    "wrap-cpp-A1",
+    "wrap-cpp-B1"
+   ],
+   "decision": "fix-ref",
+   "why": "Spec: words are separated by spaces and tabs, soft hyphens are not printed; nothing says a word made only of soft hyphens disappears. Both references skipped such words (an unstated rule). Fixed in ref.py and ref.go (mkout: 0 disagreements); with the fix all 12 block-1 programs pass tests 02 03 08 09 11 13 16 17."
+  },
+  {
+   "task": "wrap",
+   "test": "17",
+   "line": 11,
+   "got": " - \u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d ...dots",
+   "want": "- \u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d ...dots",
+   "langs": [
+    "cpp",
+    "go",
+    "java",
+    "python",
+    "rust",
+    "typescript"
+   ],
+   "programs": [
+    "wrap-java-B1",
+    "wrap-java-A1",
+    "wrap-go-B1",
+    "wrap-typescript-A1",
+    "wrap-python-A1",
+    "wrap-go-A1",
+    "wrap-typescript-B1",
+    "wrap-python-B1",
+    "wrap-rust-A1",
+    "wrap-rust-B1",
+    "wrap-cpp-A1",
+    "wrap-cpp-B1"
+   ],
+   "decision": "fix-ref",
+   "why": "Spec: words are separated by spaces and tabs, soft hyphens are not printed; nothing says a word made only of soft hyphens disappears. Both references skipped such words (an unstated rule). Fixed in ref.py and ref.go (mkout: 0 disagreements); with the fix all 12 block-1 programs pass tests 02 03 08 09 11 13 16 17."
+  }
+ ],
+ "dropped": [
+  "cron|01",
+  "cron|06",
+  "cron|10",
+  "decimal|02",
+  "loan|04",
+  "semver|03",
+  "semver|04",
+  "sql|01",
+  "sql|05",
+  "sql|06",
+  "sql|07",
+  "sql|08",
+  "sql|09",
+  "sql|14",
+  "sql|15",
+  "template|01",
+  "template|02",
+  "template|37",
+  "template|40",
+  "template|44",
+  "template|45",
+  "template|46",
+  "template|47",
+  "units|02",
+  "vm|36",
+  "vm|37",
+  "vm|38",
+  "wrap|04",
+  "wrap|05",
+  "wrap|06",
+  "wrap|07"
+ ],
+ "fixed": [
+  "wrap|02",
+  "wrap|03",
+  "wrap|08",
+  "wrap|09",
+  "wrap|10",
+  "wrap|11",
+  "wrap|12",
+  "wrap|13",
+  "wrap|16",
+  "wrap|17"
+ ],
+ "pending": 0
+}

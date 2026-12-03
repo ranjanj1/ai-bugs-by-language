@@ -1,0 +1,33 @@
+TABLE t (a, b, s)
+INSERT t VALUES (1, 10, 'x'), (2, NULL, 'y'), (3, 30, NULL), (NULL, 40, 'X'), (5, -7, ''), (2, 9223372036854775807, 'é😀')
+TABLE u (a, c)
+insert u values (1,'one'),(2,'two'),(2,'zwei'),(NULL,'none'),(7,'sev''en'),(1,'ONE')
+TABLE e (q, r)
+SELECT t.a, c FROM t JOIN u ON t.a=u.a
+SELECT t.a, c FROM t LEFT JOIN u ON t.a=u.a
+SELECT a FROM t JOIN u ON t.a=u.a
+SELECT * FROM u AS x JOIN u AS y ON x.a=y.a AND x.c<y.c
+SELECT * FROM u JOIN u ON 1
+SELECT * FROM t LEFT JOIN e ON 1
+SELECT * FROM e LEFT JOIN t ON 1
+SELECT t.a, u.c, v.c FROM t LEFT JOIN u ON t.a=u.a AND u.c LIKE '%o%' LEFT JOIN u AS v ON v.a=u.a ORDER BY 1,2,3
+SELECT x.a FROM t AS x JOIN u ON x.a=y.a JOIN u AS y ON 1
+SELECT t.a FROM t AS x
+SELECT x.s FROM t AS x LEFT JOIN u ON x.a=u.a WHERE u.a IS NULL
+SELECT q FROM e
+SELECT zz FROM t
+SELECT a FROM zz
+SELECT t.zz FROM t
+SELECT u.a FROM t
+SELECT a FROM t AS a JOIN u AS a ON 1
+SELECT s FROM t JOIN u ON s
+SELECT s FROM t JOIN u ON b
+SELECT c FROM t LEFT JOIN u ON t.a=u.a AND t.b > 9 ORDER BY t.s DESC, c
+SELECT 1 FROM t LEFT u ON 1
+SELECT 1 FROM t JOIN u
+SELECT COUNT(*) FROM t JOIN u ON t.a<u.a JOIN e ON 1
+SELECT COUNT(*), COUNT(u.a), COUNT(DISTINCT u.a) FROM t LEFT JOIN u ON t.a < u.a
+SELECT case from t
+SELECT a from t where A=1
+SELECT T.a from t
+SELECT a fRoM t Where a>=3 oRdEr bY a dEsC

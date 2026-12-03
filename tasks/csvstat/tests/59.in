@@ -1,0 +1,3 @@
+SHOW last(a),last(b)
+a,b
+xy,"z"

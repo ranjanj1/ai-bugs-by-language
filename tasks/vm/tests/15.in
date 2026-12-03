@@ -1,0 +1,2 @@
+mov sp,#3
+push #1

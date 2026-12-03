@@ -1,0 +1,18 @@
+  [object]
+  outer x
+
+q
+
+[object]
+a
+
+  b [outer]
+ c
+- one
+- 2
+- 
+- true
+w
+    1,2,3 w  one,2,,true w
+ q
+  text

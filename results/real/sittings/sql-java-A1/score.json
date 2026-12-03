@@ -1,0 +1,8 @@
+{
+ "task": "sql",
+ "lang": "java",
+ "tests": {},
+ "build_rc": 1,
+ "build_msg": "Main.java:1364: error: class, interface, annotation type, enum, record, method or field expected\n}\n^\n1 error\n",
+ "verdict": "no_compile"
+}

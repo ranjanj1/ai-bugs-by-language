@@ -1,0 +1,7 @@
+KEY city SHOW city,count,sum(amount),p50(amount),dev(amount),last(note) SORT -3,1 TOP 2
+city, amount,note
+Rome,"1,200.50",a
+"Oslo ""N""",(20%),
+Rome,-3,"b|
+c"
+Paris,x

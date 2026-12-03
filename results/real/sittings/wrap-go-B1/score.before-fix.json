@@ -1,0 +1,172 @@
+{
+ "task": "wrap",
+ "lang": "go",
+ "tests": {
+  "00": {
+   "v": "pass",
+   "s": 0.215,
+   "rc": 0
+  },
+  "01": {
+   "v": "pass",
+   "s": 0.015,
+   "rc": 0
+  },
+  "02": {
+   "v": "wrong",
+   "s": 0.015,
+   "rc": 0,
+   "line": 65,
+   "got": " \u65e5\u672c",
+   "want": "\u65e5\u672c",
+   "lines_wrong": 1
+  },
+  "03": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 7,
+   "got": " xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx coopera-",
+   "want": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx  coopera-",
+   "lines_wrong": 1
+  },
+  "04": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 9,
+   "got": "\uff46\uff55\uff4c\uff4c        trail   a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301",
+   "want": "\uff46\uff55\uff4c\uff4c        trail\u00ad   a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301",
+   "lines_wrong": 1
+  },
+  "05": {
+   "v": "wrong",
+   "s": 0.015,
+   "rc": 0,
+   "line": 125,
+   "got": "e\u0301te\u0301 a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301 the cooperation \u200b cooperation \u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d extraordinar",
+   "want": "e\u0301te\u0301 a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301a\u0300\u0301 the co\u00adop\u00ader\u00ada\u00adtion \u200b co\u00adop\u00ader\u00ada\u00adtion \u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d extraordinar",
+   "lines_wrong": 17
+  },
+  "06": {
+   "v": "wrong",
+   "s": 0.015,
+   "rc": 0,
+   "line": 8,
+   "got": "extraordinary  no\u00a0break \uff46\uff55\uff4c\uff4c",
+   "want": "extraordinary no\u00a0break \uff46\uff55\uff4c\uff4c",
+   "lines_wrong": 4
+  },
+  "07": {
+   "v": "wrong",
+   "s": 0.015,
+   "rc": 0,
+   "line": 45,
+   "got": "lead xxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "want": "\u00adlead xxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "lines_wrong": 1
+  },
+  "08": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 23,
+   "got": "",
+   "want": "\u4e2d\u4e2d\u4e2d",
+   "lines_wrong": 22
+  },
+  "09": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 92,
+   "got": " ry \uac00\ub098\ub2e4",
+   "want": "  ry \uac00\ub098\ub2e4",
+   "lines_wrong": 2
+  },
+  "10": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 7,
+   "got": "ry to",
+   "want": "ry to trail",
+   "lines_wrong": 278
+  },
+  "11": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 2,
+   "got": "..  trail \uff46\uff55\uff4c\uff4c \uac00\ub098\ub2e4",
+   "want": ".. trail \uff46\uff55\uff4c\uff4c \uac00\ub098\ub2e4",
+   "lines_wrong": 5
+  },
+  "12": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 43,
+   "got": "   to  a",
+   "want": "   to a",
+   "lines_wrong": 1
+  },
+  "13": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 6,
+   "got": "extraordinary extraordinary  \ud83d\udc68\u200d\ud83d\udc69 \u65e5\u672c\u8a9e\u30c6\u30ad\u30b9\u30c8 \ud83d\udc68\u200d\ud83d\udc69",
+   "want": "extraordinary extraordinary \ud83d\udc68\u200d\ud83d\udc69 \u65e5\u672c\u8a9e\u30c6\u30ad\u30b9\u30c8 \ud83d\udc68\u200d\ud83d\udc69",
+   "lines_wrong": 1
+  },
+  "14": {
+   "v": "pass",
+   "s": 0.014,
+   "rc": 0
+  },
+  "15": {
+   "v": "pass",
+   "s": 0.014,
+   "rc": 0
+  },
+  "16": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 21,
+   "got": "",
+   "want": "\uff46\uff55\uff4c\uff4c",
+   "lines_wrong": 99
+  },
+  "17": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 11,
+   "got": " - \u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d ...dots",
+   "want": "- \u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d ...dots",
+   "lines_wrong": 8
+  },
+  "18": {
+   "v": "pass",
+   "s": 0.014,
+   "rc": 0
+  },
+  "19": {
+   "v": "pass",
+   "s": 0.014,
+   "rc": 0
+  },
+  "20": {
+   "v": "pass",
+   "s": 0.026,
+   "rc": 0
+  }
+ },
+ "build_rc": 0,
+ "build_msg": "",
+ "verdict": "wrong",
+ "passed": 7,
+ "total": 21
+}

@@ -1,0 +1,14 @@
+=== data
+title = "A & <b> \"q\" 'x'"
+n = 0
+neg = -5
+z = 00
+t = true
+f = false
+e = ""
+name = "outer"
+list.0 = "one"
+=== part bad
+{{#x}}
+=== main
+x{{> bad}}

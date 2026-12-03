@@ -1,0 +1,125 @@
+.input -1, 77, -1, 77, 77, 77
+d: .word 1, -2, 0x12345678, d, e, 0x80000000
+.byte 1,2,3
+e: .text "ab\n"
+L0: out r0
+L1: lea r6, [e]
+L2: mulh r2, r6
+L3: outu r0
+L4: jz L8
+L5: ldbs r2, [4090]
+L6: adc r1, r4
+L7: div r0, r6
+L8: udiv r6, r1
+L9: outu r5
+L10: jn L14
+L11: ld r2, [e]
+L12: shr r0, #40
+L13: mov r4, r5
+L14: cmp r2, #e+4
+L15: tst r1, r3
+L16: shr r0, r5
+L17: outx r6
+L18: ldbs r2, [d]
+L19: jle L23
+L20: mulh r6, r6
+L21: in r2
+L22: out r2
+L23: call L29
+L24: ror r0, r0
+L25: in r4
+L26: ld r1, [r2]
+L27: jge L30
+L28: sbc r5, r5
+L29: udiv r5, #40
+L30: ldb r0, [4090]
+L31: shr r3, r5
+L32: jn L40
+L33: not r6
+L34: or r1, #-1
+L35: trap L38
+L36: st r2, [e]
+L37: lea r4, [r1 + 4]
+L38: jgt L46
+L39: sar r2, r3
+L40: ld r6, [r4]
+L41: urem r0, #7
+L42: in r2
+L43: adc r6, #0x80000000
+L44: jnz L49
+L45: ld r4, [r5 + 4]
+L46: shr r6, r5
+L47: jv L48
+L48: push r6
+L49: jlt L54
+L50: in r5
+L51: jge L57
+L52: sar r5, r5
+L53: urem r6, r5
+L54: not r4
+L55: rem r4, r1
+L56: ror r5, r0
+L57: jnc L64
+L58: cmp r4, #0x7fffffff
+L59: mov r1, #e+4
+L60: jv L63
+L61: jn L69
+L62: xor r1, r1
+L63: urem r3, r4
+L64: lea r2, [sp-9]
+L65: or r1, r2
+L66: ldb r2, [4090]
+L67: outx r2
+L68: add r4, r2
+L69: outu r4
+L70: not r4
+L71: ror r2, r1
+L72: jz L78
+L73: lea r1, [r4 + 4]
+L74: and r1, #0x80000000
+L75: mov r3, #40
+L76: outu r1
+L77: tst r5, r3
+L78: xor r3, r3
+L79: udiv r4, r2
+L80: shr r3, r2
+L81: ror r1, #1
+L82: jnc L31
+L83: ror r0, r6
+L84: push r4
+L85: push r0
+L86: sar r6, r5
+L87: pop r4
+L88: push #40
+L89: mulh r0, r1
+L90: outu r5
+L91: not r4
+L92: ror r5, r0
+L93: ld r5, [d]
+L94: mov r2, #1
+L95: outu r1
+L96: mov r3, #d
+L97: jz L105
+L98: ld r3, [r3]
+L99: lea r6, [d]
+L100: jgt L105
+L101: jv L106
+L102: rem r1, r5
+L103: not r4
+L104: rem r3, r4
+L105: jb L107
+L106: trap L107
+L107: not r5
+L108: st r0, [d]
+L109: mulh r1, #1
+L110: div r2, r5
+L111: jnc L114
+L112: adc r4, r1
+L113: jlt L115
+L114: sar r0, #1
+L115: ldb r4, [r1]
+L116: jge L119
+L117: neg r5
+L118: ld r0, [sp-4]
+L119: jn L119
+halt

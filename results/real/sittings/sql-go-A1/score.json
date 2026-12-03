@@ -1,0 +1,138 @@
+{
+ "task": "sql",
+ "lang": "go",
+ "tests": {
+  "00": {
+   "v": "pass",
+   "s": 0.217,
+   "rc": 0
+  },
+  "01": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 47,
+   "got": "NULL",
+   "want": "ERROR VALUE",
+   "lines_wrong": 43
+  },
+  "02": {
+   "v": "pass",
+   "s": 0.014,
+   "rc": 0
+  },
+  "03": {
+   "v": "pass",
+   "s": 0.014,
+   "rc": 0
+  },
+  "04": {
+   "v": "pass",
+   "s": 0.014,
+   "rc": 0
+  },
+  "05": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 29,
+   "got": "NULL|none",
+   "want": "1|ONE",
+   "lines_wrong": 6
+  },
+  "06": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 43,
+   "got": "(0 rows)",
+   "want": "ERROR VALUE",
+   "lines_wrong": 1
+  },
+  "07": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 12,
+   "got": "NULL",
+   "want": "ERROR VALUE",
+   "lines_wrong": 73
+  },
+  "08": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 29,
+   "got": "(0 rows)",
+   "want": "ERROR VALUE",
+   "lines_wrong": 1
+  },
+  "09": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 23,
+   "got": "(0 rows)",
+   "want": "ERROR VALUE",
+   "lines_wrong": 1
+  },
+  "10": {
+   "v": "pass",
+   "s": 0.015,
+   "rc": 0
+  },
+  "11": {
+   "v": "pass",
+   "s": 0.015,
+   "rc": 0
+  },
+  "12": {
+   "v": "pass",
+   "s": 0.015,
+   "rc": 0
+  },
+  "13": {
+   "v": "pass",
+   "s": 0.014,
+   "rc": 0
+  },
+  "14": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 5,
+   "got": "(0 rows)",
+   "want": "ERROR VALUE",
+   "lines_wrong": 94
+  },
+  "15": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 165,
+   "got": "NULL",
+   "want": "ERROR VALUE",
+   "lines_wrong": 29
+  },
+  "16": {
+   "v": "pass",
+   "s": 0.015,
+   "rc": 0
+  },
+  "17": {
+   "v": "pass",
+   "s": 0.015,
+   "rc": 0
+  },
+  "18": {
+   "v": "pass",
+   "s": 0.026,
+   "rc": 0
+  }
+ },
+ "build_rc": 0,
+ "build_msg": "",
+ "verdict": "wrong",
+ "passed": 11,
+ "total": 19
+}

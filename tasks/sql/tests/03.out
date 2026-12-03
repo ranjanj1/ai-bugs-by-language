@@ -1,0 +1,105 @@
+1|one
+1|ONE
+2|two
+2|zwei
+2|two
+2|zwei
+(6 rows)
+1|one
+1|ONE
+2|two
+2|zwei
+3|NULL
+NULL|NULL
+5|NULL
+2|two
+2|zwei
+(9 rows)
+ERROR NAME
+2|two|2|zwei
+1|ONE|1|one
+(2 rows)
+ERROR NAME
+1|10|x|NULL|NULL
+2|NULL|y|NULL|NULL
+3|30|NULL|NULL|NULL
+NULL|40|X|NULL|NULL
+5|-7||NULL|NULL
+2|9223372036854775807|é😀|NULL|NULL
+(6 rows)
+(0 rows)
+NULL|NULL|NULL
+1|one|ONE
+1|one|one
+2|two|two
+2|two|two
+2|two|zwei
+2|two|zwei
+3|NULL|NULL
+5|NULL|NULL
+(9 rows)
+ERROR NAME
+ERROR NAME
+NULL
+X
+
+(3 rows)
+(0 rows)
+ERROR NAME
+ERROR NAME
+ERROR NAME
+ERROR NAME
+ERROR NAME
+ERROR VALUE
+x
+x
+x
+x
+x
+x
+NULL
+NULL
+NULL
+NULL
+NULL
+NULL
+X
+X
+X
+X
+X
+X
+
+
+
+
+
+
+é😀
+é😀
+é😀
+é😀
+é😀
+é😀
+(30 rows)
+two
+zwei
+NULL
+ONE
+one
+NULL
+NULL
+NULL
+(8 rows)
+ERROR SYNTAX
+ERROR SYNTAX
+0
+(1 rows)
+8|7|2
+(1 rows)
+ERROR SYNTAX
+ERROR NAME
+ERROR NAME
+5
+3
+(2 rows)

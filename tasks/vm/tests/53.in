@@ -1,0 +1,125 @@
+.input 0, -2147483648, -1, 0, 0, 1
+d: .word 1, -2, 0x12345678, d, e, 0x80000000
+.byte 1,2,3
+e: .text "ab\n"
+L0: jlt L6
+L1: tst r6, r0
+L2: jb L4
+L3: and r4, #0x7fffffff
+L4: jnc L11
+L5: not r0
+L6: ld r6, [d+14]
+L7: mul r6, r1
+L8: add r4, r6
+L9: and r4, r4
+L10: jn L17
+L11: cmp r2, #1
+L12: jge L14
+L13: jc L18
+L14: jb L22
+L15: xor r1, r4
+L16: and r6, #0x80000000
+L17: jlt L22
+L18: ld r3, [d+4]
+L19: pop r0
+L20: urem r3, r4
+L21: stb r1, [4090]
+L22: stb r3, [d]
+L23: out r3
+L24: push r2
+L25: and r5, r2
+L26: jb L29
+L27: mov r0, #0x7fffffff
+L28: ld r1, [sp-7]
+L29: shr r3, r4
+L30: jc L38
+L31: pop r1
+L32: jb L37
+L33: jn L39
+L34: ld r5, [sp-6]
+L35: sar r2, #e+4
+L36: trap L41
+L37: outx r0
+L38: jnc L39
+L39: urem r0, r4
+L40: jge L46
+L41: pop r6
+L42: jnz L46
+L43: rem r2, #d
+L44: pop r0
+L45: push r0
+L46: rem r5, r1
+L47: rem r0, #1
+L48: mul r0, #e+4
+L49: adc r5, r0
+L50: jnc L52
+L51: udiv r4, r2
+L52: jgt L55
+L53: and r3, r6
+L54: outx r2
+L55: push r4
+L56: ld r2, [4090]
+L57: sar r2, r3
+L58: ld r0, [sp-3]
+L59: jn L60
+L60: ja L66
+L61: add r0, #31
+L62: st r2, [sp-1]
+L63: div r3, r5
+L64: adc r2, #-1
+L65: jle L70
+L66: ja L73
+L67: trap L71
+L68: jgt L71
+L69: ldbs r5, [sp-5]
+L70: jz L77
+L71: and r6, #d
+L72: stb r0, [4090]
+L73: jlt L77
+L74: jv L80
+L75: sar r5, #-1
+L76: jn L78
+L77: sub r0, r0
+L78: jv L80
+L79: jge L80
+L80: sub r4, r1
+L81: jbe L86
+L82: sbc r3, r0
+L83: udiv r5, #1
+L84: urem r0, #d
+L85: jle L93
+L86: xor r1, #7
+L87: or r2, #0x7fffffff
+L88: trap L94
+L89: call L90
+L90: ld r2, [4090]
+L91: mov r2, #d
+L92: sub r2, r0
+L93: adc r3, r0
+L94: jge L99
+L95: xor r1, r1
+L96: shl r5, #d
+L97: out r5
+L98: push r2
+L99: add r1, r6
+L100: jz L101
+L101: in r1
+L102: mulh r1, r3
+L103: out r6
+L104: jgt L112
+L105: or r6, r3
+L106: mov r2, r3
+L107: ror r2, r4
+L108: mov r6, r1
+L109: jnc L113
+L110: jv L117
+L111: ldbs r1, [d]
+L112: out r4
+L113: call L117
+L114: ld r2, [4090]
+L115: sar r5, r6
+L116: div r0, #40
+L117: jb L104
+L118: in r4
+L119: mulh r6, r5
+halt

@@ -1,0 +1,156 @@
+=== data
+title = "A & <b> \"q\" 'x'"
+n = 0
+neg = -5
+z = 00
+t = true
+f = false
+e = ""
+name = "outer"
+list.0 = "one"
+list.1 = 2
+list.2 = ""
+list.3 = true
+objs.0.name = "o1"
+objs.0.sub.0.v = "s1"
+objs.0.sub.1.v = "s2"
+objs.1.name = "o2"
+objs.1.sub = []
+objs.2.x = "noname"
+m.b = 1
+m.a = "two"
+m.c.d = "deep"
+m.c.name = "cn"
+none = []
+eo = {}
+nest.0.0 = 1
+nest.0.1 = 2
+nest.1.0 = 3
+multi = "l1\nl2"
+each = "EV"
+tree.v = "r"
+tree.kids.0.v = "k1"
+tree.kids.0.kids.0.v = "k11"
+tree.kids.0.kids.0.kids = []
+tree.kids.1.v = "k2"
+tree.kids.1.kids = []
+=== part p1
+[{{name}}]
+=== part p2
+a
+
+  b {{> p1}} c
+{{#list}}
+- {{.}}
+{{/list}}
+=== part p3
+  {{> p2}}
+x
+=== part tree
+<{{name}}>
+=== part bad
+{{#x}}
+=== part del
+{{=[ ]=}}
+[name] {{name}}
+=== part multi
+{{multi}}
+{{{multi}}}
+=== part empty
+=== main
+  {{{m.c}}}
+  {{name}} x
+{{{missing}}}
+{{#each @key}}
+{{m}}
+  {{@key}} x
+{{#f}} {{../.}}   {{#if objs}} {{#if t}} w {{else}} w w   {{{v}}}  {{/if}}q {{#m.c}} w w {{m}}   {{d}}  {{/m.c}}  {{/if}}{{/f}}
+{{else}}
+{{#none}}
+{{#@last}}  {{^name}}{{name}} w{{/name}}   {{/@last}}
+ {{#each m.c}}
+{{{missing}}}
+{{^nest}}
+w
+w
+w
+{{/nest}}q
+{{#../.}}
+w
+w
+ {{/../.}}
+ {{/each}}q
+{{#n}}
+{{#each t}}
+w
+w
+{{else}}
+w
+w
+w
+  text
+ {{/each}}
+ {{^@key}} {{none}} x   {{@key}} x{{/@key}}
+{{/n}}
+  {{#@last}}
+{{{m.c}}}
+  {{#d}}
+{{> p2}}
+w
+w
+w
+ {{/d}}
+  {{#each name}}w w  {{{t}}}{{/each}}
+  {{#each nest}}
+{{v}} x
+w
+ {{> p2}}
+{{/each}}
+ {{/@last}}
+{{/none}}q
+  {{^d}}
+{{#.}}
+{{sub}}
+{{.}}
+{{#if objs.0.name}}
+{{> p2}}
+{{else}}
+w
+ {{/if}}
+ {{/.}}
+  {{#name}}
+{{#each @last}}
+w
+w
+ {{list}}
+w
+{{else}}
+w
+ {{/each}}
+  {{#objs.0.name}}  {{nest}} w  {{list}} w{{/objs.0.name}}
+ {{/name}}
+ {{/d}}q
+  text
+  {{#../../name}}
+{{> tree}}
+  {{^missing}}
+{{#if list}}
+{{objs.0.name}} x
+  {{> p1}}
+w
+ {{nest}}
+ {{/if}}
+ {{{@index}}}
+{{@index}}
+{{/missing}}
+ {{/../../name}}
+{{/each}}
+{{#c}}
+{{#if ../../name}} {{#.}}  {{> p1}} {{{m}}} w w  {{/.}}   {{@key}} x{{/if}}
+ {{#if d}}
+ {{../.}}
+{{missing}} x
+{{m}} x
+{{/if}}
+ {{c}} x
+ {{/c}}

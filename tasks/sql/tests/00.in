@@ -1,0 +1,7 @@
+TABLE p (id, name, boss)
+INSERT p VALUES (1, 'Ann', NULL), (2, 'Bob', 1), (3, 'Cy', 1), (4, 'D''or', 3)
+SELECT e.name, b.name AS boss FROM p AS e LEFT JOIN p AS b ON e.boss = b.id ORDER BY 2, e.id DESC
+SELECT boss, COUNT(*) AS n, SUM(id)/2 FROM p GROUP BY boss HAVING COUNT(*) > 0 ORDER BY n DESC, boss
+SELECT name FROM p WHERE boss NOT IN (1, NULL)
+SELECT name + 1 FROM p WHERE id > 9
+SELECT name FROM p GROUP BY boss

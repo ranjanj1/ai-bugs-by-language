@@ -1,0 +1,37 @@
+
+
+
+E1: 0
+B2: 1
+C2: #CYCLE!
+C3: TRUE
+C5: #VALUE!
+C8: TRUE
+TRUE
+E1: 0
+B2: 0
+C2: #CYCLE!
+C3: TRUE
+D3: #VALUE!
+C5: #VALUE!
+C8: TRUE
+
+
+
+b c
+FALSE
+12
+E1: #CYCLE!
+A2: 2
+B2: #VALUE!
+C2: #CYCLE!
+E2: 2
+A3: #VALUE!
+B3: b c
+C3: FALSE
+D3: #CYCLE!
+E3: 12
+B4: #VALUE!
+C5: #CYCLE!
+C6: 12
+C8: TRUE

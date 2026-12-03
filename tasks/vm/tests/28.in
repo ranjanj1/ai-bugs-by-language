@@ -1,0 +1,5 @@
+trap 3
+udiv r1,#0
+nop
+out r0
+udiv r2,r3

@@ -1,0 +1,2 @@
+SHOW count,sum(a)
+a,b

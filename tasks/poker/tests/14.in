@@ -1,0 +1,231 @@
+BOARD 9d 9c Tc 6d Ac
+pa 100 IN * Ad
+pb 100 IN 7d 6c
+pc 5 IN 4c 6c
+
+BOARD 9d Kc 9c Qc 6c
+pa 0 FOLD
+pb 101 IN 4d 8d
+pc 0 IN Qd 7d
+
+BOARD Tc 9s * * 6h
+pa 5 FOLD
+pb 0 IN 2h *
+pc 101 IN * *
+pd 1000000000000000 IN * *
+pe 333 IN 3s Td
+pf 1000000000000000 FOLD
+
+BOARD * Js 3d Ad 2c
+pa 333 IN 4d 7c
+pb 0 IN Qs 3s
+pc 5 IN 4h *
+pd 5 FOLD
+
+BOARD Td 4d 9c Ac Jc
+pa 1 IN Ac 3d
+pb 1 IN Qc 9d
+pc 1 FOLD
+pd 5 IN 7c 2c
+pe 0 FOLD
+pf 333 IN Jc 2c
+
+BOARD Jc Tc Kc Kd Ad
+pa 0 IN 3c Ac
+pb 5 IN 8d Jd
+pc 100 IN 4d 8c
+pd 0 IN 6d 5c
+pe 100 IN 3d 4c
+pf 0 FOLD
+
+BOARD Kh Ah * Qc Qh
+pa 1 IN * Kc
+pb 333 IN Ad Ah
+pc 1 IN As *
+
+BOARD 9d * 5d 8c 8d
+pa 333 FOLD
+pb 100 IN * Jc
+pc 100 IN Td Qc
+
+BOARD 5c 4c 8d 5d Qd
+pa 100 FOLD
+pb 333 FOLD
+pc 100 IN Kd 7c
+pd 1 IN Td 4d
+pe 1000000000000000 IN 9d Kc
+pf 0 IN Ad 9d
+
+BOARD * 7c 3d Ac 4d
+pa 0 FOLD
+pb 1000000000000000 IN 5h Qd
+pc 1000000000000000 FOLD
+pd 100 IN 6c 6h
+pe 1000000000000000 IN Jd *
+pf 333 IN 7s 2d
+
+BOARD * As 4s * *
+pa 101 IN * 5d
+pb 0 IN * Ac
+
+BOARD 5h 5d * Th *
+pa 101 FOLD
+pb 1000000000000000 IN 3s As
+pc 101 IN Kc *
+pd 0 FOLD
+
+BOARD 8h 2s 4s 4h *
+pa 100 IN 9c 9c
+pb 333 FOLD
+pc 333 IN 5h 9d
+pd 5 IN 2d 9d
+pe 1 FOLD
+
+BOARD * * * Qh *
+pa 101 FOLD
+pb 1000000000000000 IN Kd Qs
+pc 100 IN As *
+
+BOARD 4c 7h 5c 6h 8h
+pa 1000000000000000 IN Th Jd
+pb 0 IN 8d Td
+pc 1000000000000000 IN 9s Js
+pd 1 FOLD
+pe 0 FOLD
+
+BOARD Td Ad As Td 3c
+pa 5 IN 2d Ts
+pb 1000000000000000 IN Tc 2s
+
+BOARD Tc * 5c As 5s
+pa 0 IN Ah 2s
+pb 101 IN 2c 3h
+
+BOARD 2s 9c Jd As 2c
+pa 1000000000000000 IN 8h 9h
+pb 100 FOLD
+pc 333 IN Ah 3h
+pd 5 IN Tc 5s
+pe 1000000000000000 IN 4c 3c
+
+BOARD 2c Td 4d Jd Ad
+pa 101 IN * 6d
+pb 5 IN Tc Kd
+pc 5 IN Jc Ac
+pd 1000000000000000 IN 7d 7c
+
+BOARD Qd Qs Qc * Ad
+pa 101 IN * *
+pb 5 IN * Kc
+pc 333 IN * *
+
+BOARD 2d * 3h 5s *
+pa 5 IN 5c *
+pb 333 IN Kc Td
+pc 333 IN Kd *
+
+BOARD 5c * * 3d *
+pa 100 IN * 3c
+pb 100 FOLD
+pc 101 IN 4h *
+pd 1000000000000000 IN * 2s
+
+BOARD Kd Kh Jc 2s 8c
+pa 100 FOLD
+pb 101 IN Ks 9c
+pc 0 IN Ts Tc
+
+BOARD * Ad * * Kc
+pa 0 IN Ah *
+pb 0 IN Qs *
+pc 0 FOLD
+pd 1 FOLD
+pe 100 IN * As
+pf 5 IN * *
+
+BOARD Ah 3h Tc 2d 2s
+pa 333 FOLD
+pb 0 IN 5s 4h
+pc 333 IN Kc Ts
+pd 1000000000000000 IN 4s Th
+pe 1000000000000000 IN 5d Ks
+
+BOARD Kd Ad Kd Qc Ks
+pa 100 IN Qs Qh
+pb 5 FOLD
+pc 100 IN Ac Qh
+
+BOARD Tc * * * Qc
+pa 333 IN Qc 4c
+pb 100 FOLD
+pc 100 IN * 3d
+pd 1000000000000000 IN Qc 6d
+
+BOARD * 6c 8s Th Kc
+pa 1000000000000000 IN 5c 3s
+pb 101 IN 2d Js
+
+BOARD Qc Kc Ah Kh Kc
+pa 100 IN Qd As
+pb 100 FOLD
+pc 5 IN Ks Kd
+pd 333 FOLD
+pe 0 IN Ac Qh
+
+BOARD * * * 3c *
+pa 101 IN 2h Ks
+pb 100 IN Tc Ts
+
+BOARD * * 6d * *
+pa 5 IN * *
+pb 5 IN * Kd
+
+BOARD * 9d * * *
+pa 1000000000000000 IN * *
+pb 100 IN 2h 7c
+pc 100 IN 3d 6c
+pd 1000000000000000 IN * *
+pe 101 IN * 5d
+pf 0 IN * *
+
+BOARD * As 3h * Ad
+pa 100 IN 3s Tc
+pb 1000000000000000 IN * Kh
+pc 1 IN Ac *
+
+BOARD * * Qh 5h *
+pa 333 IN * *
+pb 100 IN * *
+pc 100 FOLD
+
+BOARD 5c 9d 8d Qc 2c
+pa 5 FOLD
+pb 100 IN 5d 2d
+pc 5 FOLD
+
+BOARD 6s 8s 7d Qd 8d
+pa 1 IN Ks *
+pb 0 IN 5s Tc
+
+BOARD 3s 2d * 6c *
+pa 5 FOLD
+pb 1000000000000000 IN Ts *
+pc 101 FOLD
+pd 1 FOLD
+
+BOARD 6c Ac 2c Qd 4d
+pa 100 FOLD
+pb 100 IN * 3c
+pc 1000000000000000 FOLD
+pd 1 FOLD
+pe 1000000000000000 IN Jc Kd
+
+BOARD Ac As Qc Kd Kc
+pa 101 IN Ad Ac
+pb 333 IN Qd Kh
+pc 0 FOLD
+pd 101 IN Ks Ad
+
+BOARD * * * * *
+pa 1 IN 2c *
+pb 1000000000000000 FOLD

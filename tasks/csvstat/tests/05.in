@@ -1,0 +1,8 @@
+KEY k SHOW k,p0(v),p1(v),p34(v),p50(v),p99(v),p100(v)
+k,v,t
+a,1,x
+b,2,
+a,3,y
+b,,z
+c,q,"w"
+a,1.5,x

@@ -1,0 +1,33 @@
+TRAIN 60
+ aa cbb   bbb aabacac     bca
+ 
+ c
+ c bcacbcabccaa 
+---
+ aca bac  aaa ccbacaaaab ccbacccb    ac bc ccca ca bac
+ccc aaacc ccbcbcccc aabcbcbcb
+ aaccb bacb cbaabcbccacb cc c c  a bba  ba 
+ccbacabaab aa abcba aacbc acbbaabbcba  acbc a caabaaa
+ aa 
+bcac  cccbc aba abac
+ a ac c   abbca b baccca a ac
+aa bb aaa bacaaa ccaabaaacbabbb  cc 
+c a b b  b bba   bbcbbcbc cbcac  bbcbc b  b a a a bbabcbbcbb
+acbacb aaaaccac caacc   ab  bcaca a cac
+c ccaca cacbbbc aabc cb  cbaab cacc aba cbc
+c  ac abcaaabb  bb bbbbccca   cc c abaab b bbba acbb aaa
+===
+119 258 130 256 21
+200
+106 234 9 9 226 257 87
+86 86 162 122 259 256 84 140
+195 15 29 256 130 160 17 58 89 212 65 86
+87 49
+238 10 256 261 256 13 96
+260 238 240 9 227 172 172 261 258 259 111 209 208
+49 128
+256 240 259 237 237 113 258
+256 257 238 195 221 126 214 259 13 68 235 258 37 9
+259 210 169 159 52 9 10 128 10 128 40 240
+247 258 257 261 152 97 77 152 240 259 258
+65

@@ -1,0 +1,278 @@
+{
+ "claude_code": "2.1.332",
+ "model": "claude-haiku-5-5",
+ "effort": "high",
+ "tasks": [
+  {
+   "id": "ignore",
+   "title": "Decide which paths a list of ignore patterns leaves out.",
+   "tests": 17,
+   "words": 552,
+   "refs": [
+    "javascript",
+    "python"
+   ]
+  },
+  {
+   "id": "wrap",
+   "title": "Lay out text in a fixed-width terminal.",
+   "tests": 21,
+   "words": 691,
+   "refs": [
+    "go",
+    "python"
+   ]
+  },
+  {
+   "id": "json",
+   "title": "Work with JSON values exactly, without losing digits.",
+   "tests": 16,
+   "words": 678,
+   "refs": [
+    "go",
+    "python"
+   ]
+  },
+  {
+   "id": "sql",
+   "title": "Answer queries on small tables.",
+   "tests": 19,
+   "words": 1170,
+   "refs": [
+    "javascript",
+    "python"
+   ]
+  },
+  {
+   "id": "vm",
+   "title": "Assemble and run a program for a small 32-bit machine.",
+   "tests": 62,
+   "words": 1223,
+   "refs": [
+    "cpp",
+    "python"
+   ]
+  },
+  {
+   "id": "loan",
+   "title": "Work out payment plans for loans.",
+   "tests": 17,
+   "words": 875,
+   "refs": [
+    "javascript",
+    "python"
+   ]
+  },
+  {
+   "id": "poker",
+   "title": "Deal with the pots at the end of poker hands played with jokers.",
+   "tests": 20,
+   "words": 714,
+   "refs": [
+    "cpp",
+    "python"
+   ]
+  },
+  {
+   "id": "template",
+   "title": "Fill in text templates.",
+   "tests": 50,
+   "words": 1004,
+   "refs": [
+    "javascript",
+    "python"
+   ]
+  },
+  {
+   "id": "cron",
+   "title": "Work out when jobs run.",
+   "tests": 16,
+   "words": 666,
+   "refs": [
+    "go",
+    "python"
+   ]
+  },
+  {
+   "id": "decimal",
+   "title": "A calculator with decimal numbers.",
+   "tests": 18,
+   "words": 1083,
+   "refs": [
+    "go",
+    "python"
+   ]
+  },
+  {
+   "id": "unpack",
+   "title": "Unpack a compressed file.",
+   "tests": 64,
+   "words": 846,
+   "refs": [
+    "cpp",
+    "python"
+   ]
+  },
+  {
+   "id": "csvstat",
+   "title": "Summarise a table in CSV form.",
+   "tests": 92,
+   "words": 747,
+   "refs": [
+    "go",
+    "python"
+   ]
+  },
+  {
+   "id": "cache",
+   "title": "Simulate a cache that forgets the least useful entries.",
+   "tests": 19,
+   "words": 681,
+   "refs": [
+    "cpp",
+    "python"
+   ]
+  },
+  {
+   "id": "roads",
+   "title": "Find the quickest trips in a road network that changes with the time of day.",
+   "tests": 21,
+   "words": 485,
+   "refs": [
+    "cpp",
+    "python"
+   ]
+  },
+  {
+   "id": "shifts",
+   "title": "Work out the pay for a list of work shifts.",
+   "tests": 22,
+   "words": 798,
+   "refs": [
+    "go",
+    "python"
+   ]
+  },
+  {
+   "id": "units",
+   "title": "A calculator that knows units.",
+   "tests": 19,
+   "words": 896,
+   "refs": [
+    "javascript",
+    "python"
+   ]
+  },
+  {
+   "id": "semver",
+   "title": "Choose versions of software packages.",
+   "tests": 22,
+   "words": 825,
+   "refs": [
+    "javascript",
+    "python"
+   ]
+  },
+  {
+   "id": "merge",
+   "title": "Learn and use text tokens.",
+   "tests": 25,
+   "words": 525,
+   "refs": [
+    "cpp",
+    "python"
+   ]
+  }
+ ],
+ "tests_total": 540,
+ "spec_words_min": 485,
+ "spec_words_max": 1223,
+ "langs": {
+  "python": {
+   "name": "Python",
+   "file": "main.py",
+   "build": null,
+   "check": "python3 -m py_compile main.py",
+   "run": "python3 main.py",
+   "versions": "Python 3.15.1"
+  },
+  "typescript": {
+   "name": "TypeScript",
+   "file": "main.ts",
+   "build": "tsc --strict --target es2024 --module nodenext --types node main.ts",
+   "run": "node main.js",
+   "versions": "TypeScript 7.0.2, Node.js 26.13.0 (@types/node is installed)"
+  },
+  "go": {
+   "name": "Go",
+   "file": "main.go",
+   "build": "go build -o main main.go",
+   "run": "./main",
+   "versions": "Go 1.27.3"
+  },
+  "rust": {
+   "name": "Rust",
+   "file": "main.rs",
+   "build": "rustc --edition 2024 -O -o main main.rs",
+   "run": "./main",
+   "versions": "Rust 1.99.1"
+  },
+  "java": {
+   "name": "Java",
+   "file": "Main.java",
+   "build": "javac Main.java",
+   "run": "java Main",
+   "versions": "Java 25.0.5"
+  },
+  "cpp": {
+   "name": "C++",
+   "file": "main.cpp",
+   "build": "clang++ -std=c++23 -O2 -o main main.cpp",
+   "run": "./main",
+   "versions": "Apple clang 21.0.0, C++23"
+  }
+ },
+ "rounds": {
+  "A": "You cannot build or run anything in this session. When the file is finished, stop.",
+  "B": "You can build and run your program and test it with your own inputs in this folder before you finish. The hidden tests are not available to you."
+ },
+ "prompt": "Write a complete program in {LANG} for the task below.\n\nPut the whole program in one file, {FILE}, in the current folder. Use only the {LANG} standard library. It will be built and run like this ({VERSIONS}):\n\n{COMMANDS}\n\nIt reads standard input and writes standard output. It must be correct for every input the task allows; hidden tests compare its output exactly. Each run has 10 seconds and 2 GB of memory on a laptop.\n\n{ROUND}\n\n--- TASK ---\n\n{TASK}\n",
+ "pilot": {
+  "haiku-5-5|A": {
+   "n": 27,
+   "clean": 22,
+   "wrong": 5
+  },
+  "haiku-5-5|B": {
+   "n": 12,
+   "clean": 6,
+   "wrong": 6
+  },
+  "opus-5-5|A": {
+   "n": 7,
+   "clean": 7
+  },
+  "opus-5-5|B": {
+   "n": 5,
+   "clean": 5
+  },
+  "sonnet-5-5|A": {
+   "n": 15,
+   "clean": 15
+  }
+ },
+ "spec_shifts": "Work out the pay for a list of work shifts.\n\nLines of the input, fields separated by single spaces; settings can come anywhere and hold for the whole input:\n\n- `RATE name amount` hourly pay of a person, an amount with two decimals (up to 10000.00). `RATE name amount FROM date`: from this date on. Each person has at least one RATE without FROM, if several, the last one counts; several with the same date: the last one counts.\n- `HOLIDAY date`.\n- `SHIFT name date HH:MM HH:MM [BREAK minutes]...` a shift that starts on the date at the first time and ends at the second; if the second is not later than the first it ends on the next day (equal means 24 hours). BREAK can occur several times; the break times are added.\n- `BREAKS HH:MM-HH:MM` cannot be used together with BREAK in one shift; it can follow a SHIFT's times several times (`SHIFT a 2024-01-01 08:00 16:00 BREAKS 12:00-12:30 BREAKS 14:00-14:10`): unpaid time at these times of day (within the shift; the part outside of it has no effect; the range is taken on the day of the start, and if it ends before or when it starts it goes\n  over midnight; it is also taken on the next day for the part of the shift that is there). Overlapping ranges count once.\n- `ROUND n`: start and end of shifts are rounded to a multiple of n minutes after midnight (n is 1, 5, 6, 10, 12, 15, 20 or 30) before anything else: the start up, the end down. Breaks are not rounded. If the end is then at or before the start, the shift has no time.\n\nShifts of one person that overlap or touch are joined into one; breaks (BREAK minutes) are added, breaks ranges are put together (each belongs to the time of its own shift, but takes away time from the joined shift wherever it lies).\n\nRules, per minute of work:\n\n1. Minutes in breaks ranges are not worked. Minutes of BREAK are taken away from the joined shift where the pay would be lowest (the rule for this is below).\n2. The pay of a minute is rate/60 (the rate of its own calendar date) times (100 + supplements)/100. Supplements in percent: night 25 (from 23:00 to 06:00), Sunday 50, holiday 125. On a holiday that is a Sunday only the holiday counts. Night is added to Sunday or holiday, except that from 00:00 to 04:00 it is 40 instead of 25 if the (joined) shift started before midnight of that night.\n3. Overtime: the worked minutes of a joined shift beyond 8 hours (after all breaks) get 25 more, beyond 10 hours 50 more (in order of time). In addition, worked minutes of a week (Monday to Sunday, by calendar date of the minute) beyond 40 hours get 25 more, if they do not have overtime from the shift already. Minutes count for the week in order of time, also the ones with overtime.\n4. Let w be the worked minutes of a joined shift after breaks ranges and BREAK minutes, and b the minutes of the shift that were taken away by them. If w is over 540 and b under 45, further min(45 - b, w - 540) minutes are taken away, and if that is less than 30 - b, 30 - b minutes instead (never making the worked time less than 360).\n   If w is over 360 but not over 540 and b under 30, min(30 - b, w - 360) minutes are taken away.\n\nBREAK minutes (also those of rule 4) are taken from the minutes with the lowest supplement of rule 2 (rates do not matter), among equals the latest ones. If there are not enough minutes nothing is left.\n\nOutput: for each person in order of the first SHIFT: `name minutes regular night sunday holiday overtime pay`, where minutes is the number of worked minutes, regular are minutes without any supplement or overtime, night the minutes between 23:00 and 06:00, sunday the minutes with the Sunday supplement, holiday those with the holiday supplement, overtime those with any overtime; pay is calculated exactly for all minutes of the person and rounded to\ncents, half up. Then a line `TOTAL minutes pay` with the sums of the printed values. Persons with no worked minutes are printed too.\n\nDates are between 1990-01-01 and 2100-12-31. At most 3000 shifts.\n\nExample input\n\n    RATE ann 20.00\n    RATE bob 18.50\n    RATE bob 19.00 FROM 2024-01-02\n    HOLIDAY 2024-01-01\n    SHIFT bob 2023-12-31 22:00 06:30 BREAK 15\n    SHIFT ann 2024-01-03 08:00 17:30 BREAKS 12:00-12:20\n    SHIFT bob 2024-01-02 14:00 15:00\n\nExample output\n\n    bob 540 60 420 90 390 0 374.66\n    ann 540 480 0 0 0 60 185.00\n    TOTAL 1080 559.66",
+ "pilot_tasks": [
+  "book",
+  "meetings",
+  "purse",
+  "sheet"
+ ],
+ "planned": {
+  "tasks": 18,
+  "langs": 6,
+  "rounds": 2,
+  "repeats": 3,
+  "programs": 648
+ }
+}

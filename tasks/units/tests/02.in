@@ -1,0 +1,63 @@
+UNIT min = 60 s
+UNIT h = 60 min
+UNIT day = 24h
+PREFIX k = 1000
+PREFIX M = 1e6
+PREFIX m = 1/1000
+PREFIX mi = 2
+PREFIX d = 0.1
+PREFIX da = 10
+UNIT N = kg m / s^2
+UNIT J = N m
+UNIT W = J per s
+UNIT g = kg/1000
+UNIT ft = 0.3048 m
+UNIT inch = ft/12
+UNIT yd = 3 ft
+UNIT ys = 2 s
+UNIT n = 1e-9
+UNIT bits = 3 bit
+UNIT zero = 0 m
+SHOW 100000 s IN h, min, s
+SHOW -100000.5 s IN h, min, s
+SHOW 59.9999999999999 s IN min, s
+SHOW 3599.99999999999999 s IN h, min, s
+SHOW 3600 s IN h, min, s
+SHOW 0 s IN h, min, s
+SHOW -0.1 s IN h, min, s
+SHOW 1 day IN day, min
+SHOW 5 km IN km, m, mm
+SHOW 5.25 ft IN ft, inch
+SHOW 1 yd IN yd, ft, inch
+SHOW 1 m IN ft, inch
+SHOW 1 m IN yd, m
+SHOW 1 h IN min, h
+SHOW 1 h IN h, h
+SHOW 1 h IN m, s
+SHOW 1 h IN h, m
+SHOW 1 h IN s, m
+SHOW 1 m IN zero
+SHOW 1 m IN m, zero
+SHOW 1 m IN zero, m
+SHOW 3 kN / 2 m^2 IN N
+SHOW 3 kN IN N
+SHOW 3 kN IN J
+SHOW 1 W h IN J
+SHOW 1 kW h IN MJ
+SHOW 1 km per h IN m
+SHOW 1e20 s IN day, s
+SHOW 1.23456789012345e7 s IN h, s
+SHOW 1e-9 s IN min, s
+SHOW 123456789.123456 s IN min, s
+SHOW 12345678901.5 s IN s
+SHOW 7.25 mins IN h
+SHOW 7.25 h IN mins
+SHOW 90 s IN mins
+SHOW 90 s IN mins, ss
+SHOW 2 m IN km
+SHOW 1 m IN foo
+SHOW foo IN m
+SHOW 1/0 IN foo
+SHOW 1/0 IN s
+SHOW m+s IN m
+SHOW 1 m IN m,s

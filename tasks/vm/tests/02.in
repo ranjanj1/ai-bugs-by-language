@@ -1,0 +1,1630 @@
+.input 0
+mov r1, #0
+mov r2, #0
+mul r1, r2
+call sh
+mov r1, #0
+mov r2, #1
+mul r1, r2
+call sh
+mov r1, #0
+mov r2, #-1
+mul r1, r2
+call sh
+mov r1, #0
+mov r2, #0x7fffffff
+mul r1, r2
+call sh
+mov r1, #0
+mov r2, #0x80000000
+mul r1, r2
+call sh
+mov r1, #0
+mov r2, #5
+mul r1, r2
+call sh
+mov r1, #0
+mov r2, #-7
+mul r1, r2
+call sh
+mov r1, #0
+mov r2, #33
+mul r1, r2
+call sh
+mov r1, #0
+mov r2, #0xffff0000
+mul r1, r2
+call sh
+mov r1, #1
+mov r2, #0
+mul r1, r2
+call sh
+mov r1, #1
+mov r2, #1
+mul r1, r2
+call sh
+mov r1, #1
+mov r2, #-1
+mul r1, r2
+call sh
+mov r1, #1
+mov r2, #0x7fffffff
+mul r1, r2
+call sh
+mov r1, #1
+mov r2, #0x80000000
+mul r1, r2
+call sh
+mov r1, #1
+mov r2, #5
+mul r1, r2
+call sh
+mov r1, #1
+mov r2, #-7
+mul r1, r2
+call sh
+mov r1, #1
+mov r2, #33
+mul r1, r2
+call sh
+mov r1, #1
+mov r2, #0xffff0000
+mul r1, r2
+call sh
+mov r1, #-1
+mov r2, #0
+mul r1, r2
+call sh
+mov r1, #-1
+mov r2, #1
+mul r1, r2
+call sh
+mov r1, #-1
+mov r2, #-1
+mul r1, r2
+call sh
+mov r1, #-1
+mov r2, #0x7fffffff
+mul r1, r2
+call sh
+mov r1, #-1
+mov r2, #0x80000000
+mul r1, r2
+call sh
+mov r1, #-1
+mov r2, #5
+mul r1, r2
+call sh
+mov r1, #-1
+mov r2, #-7
+mul r1, r2
+call sh
+mov r1, #-1
+mov r2, #33
+mul r1, r2
+call sh
+mov r1, #-1
+mov r2, #0xffff0000
+mul r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #0
+mul r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #1
+mul r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #-1
+mul r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #0x7fffffff
+mul r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #0x80000000
+mul r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #5
+mul r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #-7
+mul r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #33
+mul r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #0xffff0000
+mul r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #0
+mul r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #1
+mul r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #-1
+mul r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #0x7fffffff
+mul r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #0x80000000
+mul r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #5
+mul r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #-7
+mul r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #33
+mul r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #0xffff0000
+mul r1, r2
+call sh
+mov r1, #5
+mov r2, #0
+mul r1, r2
+call sh
+mov r1, #5
+mov r2, #1
+mul r1, r2
+call sh
+mov r1, #5
+mov r2, #-1
+mul r1, r2
+call sh
+mov r1, #5
+mov r2, #0x7fffffff
+mul r1, r2
+call sh
+mov r1, #5
+mov r2, #0x80000000
+mul r1, r2
+call sh
+mov r1, #5
+mov r2, #5
+mul r1, r2
+call sh
+mov r1, #5
+mov r2, #-7
+mul r1, r2
+call sh
+mov r1, #5
+mov r2, #33
+mul r1, r2
+call sh
+mov r1, #5
+mov r2, #0xffff0000
+mul r1, r2
+call sh
+mov r1, #-7
+mov r2, #0
+mul r1, r2
+call sh
+mov r1, #-7
+mov r2, #1
+mul r1, r2
+call sh
+mov r1, #-7
+mov r2, #-1
+mul r1, r2
+call sh
+mov r1, #-7
+mov r2, #0x7fffffff
+mul r1, r2
+call sh
+mov r1, #-7
+mov r2, #0x80000000
+mul r1, r2
+call sh
+mov r1, #-7
+mov r2, #5
+mul r1, r2
+call sh
+mov r1, #-7
+mov r2, #-7
+mul r1, r2
+call sh
+mov r1, #-7
+mov r2, #33
+mul r1, r2
+call sh
+mov r1, #-7
+mov r2, #0xffff0000
+mul r1, r2
+call sh
+mov r1, #33
+mov r2, #0
+mul r1, r2
+call sh
+mov r1, #33
+mov r2, #1
+mul r1, r2
+call sh
+mov r1, #33
+mov r2, #-1
+mul r1, r2
+call sh
+mov r1, #33
+mov r2, #0x7fffffff
+mul r1, r2
+call sh
+mov r1, #33
+mov r2, #0x80000000
+mul r1, r2
+call sh
+mov r1, #33
+mov r2, #5
+mul r1, r2
+call sh
+mov r1, #33
+mov r2, #-7
+mul r1, r2
+call sh
+mov r1, #33
+mov r2, #33
+mul r1, r2
+call sh
+mov r1, #33
+mov r2, #0xffff0000
+mul r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #0
+mul r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #1
+mul r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #-1
+mul r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #0x7fffffff
+mul r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #0x80000000
+mul r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #5
+mul r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #-7
+mul r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #33
+mul r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #0xffff0000
+mul r1, r2
+call sh
+mov r1, #0
+mov r2, #0
+mulh r1, r2
+call sh
+mov r1, #0
+mov r2, #1
+mulh r1, r2
+call sh
+mov r1, #0
+mov r2, #-1
+mulh r1, r2
+call sh
+mov r1, #0
+mov r2, #0x7fffffff
+mulh r1, r2
+call sh
+mov r1, #0
+mov r2, #0x80000000
+mulh r1, r2
+call sh
+mov r1, #0
+mov r2, #5
+mulh r1, r2
+call sh
+mov r1, #0
+mov r2, #-7
+mulh r1, r2
+call sh
+mov r1, #0
+mov r2, #33
+mulh r1, r2
+call sh
+mov r1, #0
+mov r2, #0xffff0000
+mulh r1, r2
+call sh
+mov r1, #1
+mov r2, #0
+mulh r1, r2
+call sh
+mov r1, #1
+mov r2, #1
+mulh r1, r2
+call sh
+mov r1, #1
+mov r2, #-1
+mulh r1, r2
+call sh
+mov r1, #1
+mov r2, #0x7fffffff
+mulh r1, r2
+call sh
+mov r1, #1
+mov r2, #0x80000000
+mulh r1, r2
+call sh
+mov r1, #1
+mov r2, #5
+mulh r1, r2
+call sh
+mov r1, #1
+mov r2, #-7
+mulh r1, r2
+call sh
+mov r1, #1
+mov r2, #33
+mulh r1, r2
+call sh
+mov r1, #1
+mov r2, #0xffff0000
+mulh r1, r2
+call sh
+mov r1, #-1
+mov r2, #0
+mulh r1, r2
+call sh
+mov r1, #-1
+mov r2, #1
+mulh r1, r2
+call sh
+mov r1, #-1
+mov r2, #-1
+mulh r1, r2
+call sh
+mov r1, #-1
+mov r2, #0x7fffffff
+mulh r1, r2
+call sh
+mov r1, #-1
+mov r2, #0x80000000
+mulh r1, r2
+call sh
+mov r1, #-1
+mov r2, #5
+mulh r1, r2
+call sh
+mov r1, #-1
+mov r2, #-7
+mulh r1, r2
+call sh
+mov r1, #-1
+mov r2, #33
+mulh r1, r2
+call sh
+mov r1, #-1
+mov r2, #0xffff0000
+mulh r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #0
+mulh r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #1
+mulh r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #-1
+mulh r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #0x7fffffff
+mulh r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #0x80000000
+mulh r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #5
+mulh r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #-7
+mulh r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #33
+mulh r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #0xffff0000
+mulh r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #0
+mulh r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #1
+mulh r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #-1
+mulh r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #0x7fffffff
+mulh r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #0x80000000
+mulh r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #5
+mulh r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #-7
+mulh r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #33
+mulh r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #0xffff0000
+mulh r1, r2
+call sh
+mov r1, #5
+mov r2, #0
+mulh r1, r2
+call sh
+mov r1, #5
+mov r2, #1
+mulh r1, r2
+call sh
+mov r1, #5
+mov r2, #-1
+mulh r1, r2
+call sh
+mov r1, #5
+mov r2, #0x7fffffff
+mulh r1, r2
+call sh
+mov r1, #5
+mov r2, #0x80000000
+mulh r1, r2
+call sh
+mov r1, #5
+mov r2, #5
+mulh r1, r2
+call sh
+mov r1, #5
+mov r2, #-7
+mulh r1, r2
+call sh
+mov r1, #5
+mov r2, #33
+mulh r1, r2
+call sh
+mov r1, #5
+mov r2, #0xffff0000
+mulh r1, r2
+call sh
+mov r1, #-7
+mov r2, #0
+mulh r1, r2
+call sh
+mov r1, #-7
+mov r2, #1
+mulh r1, r2
+call sh
+mov r1, #-7
+mov r2, #-1
+mulh r1, r2
+call sh
+mov r1, #-7
+mov r2, #0x7fffffff
+mulh r1, r2
+call sh
+mov r1, #-7
+mov r2, #0x80000000
+mulh r1, r2
+call sh
+mov r1, #-7
+mov r2, #5
+mulh r1, r2
+call sh
+mov r1, #-7
+mov r2, #-7
+mulh r1, r2
+call sh
+mov r1, #-7
+mov r2, #33
+mulh r1, r2
+call sh
+mov r1, #-7
+mov r2, #0xffff0000
+mulh r1, r2
+call sh
+mov r1, #33
+mov r2, #0
+mulh r1, r2
+call sh
+mov r1, #33
+mov r2, #1
+mulh r1, r2
+call sh
+mov r1, #33
+mov r2, #-1
+mulh r1, r2
+call sh
+mov r1, #33
+mov r2, #0x7fffffff
+mulh r1, r2
+call sh
+mov r1, #33
+mov r2, #0x80000000
+mulh r1, r2
+call sh
+mov r1, #33
+mov r2, #5
+mulh r1, r2
+call sh
+mov r1, #33
+mov r2, #-7
+mulh r1, r2
+call sh
+mov r1, #33
+mov r2, #33
+mulh r1, r2
+call sh
+mov r1, #33
+mov r2, #0xffff0000
+mulh r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #0
+mulh r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #1
+mulh r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #-1
+mulh r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #0x7fffffff
+mulh r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #0x80000000
+mulh r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #5
+mulh r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #-7
+mulh r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #33
+mulh r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #0xffff0000
+mulh r1, r2
+call sh
+mov r1, #0
+mov r2, #0
+and r1, r2
+call sh
+mov r1, #0
+mov r2, #1
+and r1, r2
+call sh
+mov r1, #0
+mov r2, #-1
+and r1, r2
+call sh
+mov r1, #0
+mov r2, #0x7fffffff
+and r1, r2
+call sh
+mov r1, #0
+mov r2, #0x80000000
+and r1, r2
+call sh
+mov r1, #0
+mov r2, #5
+and r1, r2
+call sh
+mov r1, #0
+mov r2, #-7
+and r1, r2
+call sh
+mov r1, #0
+mov r2, #33
+and r1, r2
+call sh
+mov r1, #0
+mov r2, #0xffff0000
+and r1, r2
+call sh
+mov r1, #1
+mov r2, #0
+and r1, r2
+call sh
+mov r1, #1
+mov r2, #1
+and r1, r2
+call sh
+mov r1, #1
+mov r2, #-1
+and r1, r2
+call sh
+mov r1, #1
+mov r2, #0x7fffffff
+and r1, r2
+call sh
+mov r1, #1
+mov r2, #0x80000000
+and r1, r2
+call sh
+mov r1, #1
+mov r2, #5
+and r1, r2
+call sh
+mov r1, #1
+mov r2, #-7
+and r1, r2
+call sh
+mov r1, #1
+mov r2, #33
+and r1, r2
+call sh
+mov r1, #1
+mov r2, #0xffff0000
+and r1, r2
+call sh
+mov r1, #-1
+mov r2, #0
+and r1, r2
+call sh
+mov r1, #-1
+mov r2, #1
+and r1, r2
+call sh
+mov r1, #-1
+mov r2, #-1
+and r1, r2
+call sh
+mov r1, #-1
+mov r2, #0x7fffffff
+and r1, r2
+call sh
+mov r1, #-1
+mov r2, #0x80000000
+and r1, r2
+call sh
+mov r1, #-1
+mov r2, #5
+and r1, r2
+call sh
+mov r1, #-1
+mov r2, #-7
+and r1, r2
+call sh
+mov r1, #-1
+mov r2, #33
+and r1, r2
+call sh
+mov r1, #-1
+mov r2, #0xffff0000
+and r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #0
+and r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #1
+and r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #-1
+and r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #0x7fffffff
+and r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #0x80000000
+and r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #5
+and r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #-7
+and r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #33
+and r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #0xffff0000
+and r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #0
+and r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #1
+and r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #-1
+and r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #0x7fffffff
+and r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #0x80000000
+and r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #5
+and r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #-7
+and r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #33
+and r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #0xffff0000
+and r1, r2
+call sh
+mov r1, #5
+mov r2, #0
+and r1, r2
+call sh
+mov r1, #5
+mov r2, #1
+and r1, r2
+call sh
+mov r1, #5
+mov r2, #-1
+and r1, r2
+call sh
+mov r1, #5
+mov r2, #0x7fffffff
+and r1, r2
+call sh
+mov r1, #5
+mov r2, #0x80000000
+and r1, r2
+call sh
+mov r1, #5
+mov r2, #5
+and r1, r2
+call sh
+mov r1, #5
+mov r2, #-7
+and r1, r2
+call sh
+mov r1, #5
+mov r2, #33
+and r1, r2
+call sh
+mov r1, #5
+mov r2, #0xffff0000
+and r1, r2
+call sh
+mov r1, #-7
+mov r2, #0
+and r1, r2
+call sh
+mov r1, #-7
+mov r2, #1
+and r1, r2
+call sh
+mov r1, #-7
+mov r2, #-1
+and r1, r2
+call sh
+mov r1, #-7
+mov r2, #0x7fffffff
+and r1, r2
+call sh
+mov r1, #-7
+mov r2, #0x80000000
+and r1, r2
+call sh
+mov r1, #-7
+mov r2, #5
+and r1, r2
+call sh
+mov r1, #-7
+mov r2, #-7
+and r1, r2
+call sh
+mov r1, #-7
+mov r2, #33
+and r1, r2
+call sh
+mov r1, #-7
+mov r2, #0xffff0000
+and r1, r2
+call sh
+mov r1, #33
+mov r2, #0
+and r1, r2
+call sh
+mov r1, #33
+mov r2, #1
+and r1, r2
+call sh
+mov r1, #33
+mov r2, #-1
+and r1, r2
+call sh
+mov r1, #33
+mov r2, #0x7fffffff
+and r1, r2
+call sh
+mov r1, #33
+mov r2, #0x80000000
+and r1, r2
+call sh
+mov r1, #33
+mov r2, #5
+and r1, r2
+call sh
+mov r1, #33
+mov r2, #-7
+and r1, r2
+call sh
+mov r1, #33
+mov r2, #33
+and r1, r2
+call sh
+mov r1, #33
+mov r2, #0xffff0000
+and r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #0
+and r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #1
+and r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #-1
+and r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #0x7fffffff
+and r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #0x80000000
+and r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #5
+and r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #-7
+and r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #33
+and r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #0xffff0000
+and r1, r2
+call sh
+mov r1, #0
+mov r2, #0
+or r1, r2
+call sh
+mov r1, #0
+mov r2, #1
+or r1, r2
+call sh
+mov r1, #0
+mov r2, #-1
+or r1, r2
+call sh
+mov r1, #0
+mov r2, #0x7fffffff
+or r1, r2
+call sh
+mov r1, #0
+mov r2, #0x80000000
+or r1, r2
+call sh
+mov r1, #0
+mov r2, #5
+or r1, r2
+call sh
+mov r1, #0
+mov r2, #-7
+or r1, r2
+call sh
+mov r1, #0
+mov r2, #33
+or r1, r2
+call sh
+mov r1, #0
+mov r2, #0xffff0000
+or r1, r2
+call sh
+mov r1, #1
+mov r2, #0
+or r1, r2
+call sh
+mov r1, #1
+mov r2, #1
+or r1, r2
+call sh
+mov r1, #1
+mov r2, #-1
+or r1, r2
+call sh
+mov r1, #1
+mov r2, #0x7fffffff
+or r1, r2
+call sh
+mov r1, #1
+mov r2, #0x80000000
+or r1, r2
+call sh
+mov r1, #1
+mov r2, #5
+or r1, r2
+call sh
+mov r1, #1
+mov r2, #-7
+or r1, r2
+call sh
+mov r1, #1
+mov r2, #33
+or r1, r2
+call sh
+mov r1, #1
+mov r2, #0xffff0000
+or r1, r2
+call sh
+mov r1, #-1
+mov r2, #0
+or r1, r2
+call sh
+mov r1, #-1
+mov r2, #1
+or r1, r2
+call sh
+mov r1, #-1
+mov r2, #-1
+or r1, r2
+call sh
+mov r1, #-1
+mov r2, #0x7fffffff
+or r1, r2
+call sh
+mov r1, #-1
+mov r2, #0x80000000
+or r1, r2
+call sh
+mov r1, #-1
+mov r2, #5
+or r1, r2
+call sh
+mov r1, #-1
+mov r2, #-7
+or r1, r2
+call sh
+mov r1, #-1
+mov r2, #33
+or r1, r2
+call sh
+mov r1, #-1
+mov r2, #0xffff0000
+or r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #0
+or r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #1
+or r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #-1
+or r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #0x7fffffff
+or r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #0x80000000
+or r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #5
+or r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #-7
+or r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #33
+or r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #0xffff0000
+or r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #0
+or r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #1
+or r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #-1
+or r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #0x7fffffff
+or r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #0x80000000
+or r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #5
+or r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #-7
+or r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #33
+or r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #0xffff0000
+or r1, r2
+call sh
+mov r1, #5
+mov r2, #0
+or r1, r2
+call sh
+mov r1, #5
+mov r2, #1
+or r1, r2
+call sh
+mov r1, #5
+mov r2, #-1
+or r1, r2
+call sh
+mov r1, #5
+mov r2, #0x7fffffff
+or r1, r2
+call sh
+mov r1, #5
+mov r2, #0x80000000
+or r1, r2
+call sh
+mov r1, #5
+mov r2, #5
+or r1, r2
+call sh
+mov r1, #5
+mov r2, #-7
+or r1, r2
+call sh
+mov r1, #5
+mov r2, #33
+or r1, r2
+call sh
+mov r1, #5
+mov r2, #0xffff0000
+or r1, r2
+call sh
+mov r1, #-7
+mov r2, #0
+or r1, r2
+call sh
+mov r1, #-7
+mov r2, #1
+or r1, r2
+call sh
+mov r1, #-7
+mov r2, #-1
+or r1, r2
+call sh
+mov r1, #-7
+mov r2, #0x7fffffff
+or r1, r2
+call sh
+mov r1, #-7
+mov r2, #0x80000000
+or r1, r2
+call sh
+mov r1, #-7
+mov r2, #5
+or r1, r2
+call sh
+mov r1, #-7
+mov r2, #-7
+or r1, r2
+call sh
+mov r1, #-7
+mov r2, #33
+or r1, r2
+call sh
+mov r1, #-7
+mov r2, #0xffff0000
+or r1, r2
+call sh
+mov r1, #33
+mov r2, #0
+or r1, r2
+call sh
+mov r1, #33
+mov r2, #1
+or r1, r2
+call sh
+mov r1, #33
+mov r2, #-1
+or r1, r2
+call sh
+mov r1, #33
+mov r2, #0x7fffffff
+or r1, r2
+call sh
+mov r1, #33
+mov r2, #0x80000000
+or r1, r2
+call sh
+mov r1, #33
+mov r2, #5
+or r1, r2
+call sh
+mov r1, #33
+mov r2, #-7
+or r1, r2
+call sh
+mov r1, #33
+mov r2, #33
+or r1, r2
+call sh
+mov r1, #33
+mov r2, #0xffff0000
+or r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #0
+or r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #1
+or r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #-1
+or r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #0x7fffffff
+or r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #0x80000000
+or r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #5
+or r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #-7
+or r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #33
+or r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #0xffff0000
+or r1, r2
+call sh
+mov r1, #0
+mov r2, #0
+xor r1, r2
+call sh
+mov r1, #0
+mov r2, #1
+xor r1, r2
+call sh
+mov r1, #0
+mov r2, #-1
+xor r1, r2
+call sh
+mov r1, #0
+mov r2, #0x7fffffff
+xor r1, r2
+call sh
+mov r1, #0
+mov r2, #0x80000000
+xor r1, r2
+call sh
+mov r1, #0
+mov r2, #5
+xor r1, r2
+call sh
+mov r1, #0
+mov r2, #-7
+xor r1, r2
+call sh
+mov r1, #0
+mov r2, #33
+xor r1, r2
+call sh
+mov r1, #0
+mov r2, #0xffff0000
+xor r1, r2
+call sh
+mov r1, #1
+mov r2, #0
+xor r1, r2
+call sh
+mov r1, #1
+mov r2, #1
+xor r1, r2
+call sh
+mov r1, #1
+mov r2, #-1
+xor r1, r2
+call sh
+mov r1, #1
+mov r2, #0x7fffffff
+xor r1, r2
+call sh
+mov r1, #1
+mov r2, #0x80000000
+xor r1, r2
+call sh
+mov r1, #1
+mov r2, #5
+xor r1, r2
+call sh
+mov r1, #1
+mov r2, #-7
+xor r1, r2
+call sh
+mov r1, #1
+mov r2, #33
+xor r1, r2
+call sh
+mov r1, #1
+mov r2, #0xffff0000
+xor r1, r2
+call sh
+mov r1, #-1
+mov r2, #0
+xor r1, r2
+call sh
+mov r1, #-1
+mov r2, #1
+xor r1, r2
+call sh
+mov r1, #-1
+mov r2, #-1
+xor r1, r2
+call sh
+mov r1, #-1
+mov r2, #0x7fffffff
+xor r1, r2
+call sh
+mov r1, #-1
+mov r2, #0x80000000
+xor r1, r2
+call sh
+mov r1, #-1
+mov r2, #5
+xor r1, r2
+call sh
+mov r1, #-1
+mov r2, #-7
+xor r1, r2
+call sh
+mov r1, #-1
+mov r2, #33
+xor r1, r2
+call sh
+mov r1, #-1
+mov r2, #0xffff0000
+xor r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #0
+xor r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #1
+xor r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #-1
+xor r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #0x7fffffff
+xor r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #0x80000000
+xor r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #5
+xor r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #-7
+xor r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #33
+xor r1, r2
+call sh
+mov r1, #0x7fffffff
+mov r2, #0xffff0000
+xor r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #0
+xor r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #1
+xor r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #-1
+xor r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #0x7fffffff
+xor r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #0x80000000
+xor r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #5
+xor r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #-7
+xor r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #33
+xor r1, r2
+call sh
+mov r1, #0x80000000
+mov r2, #0xffff0000
+xor r1, r2
+call sh
+mov r1, #5
+mov r2, #0
+xor r1, r2
+call sh
+mov r1, #5
+mov r2, #1
+xor r1, r2
+call sh
+mov r1, #5
+mov r2, #-1
+xor r1, r2
+call sh
+mov r1, #5
+mov r2, #0x7fffffff
+xor r1, r2
+call sh
+mov r1, #5
+mov r2, #0x80000000
+xor r1, r2
+call sh
+mov r1, #5
+mov r2, #5
+xor r1, r2
+call sh
+mov r1, #5
+mov r2, #-7
+xor r1, r2
+call sh
+mov r1, #5
+mov r2, #33
+xor r1, r2
+call sh
+mov r1, #5
+mov r2, #0xffff0000
+xor r1, r2
+call sh
+mov r1, #-7
+mov r2, #0
+xor r1, r2
+call sh
+mov r1, #-7
+mov r2, #1
+xor r1, r2
+call sh
+mov r1, #-7
+mov r2, #-1
+xor r1, r2
+call sh
+mov r1, #-7
+mov r2, #0x7fffffff
+xor r1, r2
+call sh
+mov r1, #-7
+mov r2, #0x80000000
+xor r1, r2
+call sh
+mov r1, #-7
+mov r2, #5
+xor r1, r2
+call sh
+mov r1, #-7
+mov r2, #-7
+xor r1, r2
+call sh
+mov r1, #-7
+mov r2, #33
+xor r1, r2
+call sh
+mov r1, #-7
+mov r2, #0xffff0000
+xor r1, r2
+call sh
+mov r1, #33
+mov r2, #0
+xor r1, r2
+call sh
+mov r1, #33
+mov r2, #1
+xor r1, r2
+call sh
+mov r1, #33
+mov r2, #-1
+xor r1, r2
+call sh
+mov r1, #33
+mov r2, #0x7fffffff
+xor r1, r2
+call sh
+mov r1, #33
+mov r2, #0x80000000
+xor r1, r2
+call sh
+mov r1, #33
+mov r2, #5
+xor r1, r2
+call sh
+mov r1, #33
+mov r2, #-7
+xor r1, r2
+call sh
+mov r1, #33
+mov r2, #33
+xor r1, r2
+call sh
+mov r1, #33
+mov r2, #0xffff0000
+xor r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #0
+xor r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #1
+xor r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #-1
+xor r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #0x7fffffff
+xor r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #0x80000000
+xor r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #5
+xor r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #-7
+xor r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #33
+xor r1, r2
+call sh
+mov r1, #0xffff0000
+mov r2, #0xffff0000
+xor r1, r2
+call sh
+halt
+sh: jc c1
+jmp c0
+c1: mov r3,#1
+jmp cz
+c0: mov r3,#0
+cz: outx r1
+out r3
+ret

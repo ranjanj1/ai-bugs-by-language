@@ -1,0 +1,52 @@
+.const A B+1
+.const B 1<<4|3 ^ 1 & 7
+.const C -(-9223372036854775807-1)
+.const D ~0 >> 1 ; keeps sign
+.const E1 -7/2*2 + -7%3
+.const F1 0xffffffffffffffff
+.const Q ';'
+.const R '"'
+MiX: .WORD A, B, C, D, E1, F1, Q, R, end, lab, MiX, 1-2-3, 2+3*4<<1, 7&3|8^1, 0x80000000*2, 'A'+1
+t: .text "q;\"\\\n;é😀" ; comment "x
+.byte 255,256,-1,0x1ff
+.org 200
+x1: x2: .space 3+MiX
+y: .byte 9
+.org 4092
+.word 0x01020304
+lab: MOV R1 , #0
+loop: LD r2,[r1 + MiX]
+outx r2
+add r1,#4
+cmp r1,#64
+jnz loop
+mov r1,#t
+l2: ldb r2,[r1]
+cmp r2,#0
+jz z
+outc r2 ; prints bytes as code points
+add r1,#1
+jmp l2
+z: mov r3,#x1
+out r3
+mov r3,#x2
+out r3
+mov r3,#y
+out r3
+ldbs r4,[y-1+0]
+ldb r4,[y]
+out r4
+ld r5,[4092]
+outx r5
+ldbs r5,[sp - 1]
+out r5
+mov r1,#t+14
+ldbs r5,[r1-0]
+out r5
+ldb r5,[r1 - 1]
+out r5
+lea r6,[r1 + -20]
+out r6
+lea r6,[SP-0xffffffff]
+out r6
+end: halt

@@ -1,0 +1,2 @@
+KEY k SHOW k,count,last(t),p50(v),p90(v),sum(v) SORT -6,1
+k,v,w,t

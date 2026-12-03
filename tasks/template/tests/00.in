@@ -1,0 +1,15 @@
+=== data
+title = "Tom & Co"
+items.0.name = "a<b"
+items.0.tags.0 = "x"
+items.0.tags.1 = "y"
+items.1.name = "plain"
+items.1.tags = []
+=== part row
+* {{name}}{{#each tags}} {{@index}}:{{.}}/{{../name}}{{else}} none{{/each}}
+=== main
+{{title}} {{{title}}}
+{{#items}}
+  {{> row}}
+{{/items}}
+{{^missing}}end{{/missing}}

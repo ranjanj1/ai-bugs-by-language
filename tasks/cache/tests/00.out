@@ -1,0 +1,12 @@
+OK
+OK
+HIT 40
+OK b
+HIT 40
+DUMP c:0 a:1
+OK
+OK a
+OK d
+2 90 1 2 0 3 0
+MISS
+DUMP e:1

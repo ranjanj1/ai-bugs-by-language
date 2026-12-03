@@ -1,0 +1,11 @@
+in r1
+out r1
+in r2
+out r2
+.input -1, 4294967295, -2147483648
+in r3
+outu r3
+in r4
+jc e
+nop
+e: halt

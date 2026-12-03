@@ -1,0 +1,4 @@
+KEY k SHOW k,count,sum(w),first(t),median(v),sum(v) SORT -3,3
+k,v,w,t
+
+

@@ -1,0 +1,25 @@
+.width 5
+.indent 4 4
+中中中
+a
+ab
+x­y
+.indent 4 0
+hello world
+.indent 0 4
+日a日
+éé
+.align right
+ab cd
+.align center
+a
+ab
+.width 6
+a b
+
+
+.break
+
+text
+
+.pre

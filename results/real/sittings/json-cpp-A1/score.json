@@ -1,0 +1,127 @@
+{
+ "task": "json",
+ "lang": "cpp",
+ "tests": {
+  "00": {
+   "v": "pass",
+   "s": 0.224,
+   "rc": 0
+  },
+  "01": {
+   "v": "pass",
+   "s": 0.026,
+   "rc": 0
+  },
+  "02": {
+   "v": "pass",
+   "s": 0.022,
+   "rc": 0
+  },
+  "03": {
+   "v": "pass",
+   "s": 0.019,
+   "rc": 0
+  },
+  "04": {
+   "v": "pass",
+   "s": 0.015,
+   "rc": 0
+  },
+  "05": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 12,
+   "got": "*/a/b",
+   "want": "*/a~1b",
+   "lines_wrong": 2
+  },
+  "06": {
+   "v": "pass",
+   "s": 0.017,
+   "rc": 0
+  },
+  "07": {
+   "v": "pass",
+   "s": 0.042,
+   "rc": 0
+  },
+  "08": {
+   "v": "wrong",
+   "s": 0.019,
+   "rc": 0,
+   "line": 6,
+   "got": "-/~",
+   "want": "-/~0",
+   "lines_wrong": 4
+  },
+  "09": {
+   "v": "wrong",
+   "s": 0.017,
+   "rc": 0,
+   "line": 78,
+   "got": "+/~",
+   "want": "+/~0",
+   "lines_wrong": 3
+  },
+  "10": {
+   "v": "wrong",
+   "s": 0.018,
+   "rc": 0,
+   "line": 67,
+   "got": "+//",
+   "want": "+/~1",
+   "lines_wrong": 3
+  },
+  "11": {
+   "v": "wrong",
+   "s": 0.018,
+   "rc": 0,
+   "line": 10,
+   "got": "-/~",
+   "want": "-/~0",
+   "lines_wrong": 4
+  },
+  "12": {
+   "v": "wrong",
+   "s": 0.02,
+   "rc": 0,
+   "line": 14,
+   "got": "-//",
+   "want": "-/~1",
+   "lines_wrong": 4
+  },
+  "13": {
+   "v": "wrong",
+   "s": 0.019,
+   "rc": 0,
+   "line": 32,
+   "got": "-/1//",
+   "want": "-/1/~1",
+   "lines_wrong": 3
+  },
+  "14": {
+   "v": "wrong",
+   "s": 0.018,
+   "rc": 0,
+   "line": 6,
+   "got": "-//",
+   "want": "-/~1",
+   "lines_wrong": 5
+  },
+  "15": {
+   "v": "wrong",
+   "s": 0.018,
+   "rc": 0,
+   "line": 106,
+   "got": "+//",
+   "want": "+/~1",
+   "lines_wrong": 3
+  }
+ },
+ "build_rc": 0,
+ "build_msg": "",
+ "verdict": "wrong",
+ "passed": 7,
+ "total": 16
+}

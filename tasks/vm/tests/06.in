@@ -1,0 +1,3565 @@
+mov r1,#0
+mov r6,#0
+cmp r1,#0
+jz L0
+jmp M0
+L0: mov r6,r6
+add r6,#1
+M0: add r6,r6
+cmp r1,#0
+jnz L1
+jmp M1
+L1: mov r6,r6
+add r6,#1
+M1: add r6,r6
+cmp r1,#0
+jc L2
+jmp M2
+L2: mov r6,r6
+add r6,#1
+M2: add r6,r6
+cmp r1,#0
+jnc L3
+jmp M3
+L3: mov r6,r6
+add r6,#1
+M3: add r6,r6
+cmp r1,#0
+jn L4
+jmp M4
+L4: mov r6,r6
+add r6,#1
+M4: add r6,r6
+cmp r1,#0
+jnn L5
+jmp M5
+L5: mov r6,r6
+add r6,#1
+M5: add r6,r6
+cmp r1,#0
+jv L6
+jmp M6
+L6: mov r6,r6
+add r6,#1
+M6: add r6,r6
+cmp r1,#0
+jnv L7
+jmp M7
+L7: mov r6,r6
+add r6,#1
+M7: add r6,r6
+cmp r1,#0
+jlt L8
+jmp M8
+L8: mov r6,r6
+add r6,#1
+M8: add r6,r6
+cmp r1,#0
+jge L9
+jmp M9
+L9: mov r6,r6
+add r6,#1
+M9: add r6,r6
+cmp r1,#0
+jgt L10
+jmp M10
+L10: mov r6,r6
+add r6,#1
+M10: add r6,r6
+cmp r1,#0
+jle L11
+jmp M11
+L11: mov r6,r6
+add r6,#1
+M11: add r6,r6
+cmp r1,#0
+jb L12
+jmp M12
+L12: mov r6,r6
+add r6,#1
+M12: add r6,r6
+cmp r1,#0
+jae L13
+jmp M13
+L13: mov r6,r6
+add r6,#1
+M13: add r6,r6
+cmp r1,#0
+ja L14
+jmp M14
+L14: mov r6,r6
+add r6,#1
+M14: add r6,r6
+cmp r1,#0
+jbe L15
+jmp M15
+L15: mov r6,r6
+add r6,#1
+M15: add r6,r6
+outx r6
+mov r1,#0
+mov r6,#0
+cmp r1,#1
+jz L16
+jmp M16
+L16: mov r6,r6
+add r6,#1
+M16: add r6,r6
+cmp r1,#1
+jnz L17
+jmp M17
+L17: mov r6,r6
+add r6,#1
+M17: add r6,r6
+cmp r1,#1
+jc L18
+jmp M18
+L18: mov r6,r6
+add r6,#1
+M18: add r6,r6
+cmp r1,#1
+jnc L19
+jmp M19
+L19: mov r6,r6
+add r6,#1
+M19: add r6,r6
+cmp r1,#1
+jn L20
+jmp M20
+L20: mov r6,r6
+add r6,#1
+M20: add r6,r6
+cmp r1,#1
+jnn L21
+jmp M21
+L21: mov r6,r6
+add r6,#1
+M21: add r6,r6
+cmp r1,#1
+jv L22
+jmp M22
+L22: mov r6,r6
+add r6,#1
+M22: add r6,r6
+cmp r1,#1
+jnv L23
+jmp M23
+L23: mov r6,r6
+add r6,#1
+M23: add r6,r6
+cmp r1,#1
+jlt L24
+jmp M24
+L24: mov r6,r6
+add r6,#1
+M24: add r6,r6
+cmp r1,#1
+jge L25
+jmp M25
+L25: mov r6,r6
+add r6,#1
+M25: add r6,r6
+cmp r1,#1
+jgt L26
+jmp M26
+L26: mov r6,r6
+add r6,#1
+M26: add r6,r6
+cmp r1,#1
+jle L27
+jmp M27
+L27: mov r6,r6
+add r6,#1
+M27: add r6,r6
+cmp r1,#1
+jb L28
+jmp M28
+L28: mov r6,r6
+add r6,#1
+M28: add r6,r6
+cmp r1,#1
+jae L29
+jmp M29
+L29: mov r6,r6
+add r6,#1
+M29: add r6,r6
+cmp r1,#1
+ja L30
+jmp M30
+L30: mov r6,r6
+add r6,#1
+M30: add r6,r6
+cmp r1,#1
+jbe L31
+jmp M31
+L31: mov r6,r6
+add r6,#1
+M31: add r6,r6
+outx r6
+mov r1,#0
+mov r6,#0
+cmp r1,#-1
+jz L32
+jmp M32
+L32: mov r6,r6
+add r6,#1
+M32: add r6,r6
+cmp r1,#-1
+jnz L33
+jmp M33
+L33: mov r6,r6
+add r6,#1
+M33: add r6,r6
+cmp r1,#-1
+jc L34
+jmp M34
+L34: mov r6,r6
+add r6,#1
+M34: add r6,r6
+cmp r1,#-1
+jnc L35
+jmp M35
+L35: mov r6,r6
+add r6,#1
+M35: add r6,r6
+cmp r1,#-1
+jn L36
+jmp M36
+L36: mov r6,r6
+add r6,#1
+M36: add r6,r6
+cmp r1,#-1
+jnn L37
+jmp M37
+L37: mov r6,r6
+add r6,#1
+M37: add r6,r6
+cmp r1,#-1
+jv L38
+jmp M38
+L38: mov r6,r6
+add r6,#1
+M38: add r6,r6
+cmp r1,#-1
+jnv L39
+jmp M39
+L39: mov r6,r6
+add r6,#1
+M39: add r6,r6
+cmp r1,#-1
+jlt L40
+jmp M40
+L40: mov r6,r6
+add r6,#1
+M40: add r6,r6
+cmp r1,#-1
+jge L41
+jmp M41
+L41: mov r6,r6
+add r6,#1
+M41: add r6,r6
+cmp r1,#-1
+jgt L42
+jmp M42
+L42: mov r6,r6
+add r6,#1
+M42: add r6,r6
+cmp r1,#-1
+jle L43
+jmp M43
+L43: mov r6,r6
+add r6,#1
+M43: add r6,r6
+cmp r1,#-1
+jb L44
+jmp M44
+L44: mov r6,r6
+add r6,#1
+M44: add r6,r6
+cmp r1,#-1
+jae L45
+jmp M45
+L45: mov r6,r6
+add r6,#1
+M45: add r6,r6
+cmp r1,#-1
+ja L46
+jmp M46
+L46: mov r6,r6
+add r6,#1
+M46: add r6,r6
+cmp r1,#-1
+jbe L47
+jmp M47
+L47: mov r6,r6
+add r6,#1
+M47: add r6,r6
+outx r6
+mov r1,#0
+mov r6,#0
+cmp r1,#0x7fffffff
+jz L48
+jmp M48
+L48: mov r6,r6
+add r6,#1
+M48: add r6,r6
+cmp r1,#0x7fffffff
+jnz L49
+jmp M49
+L49: mov r6,r6
+add r6,#1
+M49: add r6,r6
+cmp r1,#0x7fffffff
+jc L50
+jmp M50
+L50: mov r6,r6
+add r6,#1
+M50: add r6,r6
+cmp r1,#0x7fffffff
+jnc L51
+jmp M51
+L51: mov r6,r6
+add r6,#1
+M51: add r6,r6
+cmp r1,#0x7fffffff
+jn L52
+jmp M52
+L52: mov r6,r6
+add r6,#1
+M52: add r6,r6
+cmp r1,#0x7fffffff
+jnn L53
+jmp M53
+L53: mov r6,r6
+add r6,#1
+M53: add r6,r6
+cmp r1,#0x7fffffff
+jv L54
+jmp M54
+L54: mov r6,r6
+add r6,#1
+M54: add r6,r6
+cmp r1,#0x7fffffff
+jnv L55
+jmp M55
+L55: mov r6,r6
+add r6,#1
+M55: add r6,r6
+cmp r1,#0x7fffffff
+jlt L56
+jmp M56
+L56: mov r6,r6
+add r6,#1
+M56: add r6,r6
+cmp r1,#0x7fffffff
+jge L57
+jmp M57
+L57: mov r6,r6
+add r6,#1
+M57: add r6,r6
+cmp r1,#0x7fffffff
+jgt L58
+jmp M58
+L58: mov r6,r6
+add r6,#1
+M58: add r6,r6
+cmp r1,#0x7fffffff
+jle L59
+jmp M59
+L59: mov r6,r6
+add r6,#1
+M59: add r6,r6
+cmp r1,#0x7fffffff
+jb L60
+jmp M60
+L60: mov r6,r6
+add r6,#1
+M60: add r6,r6
+cmp r1,#0x7fffffff
+jae L61
+jmp M61
+L61: mov r6,r6
+add r6,#1
+M61: add r6,r6
+cmp r1,#0x7fffffff
+ja L62
+jmp M62
+L62: mov r6,r6
+add r6,#1
+M62: add r6,r6
+cmp r1,#0x7fffffff
+jbe L63
+jmp M63
+L63: mov r6,r6
+add r6,#1
+M63: add r6,r6
+outx r6
+mov r1,#0
+mov r6,#0
+cmp r1,#0x80000000
+jz L64
+jmp M64
+L64: mov r6,r6
+add r6,#1
+M64: add r6,r6
+cmp r1,#0x80000000
+jnz L65
+jmp M65
+L65: mov r6,r6
+add r6,#1
+M65: add r6,r6
+cmp r1,#0x80000000
+jc L66
+jmp M66
+L66: mov r6,r6
+add r6,#1
+M66: add r6,r6
+cmp r1,#0x80000000
+jnc L67
+jmp M67
+L67: mov r6,r6
+add r6,#1
+M67: add r6,r6
+cmp r1,#0x80000000
+jn L68
+jmp M68
+L68: mov r6,r6
+add r6,#1
+M68: add r6,r6
+cmp r1,#0x80000000
+jnn L69
+jmp M69
+L69: mov r6,r6
+add r6,#1
+M69: add r6,r6
+cmp r1,#0x80000000
+jv L70
+jmp M70
+L70: mov r6,r6
+add r6,#1
+M70: add r6,r6
+cmp r1,#0x80000000
+jnv L71
+jmp M71
+L71: mov r6,r6
+add r6,#1
+M71: add r6,r6
+cmp r1,#0x80000000
+jlt L72
+jmp M72
+L72: mov r6,r6
+add r6,#1
+M72: add r6,r6
+cmp r1,#0x80000000
+jge L73
+jmp M73
+L73: mov r6,r6
+add r6,#1
+M73: add r6,r6
+cmp r1,#0x80000000
+jgt L74
+jmp M74
+L74: mov r6,r6
+add r6,#1
+M74: add r6,r6
+cmp r1,#0x80000000
+jle L75
+jmp M75
+L75: mov r6,r6
+add r6,#1
+M75: add r6,r6
+cmp r1,#0x80000000
+jb L76
+jmp M76
+L76: mov r6,r6
+add r6,#1
+M76: add r6,r6
+cmp r1,#0x80000000
+jae L77
+jmp M77
+L77: mov r6,r6
+add r6,#1
+M77: add r6,r6
+cmp r1,#0x80000000
+ja L78
+jmp M78
+L78: mov r6,r6
+add r6,#1
+M78: add r6,r6
+cmp r1,#0x80000000
+jbe L79
+jmp M79
+L79: mov r6,r6
+add r6,#1
+M79: add r6,r6
+outx r6
+mov r1,#0
+mov r6,#0
+cmp r1,#5
+jz L80
+jmp M80
+L80: mov r6,r6
+add r6,#1
+M80: add r6,r6
+cmp r1,#5
+jnz L81
+jmp M81
+L81: mov r6,r6
+add r6,#1
+M81: add r6,r6
+cmp r1,#5
+jc L82
+jmp M82
+L82: mov r6,r6
+add r6,#1
+M82: add r6,r6
+cmp r1,#5
+jnc L83
+jmp M83
+L83: mov r6,r6
+add r6,#1
+M83: add r6,r6
+cmp r1,#5
+jn L84
+jmp M84
+L84: mov r6,r6
+add r6,#1
+M84: add r6,r6
+cmp r1,#5
+jnn L85
+jmp M85
+L85: mov r6,r6
+add r6,#1
+M85: add r6,r6
+cmp r1,#5
+jv L86
+jmp M86
+L86: mov r6,r6
+add r6,#1
+M86: add r6,r6
+cmp r1,#5
+jnv L87
+jmp M87
+L87: mov r6,r6
+add r6,#1
+M87: add r6,r6
+cmp r1,#5
+jlt L88
+jmp M88
+L88: mov r6,r6
+add r6,#1
+M88: add r6,r6
+cmp r1,#5
+jge L89
+jmp M89
+L89: mov r6,r6
+add r6,#1
+M89: add r6,r6
+cmp r1,#5
+jgt L90
+jmp M90
+L90: mov r6,r6
+add r6,#1
+M90: add r6,r6
+cmp r1,#5
+jle L91
+jmp M91
+L91: mov r6,r6
+add r6,#1
+M91: add r6,r6
+cmp r1,#5
+jb L92
+jmp M92
+L92: mov r6,r6
+add r6,#1
+M92: add r6,r6
+cmp r1,#5
+jae L93
+jmp M93
+L93: mov r6,r6
+add r6,#1
+M93: add r6,r6
+cmp r1,#5
+ja L94
+jmp M94
+L94: mov r6,r6
+add r6,#1
+M94: add r6,r6
+cmp r1,#5
+jbe L95
+jmp M95
+L95: mov r6,r6
+add r6,#1
+M95: add r6,r6
+outx r6
+mov r1,#1
+mov r6,#0
+cmp r1,#0
+jz L96
+jmp M96
+L96: mov r6,r6
+add r6,#1
+M96: add r6,r6
+cmp r1,#0
+jnz L97
+jmp M97
+L97: mov r6,r6
+add r6,#1
+M97: add r6,r6
+cmp r1,#0
+jc L98
+jmp M98
+L98: mov r6,r6
+add r6,#1
+M98: add r6,r6
+cmp r1,#0
+jnc L99
+jmp M99
+L99: mov r6,r6
+add r6,#1
+M99: add r6,r6
+cmp r1,#0
+jn L100
+jmp M100
+L100: mov r6,r6
+add r6,#1
+M100: add r6,r6
+cmp r1,#0
+jnn L101
+jmp M101
+L101: mov r6,r6
+add r6,#1
+M101: add r6,r6
+cmp r1,#0
+jv L102
+jmp M102
+L102: mov r6,r6
+add r6,#1
+M102: add r6,r6
+cmp r1,#0
+jnv L103
+jmp M103
+L103: mov r6,r6
+add r6,#1
+M103: add r6,r6
+cmp r1,#0
+jlt L104
+jmp M104
+L104: mov r6,r6
+add r6,#1
+M104: add r6,r6
+cmp r1,#0
+jge L105
+jmp M105
+L105: mov r6,r6
+add r6,#1
+M105: add r6,r6
+cmp r1,#0
+jgt L106
+jmp M106
+L106: mov r6,r6
+add r6,#1
+M106: add r6,r6
+cmp r1,#0
+jle L107
+jmp M107
+L107: mov r6,r6
+add r6,#1
+M107: add r6,r6
+cmp r1,#0
+jb L108
+jmp M108
+L108: mov r6,r6
+add r6,#1
+M108: add r6,r6
+cmp r1,#0
+jae L109
+jmp M109
+L109: mov r6,r6
+add r6,#1
+M109: add r6,r6
+cmp r1,#0
+ja L110
+jmp M110
+L110: mov r6,r6
+add r6,#1
+M110: add r6,r6
+cmp r1,#0
+jbe L111
+jmp M111
+L111: mov r6,r6
+add r6,#1
+M111: add r6,r6
+outx r6
+mov r1,#1
+mov r6,#0
+cmp r1,#1
+jz L112
+jmp M112
+L112: mov r6,r6
+add r6,#1
+M112: add r6,r6
+cmp r1,#1
+jnz L113
+jmp M113
+L113: mov r6,r6
+add r6,#1
+M113: add r6,r6
+cmp r1,#1
+jc L114
+jmp M114
+L114: mov r6,r6
+add r6,#1
+M114: add r6,r6
+cmp r1,#1
+jnc L115
+jmp M115
+L115: mov r6,r6
+add r6,#1
+M115: add r6,r6
+cmp r1,#1
+jn L116
+jmp M116
+L116: mov r6,r6
+add r6,#1
+M116: add r6,r6
+cmp r1,#1
+jnn L117
+jmp M117
+L117: mov r6,r6
+add r6,#1
+M117: add r6,r6
+cmp r1,#1
+jv L118
+jmp M118
+L118: mov r6,r6
+add r6,#1
+M118: add r6,r6
+cmp r1,#1
+jnv L119
+jmp M119
+L119: mov r6,r6
+add r6,#1
+M119: add r6,r6
+cmp r1,#1
+jlt L120
+jmp M120
+L120: mov r6,r6
+add r6,#1
+M120: add r6,r6
+cmp r1,#1
+jge L121
+jmp M121
+L121: mov r6,r6
+add r6,#1
+M121: add r6,r6
+cmp r1,#1
+jgt L122
+jmp M122
+L122: mov r6,r6
+add r6,#1
+M122: add r6,r6
+cmp r1,#1
+jle L123
+jmp M123
+L123: mov r6,r6
+add r6,#1
+M123: add r6,r6
+cmp r1,#1
+jb L124
+jmp M124
+L124: mov r6,r6
+add r6,#1
+M124: add r6,r6
+cmp r1,#1
+jae L125
+jmp M125
+L125: mov r6,r6
+add r6,#1
+M125: add r6,r6
+cmp r1,#1
+ja L126
+jmp M126
+L126: mov r6,r6
+add r6,#1
+M126: add r6,r6
+cmp r1,#1
+jbe L127
+jmp M127
+L127: mov r6,r6
+add r6,#1
+M127: add r6,r6
+outx r6
+mov r1,#1
+mov r6,#0
+cmp r1,#-1
+jz L128
+jmp M128
+L128: mov r6,r6
+add r6,#1
+M128: add r6,r6
+cmp r1,#-1
+jnz L129
+jmp M129
+L129: mov r6,r6
+add r6,#1
+M129: add r6,r6
+cmp r1,#-1
+jc L130
+jmp M130
+L130: mov r6,r6
+add r6,#1
+M130: add r6,r6
+cmp r1,#-1
+jnc L131
+jmp M131
+L131: mov r6,r6
+add r6,#1
+M131: add r6,r6
+cmp r1,#-1
+jn L132
+jmp M132
+L132: mov r6,r6
+add r6,#1
+M132: add r6,r6
+cmp r1,#-1
+jnn L133
+jmp M133
+L133: mov r6,r6
+add r6,#1
+M133: add r6,r6
+cmp r1,#-1
+jv L134
+jmp M134
+L134: mov r6,r6
+add r6,#1
+M134: add r6,r6
+cmp r1,#-1
+jnv L135
+jmp M135
+L135: mov r6,r6
+add r6,#1
+M135: add r6,r6
+cmp r1,#-1
+jlt L136
+jmp M136
+L136: mov r6,r6
+add r6,#1
+M136: add r6,r6
+cmp r1,#-1
+jge L137
+jmp M137
+L137: mov r6,r6
+add r6,#1
+M137: add r6,r6
+cmp r1,#-1
+jgt L138
+jmp M138
+L138: mov r6,r6
+add r6,#1
+M138: add r6,r6
+cmp r1,#-1
+jle L139
+jmp M139
+L139: mov r6,r6
+add r6,#1
+M139: add r6,r6
+cmp r1,#-1
+jb L140
+jmp M140
+L140: mov r6,r6
+add r6,#1
+M140: add r6,r6
+cmp r1,#-1
+jae L141
+jmp M141
+L141: mov r6,r6
+add r6,#1
+M141: add r6,r6
+cmp r1,#-1
+ja L142
+jmp M142
+L142: mov r6,r6
+add r6,#1
+M142: add r6,r6
+cmp r1,#-1
+jbe L143
+jmp M143
+L143: mov r6,r6
+add r6,#1
+M143: add r6,r6
+outx r6
+mov r1,#1
+mov r6,#0
+cmp r1,#0x7fffffff
+jz L144
+jmp M144
+L144: mov r6,r6
+add r6,#1
+M144: add r6,r6
+cmp r1,#0x7fffffff
+jnz L145
+jmp M145
+L145: mov r6,r6
+add r6,#1
+M145: add r6,r6
+cmp r1,#0x7fffffff
+jc L146
+jmp M146
+L146: mov r6,r6
+add r6,#1
+M146: add r6,r6
+cmp r1,#0x7fffffff
+jnc L147
+jmp M147
+L147: mov r6,r6
+add r6,#1
+M147: add r6,r6
+cmp r1,#0x7fffffff
+jn L148
+jmp M148
+L148: mov r6,r6
+add r6,#1
+M148: add r6,r6
+cmp r1,#0x7fffffff
+jnn L149
+jmp M149
+L149: mov r6,r6
+add r6,#1
+M149: add r6,r6
+cmp r1,#0x7fffffff
+jv L150
+jmp M150
+L150: mov r6,r6
+add r6,#1
+M150: add r6,r6
+cmp r1,#0x7fffffff
+jnv L151
+jmp M151
+L151: mov r6,r6
+add r6,#1
+M151: add r6,r6
+cmp r1,#0x7fffffff
+jlt L152
+jmp M152
+L152: mov r6,r6
+add r6,#1
+M152: add r6,r6
+cmp r1,#0x7fffffff
+jge L153
+jmp M153
+L153: mov r6,r6
+add r6,#1
+M153: add r6,r6
+cmp r1,#0x7fffffff
+jgt L154
+jmp M154
+L154: mov r6,r6
+add r6,#1
+M154: add r6,r6
+cmp r1,#0x7fffffff
+jle L155
+jmp M155
+L155: mov r6,r6
+add r6,#1
+M155: add r6,r6
+cmp r1,#0x7fffffff
+jb L156
+jmp M156
+L156: mov r6,r6
+add r6,#1
+M156: add r6,r6
+cmp r1,#0x7fffffff
+jae L157
+jmp M157
+L157: mov r6,r6
+add r6,#1
+M157: add r6,r6
+cmp r1,#0x7fffffff
+ja L158
+jmp M158
+L158: mov r6,r6
+add r6,#1
+M158: add r6,r6
+cmp r1,#0x7fffffff
+jbe L159
+jmp M159
+L159: mov r6,r6
+add r6,#1
+M159: add r6,r6
+outx r6
+mov r1,#1
+mov r6,#0
+cmp r1,#0x80000000
+jz L160
+jmp M160
+L160: mov r6,r6
+add r6,#1
+M160: add r6,r6
+cmp r1,#0x80000000
+jnz L161
+jmp M161
+L161: mov r6,r6
+add r6,#1
+M161: add r6,r6
+cmp r1,#0x80000000
+jc L162
+jmp M162
+L162: mov r6,r6
+add r6,#1
+M162: add r6,r6
+cmp r1,#0x80000000
+jnc L163
+jmp M163
+L163: mov r6,r6
+add r6,#1
+M163: add r6,r6
+cmp r1,#0x80000000
+jn L164
+jmp M164
+L164: mov r6,r6
+add r6,#1
+M164: add r6,r6
+cmp r1,#0x80000000
+jnn L165
+jmp M165
+L165: mov r6,r6
+add r6,#1
+M165: add r6,r6
+cmp r1,#0x80000000
+jv L166
+jmp M166
+L166: mov r6,r6
+add r6,#1
+M166: add r6,r6
+cmp r1,#0x80000000
+jnv L167
+jmp M167
+L167: mov r6,r6
+add r6,#1
+M167: add r6,r6
+cmp r1,#0x80000000
+jlt L168
+jmp M168
+L168: mov r6,r6
+add r6,#1
+M168: add r6,r6
+cmp r1,#0x80000000
+jge L169
+jmp M169
+L169: mov r6,r6
+add r6,#1
+M169: add r6,r6
+cmp r1,#0x80000000
+jgt L170
+jmp M170
+L170: mov r6,r6
+add r6,#1
+M170: add r6,r6
+cmp r1,#0x80000000
+jle L171
+jmp M171
+L171: mov r6,r6
+add r6,#1
+M171: add r6,r6
+cmp r1,#0x80000000
+jb L172
+jmp M172
+L172: mov r6,r6
+add r6,#1
+M172: add r6,r6
+cmp r1,#0x80000000
+jae L173
+jmp M173
+L173: mov r6,r6
+add r6,#1
+M173: add r6,r6
+cmp r1,#0x80000000
+ja L174
+jmp M174
+L174: mov r6,r6
+add r6,#1
+M174: add r6,r6
+cmp r1,#0x80000000
+jbe L175
+jmp M175
+L175: mov r6,r6
+add r6,#1
+M175: add r6,r6
+outx r6
+mov r1,#1
+mov r6,#0
+cmp r1,#5
+jz L176
+jmp M176
+L176: mov r6,r6
+add r6,#1
+M176: add r6,r6
+cmp r1,#5
+jnz L177
+jmp M177
+L177: mov r6,r6
+add r6,#1
+M177: add r6,r6
+cmp r1,#5
+jc L178
+jmp M178
+L178: mov r6,r6
+add r6,#1
+M178: add r6,r6
+cmp r1,#5
+jnc L179
+jmp M179
+L179: mov r6,r6
+add r6,#1
+M179: add r6,r6
+cmp r1,#5
+jn L180
+jmp M180
+L180: mov r6,r6
+add r6,#1
+M180: add r6,r6
+cmp r1,#5
+jnn L181
+jmp M181
+L181: mov r6,r6
+add r6,#1
+M181: add r6,r6
+cmp r1,#5
+jv L182
+jmp M182
+L182: mov r6,r6
+add r6,#1
+M182: add r6,r6
+cmp r1,#5
+jnv L183
+jmp M183
+L183: mov r6,r6
+add r6,#1
+M183: add r6,r6
+cmp r1,#5
+jlt L184
+jmp M184
+L184: mov r6,r6
+add r6,#1
+M184: add r6,r6
+cmp r1,#5
+jge L185
+jmp M185
+L185: mov r6,r6
+add r6,#1
+M185: add r6,r6
+cmp r1,#5
+jgt L186
+jmp M186
+L186: mov r6,r6
+add r6,#1
+M186: add r6,r6
+cmp r1,#5
+jle L187
+jmp M187
+L187: mov r6,r6
+add r6,#1
+M187: add r6,r6
+cmp r1,#5
+jb L188
+jmp M188
+L188: mov r6,r6
+add r6,#1
+M188: add r6,r6
+cmp r1,#5
+jae L189
+jmp M189
+L189: mov r6,r6
+add r6,#1
+M189: add r6,r6
+cmp r1,#5
+ja L190
+jmp M190
+L190: mov r6,r6
+add r6,#1
+M190: add r6,r6
+cmp r1,#5
+jbe L191
+jmp M191
+L191: mov r6,r6
+add r6,#1
+M191: add r6,r6
+outx r6
+mov r1,#-1
+mov r6,#0
+cmp r1,#0
+jz L192
+jmp M192
+L192: mov r6,r6
+add r6,#1
+M192: add r6,r6
+cmp r1,#0
+jnz L193
+jmp M193
+L193: mov r6,r6
+add r6,#1
+M193: add r6,r6
+cmp r1,#0
+jc L194
+jmp M194
+L194: mov r6,r6
+add r6,#1
+M194: add r6,r6
+cmp r1,#0
+jnc L195
+jmp M195
+L195: mov r6,r6
+add r6,#1
+M195: add r6,r6
+cmp r1,#0
+jn L196
+jmp M196
+L196: mov r6,r6
+add r6,#1
+M196: add r6,r6
+cmp r1,#0
+jnn L197
+jmp M197
+L197: mov r6,r6
+add r6,#1
+M197: add r6,r6
+cmp r1,#0
+jv L198
+jmp M198
+L198: mov r6,r6
+add r6,#1
+M198: add r6,r6
+cmp r1,#0
+jnv L199
+jmp M199
+L199: mov r6,r6
+add r6,#1
+M199: add r6,r6
+cmp r1,#0
+jlt L200
+jmp M200
+L200: mov r6,r6
+add r6,#1
+M200: add r6,r6
+cmp r1,#0
+jge L201
+jmp M201
+L201: mov r6,r6
+add r6,#1
+M201: add r6,r6
+cmp r1,#0
+jgt L202
+jmp M202
+L202: mov r6,r6
+add r6,#1
+M202: add r6,r6
+cmp r1,#0
+jle L203
+jmp M203
+L203: mov r6,r6
+add r6,#1
+M203: add r6,r6
+cmp r1,#0
+jb L204
+jmp M204
+L204: mov r6,r6
+add r6,#1
+M204: add r6,r6
+cmp r1,#0
+jae L205
+jmp M205
+L205: mov r6,r6
+add r6,#1
+M205: add r6,r6
+cmp r1,#0
+ja L206
+jmp M206
+L206: mov r6,r6
+add r6,#1
+M206: add r6,r6
+cmp r1,#0
+jbe L207
+jmp M207
+L207: mov r6,r6
+add r6,#1
+M207: add r6,r6
+outx r6
+mov r1,#-1
+mov r6,#0
+cmp r1,#1
+jz L208
+jmp M208
+L208: mov r6,r6
+add r6,#1
+M208: add r6,r6
+cmp r1,#1
+jnz L209
+jmp M209
+L209: mov r6,r6
+add r6,#1
+M209: add r6,r6
+cmp r1,#1
+jc L210
+jmp M210
+L210: mov r6,r6
+add r6,#1
+M210: add r6,r6
+cmp r1,#1
+jnc L211
+jmp M211
+L211: mov r6,r6
+add r6,#1
+M211: add r6,r6
+cmp r1,#1
+jn L212
+jmp M212
+L212: mov r6,r6
+add r6,#1
+M212: add r6,r6
+cmp r1,#1
+jnn L213
+jmp M213
+L213: mov r6,r6
+add r6,#1
+M213: add r6,r6
+cmp r1,#1
+jv L214
+jmp M214
+L214: mov r6,r6
+add r6,#1
+M214: add r6,r6
+cmp r1,#1
+jnv L215
+jmp M215
+L215: mov r6,r6
+add r6,#1
+M215: add r6,r6
+cmp r1,#1
+jlt L216
+jmp M216
+L216: mov r6,r6
+add r6,#1
+M216: add r6,r6
+cmp r1,#1
+jge L217
+jmp M217
+L217: mov r6,r6
+add r6,#1
+M217: add r6,r6
+cmp r1,#1
+jgt L218
+jmp M218
+L218: mov r6,r6
+add r6,#1
+M218: add r6,r6
+cmp r1,#1
+jle L219
+jmp M219
+L219: mov r6,r6
+add r6,#1
+M219: add r6,r6
+cmp r1,#1
+jb L220
+jmp M220
+L220: mov r6,r6
+add r6,#1
+M220: add r6,r6
+cmp r1,#1
+jae L221
+jmp M221
+L221: mov r6,r6
+add r6,#1
+M221: add r6,r6
+cmp r1,#1
+ja L222
+jmp M222
+L222: mov r6,r6
+add r6,#1
+M222: add r6,r6
+cmp r1,#1
+jbe L223
+jmp M223
+L223: mov r6,r6
+add r6,#1
+M223: add r6,r6
+outx r6
+mov r1,#-1
+mov r6,#0
+cmp r1,#-1
+jz L224
+jmp M224
+L224: mov r6,r6
+add r6,#1
+M224: add r6,r6
+cmp r1,#-1
+jnz L225
+jmp M225
+L225: mov r6,r6
+add r6,#1
+M225: add r6,r6
+cmp r1,#-1
+jc L226
+jmp M226
+L226: mov r6,r6
+add r6,#1
+M226: add r6,r6
+cmp r1,#-1
+jnc L227
+jmp M227
+L227: mov r6,r6
+add r6,#1
+M227: add r6,r6
+cmp r1,#-1
+jn L228
+jmp M228
+L228: mov r6,r6
+add r6,#1
+M228: add r6,r6
+cmp r1,#-1
+jnn L229
+jmp M229
+L229: mov r6,r6
+add r6,#1
+M229: add r6,r6
+cmp r1,#-1
+jv L230
+jmp M230
+L230: mov r6,r6
+add r6,#1
+M230: add r6,r6
+cmp r1,#-1
+jnv L231
+jmp M231
+L231: mov r6,r6
+add r6,#1
+M231: add r6,r6
+cmp r1,#-1
+jlt L232
+jmp M232
+L232: mov r6,r6
+add r6,#1
+M232: add r6,r6
+cmp r1,#-1
+jge L233
+jmp M233
+L233: mov r6,r6
+add r6,#1
+M233: add r6,r6
+cmp r1,#-1
+jgt L234
+jmp M234
+L234: mov r6,r6
+add r6,#1
+M234: add r6,r6
+cmp r1,#-1
+jle L235
+jmp M235
+L235: mov r6,r6
+add r6,#1
+M235: add r6,r6
+cmp r1,#-1
+jb L236
+jmp M236
+L236: mov r6,r6
+add r6,#1
+M236: add r6,r6
+cmp r1,#-1
+jae L237
+jmp M237
+L237: mov r6,r6
+add r6,#1
+M237: add r6,r6
+cmp r1,#-1
+ja L238
+jmp M238
+L238: mov r6,r6
+add r6,#1
+M238: add r6,r6
+cmp r1,#-1
+jbe L239
+jmp M239
+L239: mov r6,r6
+add r6,#1
+M239: add r6,r6
+outx r6
+mov r1,#-1
+mov r6,#0
+cmp r1,#0x7fffffff
+jz L240
+jmp M240
+L240: mov r6,r6
+add r6,#1
+M240: add r6,r6
+cmp r1,#0x7fffffff
+jnz L241
+jmp M241
+L241: mov r6,r6
+add r6,#1
+M241: add r6,r6
+cmp r1,#0x7fffffff
+jc L242
+jmp M242
+L242: mov r6,r6
+add r6,#1
+M242: add r6,r6
+cmp r1,#0x7fffffff
+jnc L243
+jmp M243
+L243: mov r6,r6
+add r6,#1
+M243: add r6,r6
+cmp r1,#0x7fffffff
+jn L244
+jmp M244
+L244: mov r6,r6
+add r6,#1
+M244: add r6,r6
+cmp r1,#0x7fffffff
+jnn L245
+jmp M245
+L245: mov r6,r6
+add r6,#1
+M245: add r6,r6
+cmp r1,#0x7fffffff
+jv L246
+jmp M246
+L246: mov r6,r6
+add r6,#1
+M246: add r6,r6
+cmp r1,#0x7fffffff
+jnv L247
+jmp M247
+L247: mov r6,r6
+add r6,#1
+M247: add r6,r6
+cmp r1,#0x7fffffff
+jlt L248
+jmp M248
+L248: mov r6,r6
+add r6,#1
+M248: add r6,r6
+cmp r1,#0x7fffffff
+jge L249
+jmp M249
+L249: mov r6,r6
+add r6,#1
+M249: add r6,r6
+cmp r1,#0x7fffffff
+jgt L250
+jmp M250
+L250: mov r6,r6
+add r6,#1
+M250: add r6,r6
+cmp r1,#0x7fffffff
+jle L251
+jmp M251
+L251: mov r6,r6
+add r6,#1
+M251: add r6,r6
+cmp r1,#0x7fffffff
+jb L252
+jmp M252
+L252: mov r6,r6
+add r6,#1
+M252: add r6,r6
+cmp r1,#0x7fffffff
+jae L253
+jmp M253
+L253: mov r6,r6
+add r6,#1
+M253: add r6,r6
+cmp r1,#0x7fffffff
+ja L254
+jmp M254
+L254: mov r6,r6
+add r6,#1
+M254: add r6,r6
+cmp r1,#0x7fffffff
+jbe L255
+jmp M255
+L255: mov r6,r6
+add r6,#1
+M255: add r6,r6
+outx r6
+mov r1,#-1
+mov r6,#0
+cmp r1,#0x80000000
+jz L256
+jmp M256
+L256: mov r6,r6
+add r6,#1
+M256: add r6,r6
+cmp r1,#0x80000000
+jnz L257
+jmp M257
+L257: mov r6,r6
+add r6,#1
+M257: add r6,r6
+cmp r1,#0x80000000
+jc L258
+jmp M258
+L258: mov r6,r6
+add r6,#1
+M258: add r6,r6
+cmp r1,#0x80000000
+jnc L259
+jmp M259
+L259: mov r6,r6
+add r6,#1
+M259: add r6,r6
+cmp r1,#0x80000000
+jn L260
+jmp M260
+L260: mov r6,r6
+add r6,#1
+M260: add r6,r6
+cmp r1,#0x80000000
+jnn L261
+jmp M261
+L261: mov r6,r6
+add r6,#1
+M261: add r6,r6
+cmp r1,#0x80000000
+jv L262
+jmp M262
+L262: mov r6,r6
+add r6,#1
+M262: add r6,r6
+cmp r1,#0x80000000
+jnv L263
+jmp M263
+L263: mov r6,r6
+add r6,#1
+M263: add r6,r6
+cmp r1,#0x80000000
+jlt L264
+jmp M264
+L264: mov r6,r6
+add r6,#1
+M264: add r6,r6
+cmp r1,#0x80000000
+jge L265
+jmp M265
+L265: mov r6,r6
+add r6,#1
+M265: add r6,r6
+cmp r1,#0x80000000
+jgt L266
+jmp M266
+L266: mov r6,r6
+add r6,#1
+M266: add r6,r6
+cmp r1,#0x80000000
+jle L267
+jmp M267
+L267: mov r6,r6
+add r6,#1
+M267: add r6,r6
+cmp r1,#0x80000000
+jb L268
+jmp M268
+L268: mov r6,r6
+add r6,#1
+M268: add r6,r6
+cmp r1,#0x80000000
+jae L269
+jmp M269
+L269: mov r6,r6
+add r6,#1
+M269: add r6,r6
+cmp r1,#0x80000000
+ja L270
+jmp M270
+L270: mov r6,r6
+add r6,#1
+M270: add r6,r6
+cmp r1,#0x80000000
+jbe L271
+jmp M271
+L271: mov r6,r6
+add r6,#1
+M271: add r6,r6
+outx r6
+mov r1,#-1
+mov r6,#0
+cmp r1,#5
+jz L272
+jmp M272
+L272: mov r6,r6
+add r6,#1
+M272: add r6,r6
+cmp r1,#5
+jnz L273
+jmp M273
+L273: mov r6,r6
+add r6,#1
+M273: add r6,r6
+cmp r1,#5
+jc L274
+jmp M274
+L274: mov r6,r6
+add r6,#1
+M274: add r6,r6
+cmp r1,#5
+jnc L275
+jmp M275
+L275: mov r6,r6
+add r6,#1
+M275: add r6,r6
+cmp r1,#5
+jn L276
+jmp M276
+L276: mov r6,r6
+add r6,#1
+M276: add r6,r6
+cmp r1,#5
+jnn L277
+jmp M277
+L277: mov r6,r6
+add r6,#1
+M277: add r6,r6
+cmp r1,#5
+jv L278
+jmp M278
+L278: mov r6,r6
+add r6,#1
+M278: add r6,r6
+cmp r1,#5
+jnv L279
+jmp M279
+L279: mov r6,r6
+add r6,#1
+M279: add r6,r6
+cmp r1,#5
+jlt L280
+jmp M280
+L280: mov r6,r6
+add r6,#1
+M280: add r6,r6
+cmp r1,#5
+jge L281
+jmp M281
+L281: mov r6,r6
+add r6,#1
+M281: add r6,r6
+cmp r1,#5
+jgt L282
+jmp M282
+L282: mov r6,r6
+add r6,#1
+M282: add r6,r6
+cmp r1,#5
+jle L283
+jmp M283
+L283: mov r6,r6
+add r6,#1
+M283: add r6,r6
+cmp r1,#5
+jb L284
+jmp M284
+L284: mov r6,r6
+add r6,#1
+M284: add r6,r6
+cmp r1,#5
+jae L285
+jmp M285
+L285: mov r6,r6
+add r6,#1
+M285: add r6,r6
+cmp r1,#5
+ja L286
+jmp M286
+L286: mov r6,r6
+add r6,#1
+M286: add r6,r6
+cmp r1,#5
+jbe L287
+jmp M287
+L287: mov r6,r6
+add r6,#1
+M287: add r6,r6
+outx r6
+mov r1,#0x7fffffff
+mov r6,#0
+cmp r1,#0
+jz L288
+jmp M288
+L288: mov r6,r6
+add r6,#1
+M288: add r6,r6
+cmp r1,#0
+jnz L289
+jmp M289
+L289: mov r6,r6
+add r6,#1
+M289: add r6,r6
+cmp r1,#0
+jc L290
+jmp M290
+L290: mov r6,r6
+add r6,#1
+M290: add r6,r6
+cmp r1,#0
+jnc L291
+jmp M291
+L291: mov r6,r6
+add r6,#1
+M291: add r6,r6
+cmp r1,#0
+jn L292
+jmp M292
+L292: mov r6,r6
+add r6,#1
+M292: add r6,r6
+cmp r1,#0
+jnn L293
+jmp M293
+L293: mov r6,r6
+add r6,#1
+M293: add r6,r6
+cmp r1,#0
+jv L294
+jmp M294
+L294: mov r6,r6
+add r6,#1
+M294: add r6,r6
+cmp r1,#0
+jnv L295
+jmp M295
+L295: mov r6,r6
+add r6,#1
+M295: add r6,r6
+cmp r1,#0
+jlt L296
+jmp M296
+L296: mov r6,r6
+add r6,#1
+M296: add r6,r6
+cmp r1,#0
+jge L297
+jmp M297
+L297: mov r6,r6
+add r6,#1
+M297: add r6,r6
+cmp r1,#0
+jgt L298
+jmp M298
+L298: mov r6,r6
+add r6,#1
+M298: add r6,r6
+cmp r1,#0
+jle L299
+jmp M299
+L299: mov r6,r6
+add r6,#1
+M299: add r6,r6
+cmp r1,#0
+jb L300
+jmp M300
+L300: mov r6,r6
+add r6,#1
+M300: add r6,r6
+cmp r1,#0
+jae L301
+jmp M301
+L301: mov r6,r6
+add r6,#1
+M301: add r6,r6
+cmp r1,#0
+ja L302
+jmp M302
+L302: mov r6,r6
+add r6,#1
+M302: add r6,r6
+cmp r1,#0
+jbe L303
+jmp M303
+L303: mov r6,r6
+add r6,#1
+M303: add r6,r6
+outx r6
+mov r1,#0x7fffffff
+mov r6,#0
+cmp r1,#1
+jz L304
+jmp M304
+L304: mov r6,r6
+add r6,#1
+M304: add r6,r6
+cmp r1,#1
+jnz L305
+jmp M305
+L305: mov r6,r6
+add r6,#1
+M305: add r6,r6
+cmp r1,#1
+jc L306
+jmp M306
+L306: mov r6,r6
+add r6,#1
+M306: add r6,r6
+cmp r1,#1
+jnc L307
+jmp M307
+L307: mov r6,r6
+add r6,#1
+M307: add r6,r6
+cmp r1,#1
+jn L308
+jmp M308
+L308: mov r6,r6
+add r6,#1
+M308: add r6,r6
+cmp r1,#1
+jnn L309
+jmp M309
+L309: mov r6,r6
+add r6,#1
+M309: add r6,r6
+cmp r1,#1
+jv L310
+jmp M310
+L310: mov r6,r6
+add r6,#1
+M310: add r6,r6
+cmp r1,#1
+jnv L311
+jmp M311
+L311: mov r6,r6
+add r6,#1
+M311: add r6,r6
+cmp r1,#1
+jlt L312
+jmp M312
+L312: mov r6,r6
+add r6,#1
+M312: add r6,r6
+cmp r1,#1
+jge L313
+jmp M313
+L313: mov r6,r6
+add r6,#1
+M313: add r6,r6
+cmp r1,#1
+jgt L314
+jmp M314
+L314: mov r6,r6
+add r6,#1
+M314: add r6,r6
+cmp r1,#1
+jle L315
+jmp M315
+L315: mov r6,r6
+add r6,#1
+M315: add r6,r6
+cmp r1,#1
+jb L316
+jmp M316
+L316: mov r6,r6
+add r6,#1
+M316: add r6,r6
+cmp r1,#1
+jae L317
+jmp M317
+L317: mov r6,r6
+add r6,#1
+M317: add r6,r6
+cmp r1,#1
+ja L318
+jmp M318
+L318: mov r6,r6
+add r6,#1
+M318: add r6,r6
+cmp r1,#1
+jbe L319
+jmp M319
+L319: mov r6,r6
+add r6,#1
+M319: add r6,r6
+outx r6
+mov r1,#0x7fffffff
+mov r6,#0
+cmp r1,#-1
+jz L320
+jmp M320
+L320: mov r6,r6
+add r6,#1
+M320: add r6,r6
+cmp r1,#-1
+jnz L321
+jmp M321
+L321: mov r6,r6
+add r6,#1
+M321: add r6,r6
+cmp r1,#-1
+jc L322
+jmp M322
+L322: mov r6,r6
+add r6,#1
+M322: add r6,r6
+cmp r1,#-1
+jnc L323
+jmp M323
+L323: mov r6,r6
+add r6,#1
+M323: add r6,r6
+cmp r1,#-1
+jn L324
+jmp M324
+L324: mov r6,r6
+add r6,#1
+M324: add r6,r6
+cmp r1,#-1
+jnn L325
+jmp M325
+L325: mov r6,r6
+add r6,#1
+M325: add r6,r6
+cmp r1,#-1
+jv L326
+jmp M326
+L326: mov r6,r6
+add r6,#1
+M326: add r6,r6
+cmp r1,#-1
+jnv L327
+jmp M327
+L327: mov r6,r6
+add r6,#1
+M327: add r6,r6
+cmp r1,#-1
+jlt L328
+jmp M328
+L328: mov r6,r6
+add r6,#1
+M328: add r6,r6
+cmp r1,#-1
+jge L329
+jmp M329
+L329: mov r6,r6
+add r6,#1
+M329: add r6,r6
+cmp r1,#-1
+jgt L330
+jmp M330
+L330: mov r6,r6
+add r6,#1
+M330: add r6,r6
+cmp r1,#-1
+jle L331
+jmp M331
+L331: mov r6,r6
+add r6,#1
+M331: add r6,r6
+cmp r1,#-1
+jb L332
+jmp M332
+L332: mov r6,r6
+add r6,#1
+M332: add r6,r6
+cmp r1,#-1
+jae L333
+jmp M333
+L333: mov r6,r6
+add r6,#1
+M333: add r6,r6
+cmp r1,#-1
+ja L334
+jmp M334
+L334: mov r6,r6
+add r6,#1
+M334: add r6,r6
+cmp r1,#-1
+jbe L335
+jmp M335
+L335: mov r6,r6
+add r6,#1
+M335: add r6,r6
+outx r6
+mov r1,#0x7fffffff
+mov r6,#0
+cmp r1,#0x7fffffff
+jz L336
+jmp M336
+L336: mov r6,r6
+add r6,#1
+M336: add r6,r6
+cmp r1,#0x7fffffff
+jnz L337
+jmp M337
+L337: mov r6,r6
+add r6,#1
+M337: add r6,r6
+cmp r1,#0x7fffffff
+jc L338
+jmp M338
+L338: mov r6,r6
+add r6,#1
+M338: add r6,r6
+cmp r1,#0x7fffffff
+jnc L339
+jmp M339
+L339: mov r6,r6
+add r6,#1
+M339: add r6,r6
+cmp r1,#0x7fffffff
+jn L340
+jmp M340
+L340: mov r6,r6
+add r6,#1
+M340: add r6,r6
+cmp r1,#0x7fffffff
+jnn L341
+jmp M341
+L341: mov r6,r6
+add r6,#1
+M341: add r6,r6
+cmp r1,#0x7fffffff
+jv L342
+jmp M342
+L342: mov r6,r6
+add r6,#1
+M342: add r6,r6
+cmp r1,#0x7fffffff
+jnv L343
+jmp M343
+L343: mov r6,r6
+add r6,#1
+M343: add r6,r6
+cmp r1,#0x7fffffff
+jlt L344
+jmp M344
+L344: mov r6,r6
+add r6,#1
+M344: add r6,r6
+cmp r1,#0x7fffffff
+jge L345
+jmp M345
+L345: mov r6,r6
+add r6,#1
+M345: add r6,r6
+cmp r1,#0x7fffffff
+jgt L346
+jmp M346
+L346: mov r6,r6
+add r6,#1
+M346: add r6,r6
+cmp r1,#0x7fffffff
+jle L347
+jmp M347
+L347: mov r6,r6
+add r6,#1
+M347: add r6,r6
+cmp r1,#0x7fffffff
+jb L348
+jmp M348
+L348: mov r6,r6
+add r6,#1
+M348: add r6,r6
+cmp r1,#0x7fffffff
+jae L349
+jmp M349
+L349: mov r6,r6
+add r6,#1
+M349: add r6,r6
+cmp r1,#0x7fffffff
+ja L350
+jmp M350
+L350: mov r6,r6
+add r6,#1
+M350: add r6,r6
+cmp r1,#0x7fffffff
+jbe L351
+jmp M351
+L351: mov r6,r6
+add r6,#1
+M351: add r6,r6
+outx r6
+mov r1,#0x7fffffff
+mov r6,#0
+cmp r1,#0x80000000
+jz L352
+jmp M352
+L352: mov r6,r6
+add r6,#1
+M352: add r6,r6
+cmp r1,#0x80000000
+jnz L353
+jmp M353
+L353: mov r6,r6
+add r6,#1
+M353: add r6,r6
+cmp r1,#0x80000000
+jc L354
+jmp M354
+L354: mov r6,r6
+add r6,#1
+M354: add r6,r6
+cmp r1,#0x80000000
+jnc L355
+jmp M355
+L355: mov r6,r6
+add r6,#1
+M355: add r6,r6
+cmp r1,#0x80000000
+jn L356
+jmp M356
+L356: mov r6,r6
+add r6,#1
+M356: add r6,r6
+cmp r1,#0x80000000
+jnn L357
+jmp M357
+L357: mov r6,r6
+add r6,#1
+M357: add r6,r6
+cmp r1,#0x80000000
+jv L358
+jmp M358
+L358: mov r6,r6
+add r6,#1
+M358: add r6,r6
+cmp r1,#0x80000000
+jnv L359
+jmp M359
+L359: mov r6,r6
+add r6,#1
+M359: add r6,r6
+cmp r1,#0x80000000
+jlt L360
+jmp M360
+L360: mov r6,r6
+add r6,#1
+M360: add r6,r6
+cmp r1,#0x80000000
+jge L361
+jmp M361
+L361: mov r6,r6
+add r6,#1
+M361: add r6,r6
+cmp r1,#0x80000000
+jgt L362
+jmp M362
+L362: mov r6,r6
+add r6,#1
+M362: add r6,r6
+cmp r1,#0x80000000
+jle L363
+jmp M363
+L363: mov r6,r6
+add r6,#1
+M363: add r6,r6
+cmp r1,#0x80000000
+jb L364
+jmp M364
+L364: mov r6,r6
+add r6,#1
+M364: add r6,r6
+cmp r1,#0x80000000
+jae L365
+jmp M365
+L365: mov r6,r6
+add r6,#1
+M365: add r6,r6
+cmp r1,#0x80000000
+ja L366
+jmp M366
+L366: mov r6,r6
+add r6,#1
+M366: add r6,r6
+cmp r1,#0x80000000
+jbe L367
+jmp M367
+L367: mov r6,r6
+add r6,#1
+M367: add r6,r6
+outx r6
+mov r1,#0x7fffffff
+mov r6,#0
+cmp r1,#5
+jz L368
+jmp M368
+L368: mov r6,r6
+add r6,#1
+M368: add r6,r6
+cmp r1,#5
+jnz L369
+jmp M369
+L369: mov r6,r6
+add r6,#1
+M369: add r6,r6
+cmp r1,#5
+jc L370
+jmp M370
+L370: mov r6,r6
+add r6,#1
+M370: add r6,r6
+cmp r1,#5
+jnc L371
+jmp M371
+L371: mov r6,r6
+add r6,#1
+M371: add r6,r6
+cmp r1,#5
+jn L372
+jmp M372
+L372: mov r6,r6
+add r6,#1
+M372: add r6,r6
+cmp r1,#5
+jnn L373
+jmp M373
+L373: mov r6,r6
+add r6,#1
+M373: add r6,r6
+cmp r1,#5
+jv L374
+jmp M374
+L374: mov r6,r6
+add r6,#1
+M374: add r6,r6
+cmp r1,#5
+jnv L375
+jmp M375
+L375: mov r6,r6
+add r6,#1
+M375: add r6,r6
+cmp r1,#5
+jlt L376
+jmp M376
+L376: mov r6,r6
+add r6,#1
+M376: add r6,r6
+cmp r1,#5
+jge L377
+jmp M377
+L377: mov r6,r6
+add r6,#1
+M377: add r6,r6
+cmp r1,#5
+jgt L378
+jmp M378
+L378: mov r6,r6
+add r6,#1
+M378: add r6,r6
+cmp r1,#5
+jle L379
+jmp M379
+L379: mov r6,r6
+add r6,#1
+M379: add r6,r6
+cmp r1,#5
+jb L380
+jmp M380
+L380: mov r6,r6
+add r6,#1
+M380: add r6,r6
+cmp r1,#5
+jae L381
+jmp M381
+L381: mov r6,r6
+add r6,#1
+M381: add r6,r6
+cmp r1,#5
+ja L382
+jmp M382
+L382: mov r6,r6
+add r6,#1
+M382: add r6,r6
+cmp r1,#5
+jbe L383
+jmp M383
+L383: mov r6,r6
+add r6,#1
+M383: add r6,r6
+outx r6
+mov r1,#0x80000000
+mov r6,#0
+cmp r1,#0
+jz L384
+jmp M384
+L384: mov r6,r6
+add r6,#1
+M384: add r6,r6
+cmp r1,#0
+jnz L385
+jmp M385
+L385: mov r6,r6
+add r6,#1
+M385: add r6,r6
+cmp r1,#0
+jc L386
+jmp M386
+L386: mov r6,r6
+add r6,#1
+M386: add r6,r6
+cmp r1,#0
+jnc L387
+jmp M387
+L387: mov r6,r6
+add r6,#1
+M387: add r6,r6
+cmp r1,#0
+jn L388
+jmp M388
+L388: mov r6,r6
+add r6,#1
+M388: add r6,r6
+cmp r1,#0
+jnn L389
+jmp M389
+L389: mov r6,r6
+add r6,#1
+M389: add r6,r6
+cmp r1,#0
+jv L390
+jmp M390
+L390: mov r6,r6
+add r6,#1
+M390: add r6,r6
+cmp r1,#0
+jnv L391
+jmp M391
+L391: mov r6,r6
+add r6,#1
+M391: add r6,r6
+cmp r1,#0
+jlt L392
+jmp M392
+L392: mov r6,r6
+add r6,#1
+M392: add r6,r6
+cmp r1,#0
+jge L393
+jmp M393
+L393: mov r6,r6
+add r6,#1
+M393: add r6,r6
+cmp r1,#0
+jgt L394
+jmp M394
+L394: mov r6,r6
+add r6,#1
+M394: add r6,r6
+cmp r1,#0
+jle L395
+jmp M395
+L395: mov r6,r6
+add r6,#1
+M395: add r6,r6
+cmp r1,#0
+jb L396
+jmp M396
+L396: mov r6,r6
+add r6,#1
+M396: add r6,r6
+cmp r1,#0
+jae L397
+jmp M397
+L397: mov r6,r6
+add r6,#1
+M397: add r6,r6
+cmp r1,#0
+ja L398
+jmp M398
+L398: mov r6,r6
+add r6,#1
+M398: add r6,r6
+cmp r1,#0
+jbe L399
+jmp M399
+L399: mov r6,r6
+add r6,#1
+M399: add r6,r6
+outx r6
+mov r1,#0x80000000
+mov r6,#0
+cmp r1,#1
+jz L400
+jmp M400
+L400: mov r6,r6
+add r6,#1
+M400: add r6,r6
+cmp r1,#1
+jnz L401
+jmp M401
+L401: mov r6,r6
+add r6,#1
+M401: add r6,r6
+cmp r1,#1
+jc L402
+jmp M402
+L402: mov r6,r6
+add r6,#1
+M402: add r6,r6
+cmp r1,#1
+jnc L403
+jmp M403
+L403: mov r6,r6
+add r6,#1
+M403: add r6,r6
+cmp r1,#1
+jn L404
+jmp M404
+L404: mov r6,r6
+add r6,#1
+M404: add r6,r6
+cmp r1,#1
+jnn L405
+jmp M405
+L405: mov r6,r6
+add r6,#1
+M405: add r6,r6
+cmp r1,#1
+jv L406
+jmp M406
+L406: mov r6,r6
+add r6,#1
+M406: add r6,r6
+cmp r1,#1
+jnv L407
+jmp M407
+L407: mov r6,r6
+add r6,#1
+M407: add r6,r6
+cmp r1,#1
+jlt L408
+jmp M408
+L408: mov r6,r6
+add r6,#1
+M408: add r6,r6
+cmp r1,#1
+jge L409
+jmp M409
+L409: mov r6,r6
+add r6,#1
+M409: add r6,r6
+cmp r1,#1
+jgt L410
+jmp M410
+L410: mov r6,r6
+add r6,#1
+M410: add r6,r6
+cmp r1,#1
+jle L411
+jmp M411
+L411: mov r6,r6
+add r6,#1
+M411: add r6,r6
+cmp r1,#1
+jb L412
+jmp M412
+L412: mov r6,r6
+add r6,#1
+M412: add r6,r6
+cmp r1,#1
+jae L413
+jmp M413
+L413: mov r6,r6
+add r6,#1
+M413: add r6,r6
+cmp r1,#1
+ja L414
+jmp M414
+L414: mov r6,r6
+add r6,#1
+M414: add r6,r6
+cmp r1,#1
+jbe L415
+jmp M415
+L415: mov r6,r6
+add r6,#1
+M415: add r6,r6
+outx r6
+mov r1,#0x80000000
+mov r6,#0
+cmp r1,#-1
+jz L416
+jmp M416
+L416: mov r6,r6
+add r6,#1
+M416: add r6,r6
+cmp r1,#-1
+jnz L417
+jmp M417
+L417: mov r6,r6
+add r6,#1
+M417: add r6,r6
+cmp r1,#-1
+jc L418
+jmp M418
+L418: mov r6,r6
+add r6,#1
+M418: add r6,r6
+cmp r1,#-1
+jnc L419
+jmp M419
+L419: mov r6,r6
+add r6,#1
+M419: add r6,r6
+cmp r1,#-1
+jn L420
+jmp M420
+L420: mov r6,r6
+add r6,#1
+M420: add r6,r6
+cmp r1,#-1
+jnn L421
+jmp M421
+L421: mov r6,r6
+add r6,#1
+M421: add r6,r6
+cmp r1,#-1
+jv L422
+jmp M422
+L422: mov r6,r6
+add r6,#1
+M422: add r6,r6
+cmp r1,#-1
+jnv L423
+jmp M423
+L423: mov r6,r6
+add r6,#1
+M423: add r6,r6
+cmp r1,#-1
+jlt L424
+jmp M424
+L424: mov r6,r6
+add r6,#1
+M424: add r6,r6
+cmp r1,#-1
+jge L425
+jmp M425
+L425: mov r6,r6
+add r6,#1
+M425: add r6,r6
+cmp r1,#-1
+jgt L426
+jmp M426
+L426: mov r6,r6
+add r6,#1
+M426: add r6,r6
+cmp r1,#-1
+jle L427
+jmp M427
+L427: mov r6,r6
+add r6,#1
+M427: add r6,r6
+cmp r1,#-1
+jb L428
+jmp M428
+L428: mov r6,r6
+add r6,#1
+M428: add r6,r6
+cmp r1,#-1
+jae L429
+jmp M429
+L429: mov r6,r6
+add r6,#1
+M429: add r6,r6
+cmp r1,#-1
+ja L430
+jmp M430
+L430: mov r6,r6
+add r6,#1
+M430: add r6,r6
+cmp r1,#-1
+jbe L431
+jmp M431
+L431: mov r6,r6
+add r6,#1
+M431: add r6,r6
+outx r6
+mov r1,#0x80000000
+mov r6,#0
+cmp r1,#0x7fffffff
+jz L432
+jmp M432
+L432: mov r6,r6
+add r6,#1
+M432: add r6,r6
+cmp r1,#0x7fffffff
+jnz L433
+jmp M433
+L433: mov r6,r6
+add r6,#1
+M433: add r6,r6
+cmp r1,#0x7fffffff
+jc L434
+jmp M434
+L434: mov r6,r6
+add r6,#1
+M434: add r6,r6
+cmp r1,#0x7fffffff
+jnc L435
+jmp M435
+L435: mov r6,r6
+add r6,#1
+M435: add r6,r6
+cmp r1,#0x7fffffff
+jn L436
+jmp M436
+L436: mov r6,r6
+add r6,#1
+M436: add r6,r6
+cmp r1,#0x7fffffff
+jnn L437
+jmp M437
+L437: mov r6,r6
+add r6,#1
+M437: add r6,r6
+cmp r1,#0x7fffffff
+jv L438
+jmp M438
+L438: mov r6,r6
+add r6,#1
+M438: add r6,r6
+cmp r1,#0x7fffffff
+jnv L439
+jmp M439
+L439: mov r6,r6
+add r6,#1
+M439: add r6,r6
+cmp r1,#0x7fffffff
+jlt L440
+jmp M440
+L440: mov r6,r6
+add r6,#1
+M440: add r6,r6
+cmp r1,#0x7fffffff
+jge L441
+jmp M441
+L441: mov r6,r6
+add r6,#1
+M441: add r6,r6
+cmp r1,#0x7fffffff
+jgt L442
+jmp M442
+L442: mov r6,r6
+add r6,#1
+M442: add r6,r6
+cmp r1,#0x7fffffff
+jle L443
+jmp M443
+L443: mov r6,r6
+add r6,#1
+M443: add r6,r6
+cmp r1,#0x7fffffff
+jb L444
+jmp M444
+L444: mov r6,r6
+add r6,#1
+M444: add r6,r6
+cmp r1,#0x7fffffff
+jae L445
+jmp M445
+L445: mov r6,r6
+add r6,#1
+M445: add r6,r6
+cmp r1,#0x7fffffff
+ja L446
+jmp M446
+L446: mov r6,r6
+add r6,#1
+M446: add r6,r6
+cmp r1,#0x7fffffff
+jbe L447
+jmp M447
+L447: mov r6,r6
+add r6,#1
+M447: add r6,r6
+outx r6
+mov r1,#0x80000000
+mov r6,#0
+cmp r1,#0x80000000
+jz L448
+jmp M448
+L448: mov r6,r6
+add r6,#1
+M448: add r6,r6
+cmp r1,#0x80000000
+jnz L449
+jmp M449
+L449: mov r6,r6
+add r6,#1
+M449: add r6,r6
+cmp r1,#0x80000000
+jc L450
+jmp M450
+L450: mov r6,r6
+add r6,#1
+M450: add r6,r6
+cmp r1,#0x80000000
+jnc L451
+jmp M451
+L451: mov r6,r6
+add r6,#1
+M451: add r6,r6
+cmp r1,#0x80000000
+jn L452
+jmp M452
+L452: mov r6,r6
+add r6,#1
+M452: add r6,r6
+cmp r1,#0x80000000
+jnn L453
+jmp M453
+L453: mov r6,r6
+add r6,#1
+M453: add r6,r6
+cmp r1,#0x80000000
+jv L454
+jmp M454
+L454: mov r6,r6
+add r6,#1
+M454: add r6,r6
+cmp r1,#0x80000000
+jnv L455
+jmp M455
+L455: mov r6,r6
+add r6,#1
+M455: add r6,r6
+cmp r1,#0x80000000
+jlt L456
+jmp M456
+L456: mov r6,r6
+add r6,#1
+M456: add r6,r6
+cmp r1,#0x80000000
+jge L457
+jmp M457
+L457: mov r6,r6
+add r6,#1
+M457: add r6,r6
+cmp r1,#0x80000000
+jgt L458
+jmp M458
+L458: mov r6,r6
+add r6,#1
+M458: add r6,r6
+cmp r1,#0x80000000
+jle L459
+jmp M459
+L459: mov r6,r6
+add r6,#1
+M459: add r6,r6
+cmp r1,#0x80000000
+jb L460
+jmp M460
+L460: mov r6,r6
+add r6,#1
+M460: add r6,r6
+cmp r1,#0x80000000
+jae L461
+jmp M461
+L461: mov r6,r6
+add r6,#1
+M461: add r6,r6
+cmp r1,#0x80000000
+ja L462
+jmp M462
+L462: mov r6,r6
+add r6,#1
+M462: add r6,r6
+cmp r1,#0x80000000
+jbe L463
+jmp M463
+L463: mov r6,r6
+add r6,#1
+M463: add r6,r6
+outx r6
+mov r1,#0x80000000
+mov r6,#0
+cmp r1,#5
+jz L464
+jmp M464
+L464: mov r6,r6
+add r6,#1
+M464: add r6,r6
+cmp r1,#5
+jnz L465
+jmp M465
+L465: mov r6,r6
+add r6,#1
+M465: add r6,r6
+cmp r1,#5
+jc L466
+jmp M466
+L466: mov r6,r6
+add r6,#1
+M466: add r6,r6
+cmp r1,#5
+jnc L467
+jmp M467
+L467: mov r6,r6
+add r6,#1
+M467: add r6,r6
+cmp r1,#5
+jn L468
+jmp M468
+L468: mov r6,r6
+add r6,#1
+M468: add r6,r6
+cmp r1,#5
+jnn L469
+jmp M469
+L469: mov r6,r6
+add r6,#1
+M469: add r6,r6
+cmp r1,#5
+jv L470
+jmp M470
+L470: mov r6,r6
+add r6,#1
+M470: add r6,r6
+cmp r1,#5
+jnv L471
+jmp M471
+L471: mov r6,r6
+add r6,#1
+M471: add r6,r6
+cmp r1,#5
+jlt L472
+jmp M472
+L472: mov r6,r6
+add r6,#1
+M472: add r6,r6
+cmp r1,#5
+jge L473
+jmp M473
+L473: mov r6,r6
+add r6,#1
+M473: add r6,r6
+cmp r1,#5
+jgt L474
+jmp M474
+L474: mov r6,r6
+add r6,#1
+M474: add r6,r6
+cmp r1,#5
+jle L475
+jmp M475
+L475: mov r6,r6
+add r6,#1
+M475: add r6,r6
+cmp r1,#5
+jb L476
+jmp M476
+L476: mov r6,r6
+add r6,#1
+M476: add r6,r6
+cmp r1,#5
+jae L477
+jmp M477
+L477: mov r6,r6
+add r6,#1
+M477: add r6,r6
+cmp r1,#5
+ja L478
+jmp M478
+L478: mov r6,r6
+add r6,#1
+M478: add r6,r6
+cmp r1,#5
+jbe L479
+jmp M479
+L479: mov r6,r6
+add r6,#1
+M479: add r6,r6
+outx r6
+mov r1,#5
+mov r6,#0
+cmp r1,#0
+jz L480
+jmp M480
+L480: mov r6,r6
+add r6,#1
+M480: add r6,r6
+cmp r1,#0
+jnz L481
+jmp M481
+L481: mov r6,r6
+add r6,#1
+M481: add r6,r6
+cmp r1,#0
+jc L482
+jmp M482
+L482: mov r6,r6
+add r6,#1
+M482: add r6,r6
+cmp r1,#0
+jnc L483
+jmp M483
+L483: mov r6,r6
+add r6,#1
+M483: add r6,r6
+cmp r1,#0
+jn L484
+jmp M484
+L484: mov r6,r6
+add r6,#1
+M484: add r6,r6
+cmp r1,#0
+jnn L485
+jmp M485
+L485: mov r6,r6
+add r6,#1
+M485: add r6,r6
+cmp r1,#0
+jv L486
+jmp M486
+L486: mov r6,r6
+add r6,#1
+M486: add r6,r6
+cmp r1,#0
+jnv L487
+jmp M487
+L487: mov r6,r6
+add r6,#1
+M487: add r6,r6
+cmp r1,#0
+jlt L488
+jmp M488
+L488: mov r6,r6
+add r6,#1
+M488: add r6,r6
+cmp r1,#0
+jge L489
+jmp M489
+L489: mov r6,r6
+add r6,#1
+M489: add r6,r6
+cmp r1,#0
+jgt L490
+jmp M490
+L490: mov r6,r6
+add r6,#1
+M490: add r6,r6
+cmp r1,#0
+jle L491
+jmp M491
+L491: mov r6,r6
+add r6,#1
+M491: add r6,r6
+cmp r1,#0
+jb L492
+jmp M492
+L492: mov r6,r6
+add r6,#1
+M492: add r6,r6
+cmp r1,#0
+jae L493
+jmp M493
+L493: mov r6,r6
+add r6,#1
+M493: add r6,r6
+cmp r1,#0
+ja L494
+jmp M494
+L494: mov r6,r6
+add r6,#1
+M494: add r6,r6
+cmp r1,#0
+jbe L495
+jmp M495
+L495: mov r6,r6
+add r6,#1
+M495: add r6,r6
+outx r6
+mov r1,#5
+mov r6,#0
+cmp r1,#1
+jz L496
+jmp M496
+L496: mov r6,r6
+add r6,#1
+M496: add r6,r6
+cmp r1,#1
+jnz L497
+jmp M497
+L497: mov r6,r6
+add r6,#1
+M497: add r6,r6
+cmp r1,#1
+jc L498
+jmp M498
+L498: mov r6,r6
+add r6,#1
+M498: add r6,r6
+cmp r1,#1
+jnc L499
+jmp M499
+L499: mov r6,r6
+add r6,#1
+M499: add r6,r6
+cmp r1,#1
+jn L500
+jmp M500
+L500: mov r6,r6
+add r6,#1
+M500: add r6,r6
+cmp r1,#1
+jnn L501
+jmp M501
+L501: mov r6,r6
+add r6,#1
+M501: add r6,r6
+cmp r1,#1
+jv L502
+jmp M502
+L502: mov r6,r6
+add r6,#1
+M502: add r6,r6
+cmp r1,#1
+jnv L503
+jmp M503
+L503: mov r6,r6
+add r6,#1
+M503: add r6,r6
+cmp r1,#1
+jlt L504
+jmp M504
+L504: mov r6,r6
+add r6,#1
+M504: add r6,r6
+cmp r1,#1
+jge L505
+jmp M505
+L505: mov r6,r6
+add r6,#1
+M505: add r6,r6
+cmp r1,#1
+jgt L506
+jmp M506
+L506: mov r6,r6
+add r6,#1
+M506: add r6,r6
+cmp r1,#1
+jle L507
+jmp M507
+L507: mov r6,r6
+add r6,#1
+M507: add r6,r6
+cmp r1,#1
+jb L508
+jmp M508
+L508: mov r6,r6
+add r6,#1
+M508: add r6,r6
+cmp r1,#1
+jae L509
+jmp M509
+L509: mov r6,r6
+add r6,#1
+M509: add r6,r6
+cmp r1,#1
+ja L510
+jmp M510
+L510: mov r6,r6
+add r6,#1
+M510: add r6,r6
+cmp r1,#1
+jbe L511
+jmp M511
+L511: mov r6,r6
+add r6,#1
+M511: add r6,r6
+outx r6
+mov r1,#5
+mov r6,#0
+cmp r1,#-1
+jz L512
+jmp M512
+L512: mov r6,r6
+add r6,#1
+M512: add r6,r6
+cmp r1,#-1
+jnz L513
+jmp M513
+L513: mov r6,r6
+add r6,#1
+M513: add r6,r6
+cmp r1,#-1
+jc L514
+jmp M514
+L514: mov r6,r6
+add r6,#1
+M514: add r6,r6
+cmp r1,#-1
+jnc L515
+jmp M515
+L515: mov r6,r6
+add r6,#1
+M515: add r6,r6
+cmp r1,#-1
+jn L516
+jmp M516
+L516: mov r6,r6
+add r6,#1
+M516: add r6,r6
+cmp r1,#-1
+jnn L517
+jmp M517
+L517: mov r6,r6
+add r6,#1
+M517: add r6,r6
+cmp r1,#-1
+jv L518
+jmp M518
+L518: mov r6,r6
+add r6,#1
+M518: add r6,r6
+cmp r1,#-1
+jnv L519
+jmp M519
+L519: mov r6,r6
+add r6,#1
+M519: add r6,r6
+cmp r1,#-1
+jlt L520
+jmp M520
+L520: mov r6,r6
+add r6,#1
+M520: add r6,r6
+cmp r1,#-1
+jge L521
+jmp M521
+L521: mov r6,r6
+add r6,#1
+M521: add r6,r6
+cmp r1,#-1
+jgt L522
+jmp M522
+L522: mov r6,r6
+add r6,#1
+M522: add r6,r6
+cmp r1,#-1
+jle L523
+jmp M523
+L523: mov r6,r6
+add r6,#1
+M523: add r6,r6
+cmp r1,#-1
+jb L524
+jmp M524
+L524: mov r6,r6
+add r6,#1
+M524: add r6,r6
+cmp r1,#-1
+jae L525
+jmp M525
+L525: mov r6,r6
+add r6,#1
+M525: add r6,r6
+cmp r1,#-1
+ja L526
+jmp M526
+L526: mov r6,r6
+add r6,#1
+M526: add r6,r6
+cmp r1,#-1
+jbe L527
+jmp M527
+L527: mov r6,r6
+add r6,#1
+M527: add r6,r6
+outx r6
+mov r1,#5
+mov r6,#0
+cmp r1,#0x7fffffff
+jz L528
+jmp M528
+L528: mov r6,r6
+add r6,#1
+M528: add r6,r6
+cmp r1,#0x7fffffff
+jnz L529
+jmp M529
+L529: mov r6,r6
+add r6,#1
+M529: add r6,r6
+cmp r1,#0x7fffffff
+jc L530
+jmp M530
+L530: mov r6,r6
+add r6,#1
+M530: add r6,r6
+cmp r1,#0x7fffffff
+jnc L531
+jmp M531
+L531: mov r6,r6
+add r6,#1
+M531: add r6,r6
+cmp r1,#0x7fffffff
+jn L532
+jmp M532
+L532: mov r6,r6
+add r6,#1
+M532: add r6,r6
+cmp r1,#0x7fffffff
+jnn L533
+jmp M533
+L533: mov r6,r6
+add r6,#1
+M533: add r6,r6
+cmp r1,#0x7fffffff
+jv L534
+jmp M534
+L534: mov r6,r6
+add r6,#1
+M534: add r6,r6
+cmp r1,#0x7fffffff
+jnv L535
+jmp M535
+L535: mov r6,r6
+add r6,#1
+M535: add r6,r6
+cmp r1,#0x7fffffff
+jlt L536
+jmp M536
+L536: mov r6,r6
+add r6,#1
+M536: add r6,r6
+cmp r1,#0x7fffffff
+jge L537
+jmp M537
+L537: mov r6,r6
+add r6,#1
+M537: add r6,r6
+cmp r1,#0x7fffffff
+jgt L538
+jmp M538
+L538: mov r6,r6
+add r6,#1
+M538: add r6,r6
+cmp r1,#0x7fffffff
+jle L539
+jmp M539
+L539: mov r6,r6
+add r6,#1
+M539: add r6,r6
+cmp r1,#0x7fffffff
+jb L540
+jmp M540
+L540: mov r6,r6
+add r6,#1
+M540: add r6,r6
+cmp r1,#0x7fffffff
+jae L541
+jmp M541
+L541: mov r6,r6
+add r6,#1
+M541: add r6,r6
+cmp r1,#0x7fffffff
+ja L542
+jmp M542
+L542: mov r6,r6
+add r6,#1
+M542: add r6,r6
+cmp r1,#0x7fffffff
+jbe L543
+jmp M543
+L543: mov r6,r6
+add r6,#1
+M543: add r6,r6
+outx r6
+mov r1,#5
+mov r6,#0
+cmp r1,#0x80000000
+jz L544
+jmp M544
+L544: mov r6,r6
+add r6,#1
+M544: add r6,r6
+cmp r1,#0x80000000
+jnz L545
+jmp M545
+L545: mov r6,r6
+add r6,#1
+M545: add r6,r6
+cmp r1,#0x80000000
+jc L546
+jmp M546
+L546: mov r6,r6
+add r6,#1
+M546: add r6,r6
+cmp r1,#0x80000000
+jnc L547
+jmp M547
+L547: mov r6,r6
+add r6,#1
+M547: add r6,r6
+cmp r1,#0x80000000
+jn L548
+jmp M548
+L548: mov r6,r6
+add r6,#1
+M548: add r6,r6
+cmp r1,#0x80000000
+jnn L549
+jmp M549
+L549: mov r6,r6
+add r6,#1
+M549: add r6,r6
+cmp r1,#0x80000000
+jv L550
+jmp M550
+L550: mov r6,r6
+add r6,#1
+M550: add r6,r6
+cmp r1,#0x80000000
+jnv L551
+jmp M551
+L551: mov r6,r6
+add r6,#1
+M551: add r6,r6
+cmp r1,#0x80000000
+jlt L552
+jmp M552
+L552: mov r6,r6
+add r6,#1
+M552: add r6,r6
+cmp r1,#0x80000000
+jge L553
+jmp M553
+L553: mov r6,r6
+add r6,#1
+M553: add r6,r6
+cmp r1,#0x80000000
+jgt L554
+jmp M554
+L554: mov r6,r6
+add r6,#1
+M554: add r6,r6
+cmp r1,#0x80000000
+jle L555
+jmp M555
+L555: mov r6,r6
+add r6,#1
+M555: add r6,r6
+cmp r1,#0x80000000
+jb L556
+jmp M556
+L556: mov r6,r6
+add r6,#1
+M556: add r6,r6
+cmp r1,#0x80000000
+jae L557
+jmp M557
+L557: mov r6,r6
+add r6,#1
+M557: add r6,r6
+cmp r1,#0x80000000
+ja L558
+jmp M558
+L558: mov r6,r6
+add r6,#1
+M558: add r6,r6
+cmp r1,#0x80000000
+jbe L559
+jmp M559
+L559: mov r6,r6
+add r6,#1
+M559: add r6,r6
+outx r6
+mov r1,#5
+mov r6,#0
+cmp r1,#5
+jz L560
+jmp M560
+L560: mov r6,r6
+add r6,#1
+M560: add r6,r6
+cmp r1,#5
+jnz L561
+jmp M561
+L561: mov r6,r6
+add r6,#1
+M561: add r6,r6
+cmp r1,#5
+jc L562
+jmp M562
+L562: mov r6,r6
+add r6,#1
+M562: add r6,r6
+cmp r1,#5
+jnc L563
+jmp M563
+L563: mov r6,r6
+add r6,#1
+M563: add r6,r6
+cmp r1,#5
+jn L564
+jmp M564
+L564: mov r6,r6
+add r6,#1
+M564: add r6,r6
+cmp r1,#5
+jnn L565
+jmp M565
+L565: mov r6,r6
+add r6,#1
+M565: add r6,r6
+cmp r1,#5
+jv L566
+jmp M566
+L566: mov r6,r6
+add r6,#1
+M566: add r6,r6
+cmp r1,#5
+jnv L567
+jmp M567
+L567: mov r6,r6
+add r6,#1
+M567: add r6,r6
+cmp r1,#5
+jlt L568
+jmp M568
+L568: mov r6,r6
+add r6,#1
+M568: add r6,r6
+cmp r1,#5
+jge L569
+jmp M569
+L569: mov r6,r6
+add r6,#1
+M569: add r6,r6
+cmp r1,#5
+jgt L570
+jmp M570
+L570: mov r6,r6
+add r6,#1
+M570: add r6,r6
+cmp r1,#5
+jle L571
+jmp M571
+L571: mov r6,r6
+add r6,#1
+M571: add r6,r6
+cmp r1,#5
+jb L572
+jmp M572
+L572: mov r6,r6
+add r6,#1
+M572: add r6,r6
+cmp r1,#5
+jae L573
+jmp M573
+L573: mov r6,r6
+add r6,#1
+M573: add r6,r6
+cmp r1,#5
+ja L574
+jmp M574
+L574: mov r6,r6
+add r6,#1
+M574: add r6,r6
+cmp r1,#5
+jbe L575
+jmp M575
+L575: mov r6,r6
+add r6,#1
+M575: add r6,r6
+outx r6
+halt

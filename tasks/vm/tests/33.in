@@ -1,0 +1,6 @@
+mov r1,#65
+outc r1
+mov r1,#10
+outc r1
+outc r1
+halt

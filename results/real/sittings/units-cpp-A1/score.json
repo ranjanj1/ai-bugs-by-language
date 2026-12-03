@@ -1,0 +1,182 @@
+{
+ "task": "units",
+ "lang": "cpp",
+ "tests": {
+  "00": {
+   "v": "wrong",
+   "s": 0.191,
+   "rc": 0,
+   "line": 1,
+   "got": "ERROR DIVZERO",
+   "want": "0.694444444444 m s^-1",
+   "lines_wrong": 6
+  },
+  "01": {
+   "v": "wrong",
+   "s": 0.016,
+   "rc": 0,
+   "line": 1,
+   "got": "ERROR DIVZERO",
+   "want": "0.694444444444 m s^-1",
+   "lines_wrong": 108
+  },
+  "02": {
+   "v": "wrong",
+   "s": 0.015,
+   "rc": 0,
+   "line": 1,
+   "got": "ERROR DIVZERO",
+   "want": "27 h 46 min 40 s",
+   "lines_wrong": 44
+  },
+  "03": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 1,
+   "got": "ERROR DIVZERO",
+   "want": "0.333333333333",
+   "lines_wrong": 49
+  },
+  "04": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 1,
+   "got": "ERROR DIVZERO",
+   "want": "ERROR NAME",
+   "lines_wrong": 56
+  },
+  "05": {
+   "v": "wrong",
+   "s": 0.015,
+   "rc": 0,
+   "line": 1,
+   "got": "ERROR DIVZERO",
+   "want": "ERROR DIMENSION",
+   "lines_wrong": 78
+  },
+  "06": {
+   "v": "wrong",
+   "s": 0.015,
+   "rc": 0,
+   "line": 1,
+   "got": "ERROR DIVZERO",
+   "want": "ERROR DIMENSION",
+   "lines_wrong": 73
+  },
+  "07": {
+   "v": "wrong",
+   "s": 0.015,
+   "rc": 0,
+   "line": 1,
+   "got": "ERROR DIVZERO",
+   "want": "ERROR NAME",
+   "lines_wrong": 72
+  },
+  "08": {
+   "v": "wrong",
+   "s": 0.015,
+   "rc": 0,
+   "line": 1,
+   "got": "ERROR DIVZERO",
+   "want": "ERROR DIMENSION",
+   "lines_wrong": 75
+  },
+  "09": {
+   "v": "wrong",
+   "s": 0.015,
+   "rc": 0,
+   "line": 1,
+   "got": "ERROR DIVZERO",
+   "want": "ERROR IRRATIONAL",
+   "lines_wrong": 73
+  },
+  "10": {
+   "v": "wrong",
+   "s": 0.015,
+   "rc": 0,
+   "line": 1,
+   "got": "ERROR DIVZERO",
+   "want": "ERROR DIMENSION",
+   "lines_wrong": 74
+  },
+  "11": {
+   "v": "wrong",
+   "s": 0.015,
+   "rc": 0,
+   "line": 1,
+   "got": "ERROR DIVZERO",
+   "want": "ERROR DIMENSION",
+   "lines_wrong": 76
+  },
+  "12": {
+   "v": "wrong",
+   "s": 0.015,
+   "rc": 0,
+   "line": 1,
+   "got": "ERROR DIVZERO",
+   "want": "1 kg",
+   "lines_wrong": 74
+  },
+  "13": {
+   "v": "wrong",
+   "s": 0.015,
+   "rc": 0,
+   "line": 1,
+   "got": "ERROR DIVZERO",
+   "want": "ERROR DIMENSION",
+   "lines_wrong": 78
+  },
+  "14": {
+   "v": "wrong",
+   "s": 0.015,
+   "rc": 0,
+   "line": 1,
+   "got": "ERROR DIVZERO",
+   "want": "ERROR NAME",
+   "lines_wrong": 74
+  },
+  "15": {
+   "v": "wrong",
+   "s": 0.016,
+   "rc": 0,
+   "line": 1,
+   "got": "ERROR DIVZERO",
+   "want": "ERROR DIMENSION",
+   "lines_wrong": 73
+  },
+  "16": {
+   "v": "wrong",
+   "s": 0.015,
+   "rc": 0,
+   "line": 1,
+   "got": "ERROR DIVZERO",
+   "want": "ERROR DIMENSION",
+   "lines_wrong": 79
+  },
+  "17": {
+   "v": "wrong",
+   "s": 0.015,
+   "rc": 0,
+   "line": 1,
+   "got": "ERROR DIVZERO",
+   "want": "2.68600590921e-11",
+   "lines_wrong": 78
+  },
+  "18": {
+   "v": "wrong",
+   "s": 0.015,
+   "rc": 0,
+   "line": 1,
+   "got": "ERROR DIVZERO",
+   "want": "ERROR IRRATIONAL",
+   "lines_wrong": 75
+  }
+ },
+ "build_rc": 0,
+ "build_msg": "",
+ "verdict": "wrong",
+ "passed": 0,
+ "total": 19
+}

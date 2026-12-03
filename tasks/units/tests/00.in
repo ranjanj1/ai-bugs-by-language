@@ -1,0 +1,10 @@
+UNIT min = 60 s
+UNIT h = 60 min
+PREFIX k = 1000
+UNIT N = kg m / s^2
+SHOW 5 km per 2 h
+SHOW 3 kN / 2 m^2 IN N
+SHOW 100000 s IN h, min, s
+LET $a = sqrt(16 m^2) + 2m
+SHOW -$a^2 / 3 kg
+SHOW 7.25 mins IN h

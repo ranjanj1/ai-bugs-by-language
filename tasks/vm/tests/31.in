@@ -1,0 +1,2 @@
+mov r1,#0xd800
+outc r1

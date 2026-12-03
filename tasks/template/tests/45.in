@@ -1,0 +1,172 @@
+=== data
+title = "A & <b> \"q\" 'x'"
+n = 0
+neg = -5
+z = 00
+t = true
+f = false
+e = ""
+name = "outer"
+list.0 = "one"
+list.1 = 2
+list.2 = ""
+list.3 = true
+objs.0.name = "o1"
+objs.0.sub.0.v = "s1"
+objs.0.sub.1.v = "s2"
+objs.1.name = "o2"
+objs.1.sub = []
+objs.2.x = "noname"
+m.b = 1
+m.a = "two"
+m.c.d = "deep"
+m.c.name = "cn"
+none = []
+eo = {}
+nest.0.0 = 1
+nest.0.1 = 2
+nest.1.0 = 3
+multi = "l1\nl2"
+each = "EV"
+tree.v = "r"
+tree.kids.0.v = "k1"
+tree.kids.0.kids.0.v = "k11"
+tree.kids.0.kids.0.kids = []
+tree.kids.1.v = "k2"
+tree.kids.1.kids = []
+=== part p1
+[{{name}}]
+=== part p2
+a
+
+  b {{> p1}} c
+{{#list}}
+- {{.}}
+{{/list}}
+=== part p3
+  {{> p2}}
+x
+=== part tree
+<{{name}}>
+=== part bad
+{{#x}}
+=== part del
+{{=[ ]=}}
+[name] {{name}}
+=== part multi
+{{multi}}
+{{{multi}}}
+=== part empty
+=== main
+ {{#if missing}}
+ {{m.c}}
+{{.}}
+{{/if}}q
+{{#if missing}}
+{{#f}}
+{{#each nest}}
+{{^m}}
+ {{f}} x
+w
+w
+w
+{{/m}}
+ {{.}}
+{{#@key}}w  {{> p2}}{{/@key}}
+ {{/each}}
+{{@index}} x
+{{/f}}
+{{else}}
+ {{missing}}
+{{/if}}
+{{#each ../@index}}
+{{../.}}
+  {{{n}}}
+{{#name}}
+{{#nest}}
+{{v}} x
+{{#../name}}
+{{../../name}}
+ {{/../name}}q
+ {{/nest}}q
+{{../name}}
+{{{c}}}
+{{#each sub}}
+{{#../.}}{{v}} x{{/../.}}
+ {{^nest}}w {{objs.0.name}} x{{/nest}}
+{{#../@index}}
+w
+  {{.}}
+ {{objs}} x
+{{/../@index}}q
+ {{name}} x
+{{/each}}q
+ {{/name}}
+{{#@index}}
+{{#@last}}
+ {{! hi }}
+{{#each ../.}}
+w
+{{/each}}
+ {{^v}}w w w  {{{f}}}{{/v}}
+{{/@last}}
+ {{/@index}}
+{{/each}}q
+{{^m.c}}
+  {{#each c}}
+{{../.}}
+  text
+  {{none}}
+ {{/each}}
+  {{none}}
+ {{^../name}}
+  {{> tree}}
+  {{#if @key}}{{{n}}}  {{#../name}} w {{/../name}}q   {{list}}{{/if}}
+{{#each sub}}
+  {{v}}
+{{else}}
+ {{../@index}}
+{{#each m}}
+w
+{{../../name}}
+{{../name}} x
+ {{/each}}
+{{/each}}
+ {{^t}}
+{{#none}}
+w
+{{/none}}
+ {{m.c}} x
+{{#d}}
+w
+w
+{{{../name}}}
+  {{{objs}}}
+{{/d}}
+{{#if m.c}}
+ {{t}}
+w
+ {{objs.0.name}} x
+w
+{{else}}
+ {{../.}} x
+{{../.}} x
+{{name}}
+  {{name}} x
+{{/if}}q
+ {{/t}}q
+ {{/../name}}q
+ {{m.c}}
+ {{/m.c}}q
+{{#if ../../name}}{{#nest}}  {{#@index}}w {{c}}{{/@index}} {{../.}} {{#@key}} w   {{m.c}}  {{/@key}}{{/nest}}  {{#nest}} {{m}} {{#if @key}}  {{@key}}  {{/if}}  {{/nest}}{{/if}}
+{{#each m}}
+ text
+{{^list}}
+ {{#if d}}
+w
+{{{list}}}
+ {{/if}}q
+ {{/list}}
+{{#../@index}}{{{list}}} {{#../../name}} w  a{{> p3}}b  {{f}} x {{/../../name}} {{#if name}}w {{else}} w{{/if}}{{/../@index}}
+ {{{@index}}}
+{{/each}}q

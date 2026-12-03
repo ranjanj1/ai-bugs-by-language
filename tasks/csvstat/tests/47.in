@@ -1,0 +1,7 @@
+SHOW count,first(a),last(b)
+
+
+
+a,b
+
+1,2

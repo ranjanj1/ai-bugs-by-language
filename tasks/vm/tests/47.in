@@ -1,0 +1,46 @@
+.org 0x400
+sv: .space 500
+mov r1,#2
+o: mov r2,r1
+mul r2,r2
+cmp r2,#500
+jae pr
+ldb r3,[r1+sv]
+tst r3,r3
+jnz nx
+i: mov r3,#1
+stb r3,[r2+sv]
+add r2,r1
+cmp r2,#500
+jb i
+nx: add r1,#1
+jmp o
+pr: mov r1,#2
+p2: ldb r3,[r1+sv]
+tst r3,r3
+jnz p3
+out r1
+p3: add r1,#1
+cmp r1,#500
+jlt p2
+mov r1,#15
+call fib
+out r2
+mov r1,#30
+call fib
+out r2
+halt
+fib: cmp r1,#2
+jge rec
+mov r2,r1
+ret
+rec: push r1
+sub r1,#1
+call fib
+pop r1
+push r2
+sub r1,#2
+call fib
+pop r3
+add r2,r3
+ret

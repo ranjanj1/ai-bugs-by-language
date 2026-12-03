@@ -1,0 +1,206 @@
+{
+ "wrap|02": {
+  "decision": "fix-ref",
+  "why": "Spec: words are separated by spaces and tabs, soft hyphens are not printed; nothing says a word made only of soft hyphens disappears. Both references skipped such words (an unstated rule). Fixed in ref.py and ref.go (mkout: 0 disagreements); with the fix all 12 block-1 programs pass tests 02 03 08 09 11 13 16 17."
+ },
+ "wrap|03": {
+  "decision": "fix-ref",
+  "why": "Spec: words are separated by spaces and tabs, soft hyphens are not printed; nothing says a word made only of soft hyphens disappears. Both references skipped such words (an unstated rule). Fixed in ref.py and ref.go (mkout: 0 disagreements); with the fix all 12 block-1 programs pass tests 02 03 08 09 11 13 16 17."
+ },
+ "wrap|08": {
+  "decision": "fix-ref",
+  "why": "Spec: words are separated by spaces and tabs, soft hyphens are not printed; nothing says a word made only of soft hyphens disappears. Both references skipped such words (an unstated rule). Fixed in ref.py and ref.go (mkout: 0 disagreements); with the fix all 12 block-1 programs pass tests 02 03 08 09 11 13 16 17."
+ },
+ "wrap|09": {
+  "decision": "fix-ref",
+  "why": "Spec: words are separated by spaces and tabs, soft hyphens are not printed; nothing says a word made only of soft hyphens disappears. Both references skipped such words (an unstated rule). Fixed in ref.py and ref.go (mkout: 0 disagreements); with the fix all 12 block-1 programs pass tests 02 03 08 09 11 13 16 17."
+ },
+ "wrap|10": {
+  "decision": "fix-ref",
+  "why": "Spec: words are separated by spaces and tabs, soft hyphens are not printed; nothing says a word made only of soft hyphens disappears. Both references skipped such words (an unstated rule). Fixed in ref.py and ref.go (mkout: 0 disagreements); with the fix all 12 block-1 programs pass tests 02 03 08 09 11 13 16 17."
+ },
+ "wrap|11": {
+  "decision": "fix-ref",
+  "why": "Spec: words are separated by spaces and tabs, soft hyphens are not printed; nothing says a word made only of soft hyphens disappears. Both references skipped such words (an unstated rule). Fixed in ref.py and ref.go (mkout: 0 disagreements); with the fix all 12 block-1 programs pass tests 02 03 08 09 11 13 16 17."
+ },
+ "wrap|12": {
+  "decision": "fix-ref",
+  "why": "Spec: words are separated by spaces and tabs, soft hyphens are not printed; nothing says a word made only of soft hyphens disappears. Both references skipped such words (an unstated rule). Fixed in ref.py and ref.go (mkout: 0 disagreements); with the fix all 12 block-1 programs pass tests 02 03 08 09 11 13 16 17."
+ },
+ "wrap|13": {
+  "decision": "fix-ref",
+  "why": "Spec: words are separated by spaces and tabs, soft hyphens are not printed; nothing says a word made only of soft hyphens disappears. Both references skipped such words (an unstated rule). Fixed in ref.py and ref.go (mkout: 0 disagreements); with the fix all 12 block-1 programs pass tests 02 03 08 09 11 13 16 17."
+ },
+ "wrap|16": {
+  "decision": "fix-ref",
+  "why": "Spec: words are separated by spaces and tabs, soft hyphens are not printed; nothing says a word made only of soft hyphens disappears. Both references skipped such words (an unstated rule). Fixed in ref.py and ref.go (mkout: 0 disagreements); with the fix all 12 block-1 programs pass tests 02 03 08 09 11 13 16 17."
+ },
+ "wrap|17": {
+  "decision": "fix-ref",
+  "why": "Spec: words are separated by spaces and tabs, soft hyphens are not printed; nothing says a word made only of soft hyphens disappears. Both references skipped such words (an unstated rule). Fixed in ref.py and ref.go (mkout: 0 disagreements); with the fix all 12 block-1 programs pass tests 02 03 08 09 11 13 16 17."
+ },
+ "wrap|04": {
+  "decision": "drop",
+  "why": "Spec contradicts itself: .pre lines are 'printed as they are' but 'soft hyphens are never printed'. Block-1 programs split 6 and 6 between the two readings."
+ },
+ "wrap|05": {
+  "decision": "drop",
+  "why": "Spec contradicts itself: .pre lines are 'printed as they are' but 'soft hyphens are never printed'. Block-1 programs split 6 and 6 between the two readings."
+ },
+ "wrap|06": {
+  "decision": "drop",
+  "why": "Spec contradicts itself: .pre lines are 'printed as they are' but 'soft hyphens are never printed'. Block-1 programs split 6 and 6 between the two readings."
+ },
+ "wrap|07": {
+  "decision": "drop",
+  "why": "Spec contradicts itself: .pre lines are 'printed as they are' but 'soft hyphens are never printed'. Block-1 programs split 6 and 6 between the two readings."
+ },
+ "units|02": {
+  "decision": "drop",
+  "why": "'SHOW 1 m IN zero' (a unit worth 0): ERROR UNITS is stated for lists of units; DIVZERO ('like division by 0') is an equal reading for one unit. 'IN h, m': 'all have the same dimension, otherwise ERROR UNITS' vs 'DIMENSION is checked before UNITS'."
+ },
+ "template|02": {
+  "decision": "drop",
+  "why": "Depends on @index/@first/@last/@key outside a list turn (via ../, in #each over an object, or @key in a plain list section); the spec defines @index/@first/@last only for list turns and @key only in the each paragraph."
+ },
+ "template|37": {
+  "decision": "drop",
+  "why": "Depends on @index/@first/@last/@key outside a list turn (via ../, in #each over an object, or @key in a plain list section); the spec defines @index/@first/@last only for list turns and @key only in the each paragraph."
+ },
+ "template|40": {
+  "decision": "drop",
+  "why": "Depends on @index/@first/@last/@key outside a list turn (via ../, in #each over an object, or @key in a plain list section); the spec defines @index/@first/@last only for list turns and @key only in the each paragraph."
+ },
+ "template|44": {
+  "decision": "drop",
+  "why": "Depends on @index/@first/@last/@key outside a list turn (via ../, in #each over an object, or @key in a plain list section); the spec defines @index/@first/@last only for list turns and @key only in the each paragraph."
+ },
+ "template|45": {
+  "decision": "drop",
+  "why": "Depends on @index/@first/@last/@key outside a list turn (via ../, in #each over an object, or @key in a plain list section); the spec defines @index/@first/@last only for list turns and @key only in the each paragraph."
+ },
+ "template|46": {
+  "decision": "drop",
+  "why": "Depends on @index/@first/@last/@key outside a list turn (via ../, in #each over an object, or @key in a plain list section); the spec defines @index/@first/@last only for list turns and @key only in the each paragraph."
+ },
+ "template|47": {
+  "decision": "drop",
+  "why": "Depends on @index/@first/@last/@key outside a list turn (via ../, in #each over an object, or @key in a plain list section); the spec defines @index/@first/@last only for list turns and @key only in the each paragraph."
+ },
+ "template|01": {
+  "decision": "drop",
+  "why": "{{list.1}} reads inside a list, but the spec says 'Only objects contain names'; the reference indexes into lists."
+ },
+ "sql|01": {
+  "decision": "drop",
+  "why": "Arithmetic between a text and NULL (e.g. NULL+s, 'a' % NULL): 'if an operand of arithmetic is NULL the result is NULL' and 'arithmetic on a text is a value error' both apply; the spec gives no order."
+ },
+ "sql|06": {
+  "decision": "drop",
+  "why": "Arithmetic between a text and NULL (e.g. NULL+s, 'a' % NULL): 'if an operand of arithmetic is NULL the result is NULL' and 'arithmetic on a text is a value error' both apply; the spec gives no order."
+ },
+ "sql|07": {
+  "decision": "drop",
+  "why": "Arithmetic between a text and NULL (e.g. NULL+s, 'a' % NULL): 'if an operand of arithmetic is NULL the result is NULL' and 'arithmetic on a text is a value error' both apply; the spec gives no order."
+ },
+ "sql|08": {
+  "decision": "drop",
+  "why": "Arithmetic between a text and NULL (e.g. NULL+s, 'a' % NULL): 'if an operand of arithmetic is NULL the result is NULL' and 'arithmetic on a text is a value error' both apply; the spec gives no order."
+ },
+ "sql|09": {
+  "decision": "drop",
+  "why": "Arithmetic between a text and NULL (e.g. NULL+s, 'a' % NULL): 'if an operand of arithmetic is NULL the result is NULL' and 'arithmetic on a text is a value error' both apply; the spec gives no order."
+ },
+ "sql|14": {
+  "decision": "drop",
+  "why": "Arithmetic between a text and NULL (e.g. NULL+s, 'a' % NULL): 'if an operand of arithmetic is NULL the result is NULL' and 'arithmetic on a text is a value error' both apply; the spec gives no order."
+ },
+ "sql|15": {
+  "decision": "drop",
+  "why": "Arithmetic between a text and NULL (e.g. NULL+s, 'a' % NULL): 'if an operand of arithmetic is NULL the result is NULL' and 'arithmetic on a text is a value error' both apply; the spec gives no order."
+ },
+ "sql|05": {
+  "decision": "drop",
+  "why": "'With DISTINCT, keys must be items': ORDER BY a+0 when a+0 is an item; can mean 'refers to an item by number or name' (reference: NAME error) or 'is written like an item'."
+ },
+ "sql|04": {
+  "decision": "keep",
+  "why": "GROUP BY matching is by 'same tokens' as the spec says: (a) contains the expression a (allowed); a is not inside (a) (NAME error). The reference follows the spec."
+ },
+ "decimal|02": {
+  "decision": "drop",
+  "why": "'LET LET 3' makes a variable named LET (allowed by the spec); then 'LET+1' can be a malformed LET command (ERROR) or the expression LET + 1."
+ },
+ "cron|01": {
+  "decision": "drop",
+  "why": "Day-of-week ranges: does a wrapping range (6-0, 5-1) or a/k ('a-max') run through 7 (Sunday)? Values are 0-7 but * is 0-6. Block-1 programs split between the readings (4 vs 8 on tests 06 and 10)."
+ },
+ "cron|06": {
+  "decision": "drop",
+  "why": "Day-of-week ranges: does a wrapping range (6-0, 5-1) or a/k ('a-max') run through 7 (Sunday)? Values are 0-7 but * is 0-6. Block-1 programs split between the readings (4 vs 8 on tests 06 and 10)."
+ },
+ "cron|10": {
+  "decision": "drop",
+  "why": "Day-of-week ranges: does a wrapping range (6-0, 5-1) or a/k ('a-max') run through 7 (Sunday)? Values are 0-7 but * is 0-6. Block-1 programs split between the readings (4 vs 8 on tests 06 and 10)."
+ },
+ "loan|04": {
+  "decision": "drop",
+  "why": "STOP 1 together with SKIP 1: 'a skipped payment is paid if it is the last one' may or may not cover STOP; the spec does not say which wins."
+ },
+ "semver|03": {
+  "decision": "drop",
+  "why": "'x.y': after an x part 'all others count as missing' - can mean the y is ignored (valid) or still has to be a valid part (BAD)."
+ },
+ "semver|04": {
+  "decision": "drop",
+  "why": "'BEST d' with no range: 'an empty alternative means *' (reference) or a missing argument (BAD)."
+ },
+ "json|05": {
+  "decision": "keep",
+  "why": "DIFF pointers are 'escaped as above' (~ as ~0, / as ~1); the reference does this and most programs do too."
+ },
+ "json|08": {
+  "decision": "keep",
+  "why": "DIFF pointers are 'escaped as above' (~ as ~0, / as ~1); the reference does this and most programs do too."
+ },
+ "json|09": {
+  "decision": "keep",
+  "why": "DIFF pointers are 'escaped as above' (~ as ~0, / as ~1); the reference does this and most programs do too."
+ },
+ "json|10": {
+  "decision": "keep",
+  "why": "DIFF pointers are 'escaped as above' (~ as ~0, / as ~1); the reference does this and most programs do too."
+ },
+ "json|11": {
+  "decision": "keep",
+  "why": "DIFF pointers are 'escaped as above' (~ as ~0, / as ~1); the reference does this and most programs do too."
+ },
+ "json|12": {
+  "decision": "keep",
+  "why": "DIFF pointers are 'escaped as above' (~ as ~0, / as ~1); the reference does this and most programs do too."
+ },
+ "json|13": {
+  "decision": "keep",
+  "why": "DIFF pointers are 'escaped as above' (~ as ~0, / as ~1); the reference does this and most programs do too."
+ },
+ "json|14": {
+  "decision": "keep",
+  "why": "DIFF pointers are 'escaped as above' (~ as ~0, / as ~1); the reference does this and most programs do too."
+ },
+ "json|15": {
+  "decision": "keep",
+  "why": "DIFF pointers are 'escaped as above' (~ as ~0, / as ~1); the reference does this and most programs do too."
+ },
+ "vm|36": {
+  "decision": "drop",
+  "why": "A program with no instructions: 'FAULT 4 at' the last instruction executed is not defined when none was executed."
+ },
+ "vm|37": {
+  "decision": "drop",
+  "why": "A program with no instructions: 'FAULT 4 at' the last instruction executed is not defined when none was executed."
+ },
+ "vm|38": {
+  "decision": "drop",
+  "why": "A program with no instructions: 'FAULT 4 at' the last instruction executed is not defined when none was executed."
+ }
+}

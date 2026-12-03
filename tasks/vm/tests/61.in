@@ -1,0 +1,20 @@
+.input 4294967295, 77, 77, 4294967295, 1, -1
+d: .word 1, -2, 0x12345678, d, e, 0x80000000
+.byte 1,2,3
+e: .text "ab\n"
+L0: ja L2
+L1: jlt L9
+L2: jge L9
+L3: call L8
+L4: xor r6, r2
+L5: jn L8
+L6: udiv r4, r5
+L7: mov r5, r0
+L8: mov r0, r1
+L9: jnz L7
+L10: jc L12
+L11: jnz L14
+L12: urem r6, #e+4
+L13: jge L14
+L14: jnc L14
+halt

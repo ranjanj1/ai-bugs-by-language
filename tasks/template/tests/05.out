@@ -1,0 +1,55 @@
+  a
+
+    b [outer]
+ c
+  - one
+  - 2
+  - 
+  - true
+a
+
+  b [outer]
+ c
+- one
+- 2
+- 
+- true
+x
+x[outer]
+y
+	  a
+
+	    b [outer]
+ c
+	  - one
+	  - 2
+	  - 
+	  - true
+	x
+     a
+
+       b [outer]
+ c
+     - one
+     - 2
+     - 
+     - true
+   x
+[]
+ [o1]
+ [o2]
+ [outer]
+r
+  k1
+    k11
+  k2
+  l1
+l2
+  l1
+l2
+outer {{name}}
+outer
+outer {{name}}
+[outer]
+[cn]
+

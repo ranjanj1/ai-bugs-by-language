@@ -1,0 +1,135 @@
+{
+ "task": "json",
+ "lang": "typescript",
+ "tests": {
+  "00": {
+   "v": "wrong",
+   "s": 0.083,
+   "rc": 0,
+   "line": 2,
+   "got": "ERROR",
+   "want": "{\"y\":1e+21}",
+   "lines_wrong": 1
+  },
+  "01": {
+   "v": "pass",
+   "s": 0.073,
+   "rc": 0
+  },
+  "02": {
+   "v": "pass",
+   "s": 0.073,
+   "rc": 0
+  },
+  "03": {
+   "v": "wrong",
+   "s": 0.074,
+   "rc": 0,
+   "line": 1,
+   "got": "ERROR",
+   "want": "{\"\":3,\"0\":6,\"a b\":7,\"a/b\":1,\"m~n\":2,\"x\":[10,[20,21],{\"\u00e9\":5}],\"~1\":4}",
+   "lines_wrong": 32
+  },
+  "04": {
+   "v": "pass",
+   "s": 0.072,
+   "rc": 0
+  },
+  "05": {
+   "v": "pass",
+   "s": 0.074,
+   "rc": 0
+  },
+  "06": {
+   "v": "pass",
+   "s": 0.073,
+   "rc": 0
+  },
+  "07": {
+   "v": "wrong",
+   "s": 0.096,
+   "rc": 0,
+   "line": 4,
+   "got": "ERROR",
+   "want": "[]",
+   "lines_wrong": 1
+  },
+  "08": {
+   "v": "wrong",
+   "s": 0.076,
+   "rc": 0,
+   "line": 1,
+   "got": "ERROR",
+   "want": "NONE",
+   "lines_wrong": 41
+  },
+  "09": {
+   "v": "wrong",
+   "s": 0.075,
+   "rc": 0,
+   "line": 4,
+   "got": "ERROR",
+   "want": "NONE",
+   "lines_wrong": 31
+  },
+  "10": {
+   "v": "wrong",
+   "s": 0.075,
+   "rc": 0,
+   "line": 1,
+   "got": "ERROR",
+   "want": "NONE",
+   "lines_wrong": 27
+  },
+  "11": {
+   "v": "wrong",
+   "s": 0.074,
+   "rc": 0,
+   "line": 1,
+   "got": "ERROR",
+   "want": "NONE",
+   "lines_wrong": 31
+  },
+  "12": {
+   "v": "wrong",
+   "s": 0.078,
+   "rc": 0,
+   "line": 3,
+   "got": "ERROR",
+   "want": "NONE",
+   "lines_wrong": 26
+  },
+  "13": {
+   "v": "wrong",
+   "s": 0.076,
+   "rc": 0,
+   "line": 4,
+   "got": "ERROR",
+   "want": "NONE",
+   "lines_wrong": 14
+  },
+  "14": {
+   "v": "wrong",
+   "s": 0.076,
+   "rc": 0,
+   "line": 9,
+   "got": "ERROR",
+   "want": "NONE",
+   "lines_wrong": 30
+  },
+  "15": {
+   "v": "wrong",
+   "s": 0.074,
+   "rc": 0,
+   "line": 1,
+   "got": "ERROR",
+   "want": "[\"\u00e9\",1,123456789012345678901]",
+   "lines_wrong": 34
+  }
+ },
+ "build_rc": 0,
+ "build_msg": "",
+ "verdict": "wrong",
+ "passed": 5,
+ "total": 16
+}

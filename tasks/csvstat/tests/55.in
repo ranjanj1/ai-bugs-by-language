@@ -1,0 +1,5 @@
+SHOW count,filled(b)
+a,b
+,
+""
+" "

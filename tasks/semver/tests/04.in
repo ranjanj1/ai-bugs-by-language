@@ -1,0 +1,46 @@
+ADD a 1.0.0 b ^1; c *
+ADD a 1.1.0 b ^2;c *
+ADD b 1.0.0 c ~1.0.0
+ADD b 1.5.0 c ~2.0.0
+ADD b 2.0.0 c ~3.0.0
+ADD c 1.0.0
+ADD c 1.0.5
+ADD c 2.0.1 a 1.0.0
+ADD c 3.0.0 a <1.1
+SOLVE a *
+SOLVE a *; c 1
+SOLVE a *; c 3
+SOLVE c 3
+SOLVE c 2
+SOLVE b *; c *
+SOLVE b *; c ^1
+SOLVE z *
+SOLVE a 1.0.0 || 1.1.0; b >=1.1
+SOLVE c *; c <3; c <2
+ADD d 1.0.0 d 2
+ADD d 2.0.0 d >=1
+ADD d 3.0.0 d 1
+SOLVE d *
+BEST d *
+BEST d >3
+BEST d
+BEST zz *
+ADD e 1.0.0+x
+ADD e 1.0.0+y
+ADD e 1.0.0-rc
+BEST e *
+BEST e >=1.0.0-a
+BEST e 1.0.0-rc
+SOLVE e 1.0.0
+ADD f 1.0 a *
+ADD f 1.0.0 a >>1
+ADD f 1.0.0 a 1;  b   1 - 2 ;c
+SOLVE f *
+ADD g 2.0.0-b h *
+ADD g 1.0.0 h >=1.0.0-a
+ADD h 1.0.0-z
+SOLVE g *
+SOLVE g >=2.0.0-a
+SOLVE g *; h *
+SOLVE a >>
+BEST a >>

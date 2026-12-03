@@ -1,0 +1,164 @@
+{
+ "task": "wrap",
+ "lang": "rust",
+ "tests": {
+  "00": {
+   "v": "pass",
+   "s": 0.205,
+   "rc": 0
+  },
+  "01": {
+   "v": "pass",
+   "s": 0.014,
+   "rc": 0
+  },
+  "02": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 65,
+   "got": " \u65e5\u672c",
+   "want": "\u65e5\u672c",
+   "lines_wrong": 1
+  },
+  "03": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 7,
+   "got": " xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx coopera-",
+   "want": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx  coopera-",
+   "lines_wrong": 1
+  },
+  "04": {
+   "v": "pass",
+   "s": 0.014,
+   "rc": 0
+  },
+  "05": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 136,
+   "got": "   e\u0301te\u0301 abc",
+   "want": "    e\u0301te\u0301 abc",
+   "lines_wrong": 16
+  },
+  "06": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 8,
+   "got": "extraordinary  no\u00a0break \uff46\uff55\uff4c\uff4c",
+   "want": "extraordinary no\u00a0break \uff46\uff55\uff4c\uff4c",
+   "lines_wrong": 3
+  },
+  "07": {
+   "v": "pass",
+   "s": 0.015,
+   "rc": 0
+  },
+  "08": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 23,
+   "got": "",
+   "want": "\u4e2d\u4e2d\u4e2d",
+   "lines_wrong": 22
+  },
+  "09": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 92,
+   "got": " ry \uac00\ub098\ub2e4",
+   "want": "  ry \uac00\ub098\ub2e4",
+   "lines_wrong": 2
+  },
+  "10": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 7,
+   "got": "ry to",
+   "want": "ry to trail",
+   "lines_wrong": 278
+  },
+  "11": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 2,
+   "got": "..  trail \uff46\uff55\uff4c\uff4c \uac00\ub098\ub2e4",
+   "want": ".. trail \uff46\uff55\uff4c\uff4c \uac00\ub098\ub2e4",
+   "lines_wrong": 5
+  },
+  "12": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 43,
+   "got": "   to  a",
+   "want": "   to a",
+   "lines_wrong": 22
+  },
+  "13": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 6,
+   "got": "extraordinary extraordinary  \ud83d\udc68\u200d\ud83d\udc69 \u65e5\u672c\u8a9e\u30c6\u30ad\u30b9\u30c8 \ud83d\udc68\u200d\ud83d\udc69",
+   "want": "extraordinary extraordinary \ud83d\udc68\u200d\ud83d\udc69 \u65e5\u672c\u8a9e\u30c6\u30ad\u30b9\u30c8 \ud83d\udc68\u200d\ud83d\udc69",
+   "lines_wrong": 1
+  },
+  "14": {
+   "v": "pass",
+   "s": 0.014,
+   "rc": 0
+  },
+  "15": {
+   "v": "pass",
+   "s": 0.014,
+   "rc": 0
+  },
+  "16": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 21,
+   "got": "",
+   "want": "\uff46\uff55\uff4c\uff4c",
+   "lines_wrong": 99
+  },
+  "17": {
+   "v": "wrong",
+   "s": 0.014,
+   "rc": 0,
+   "line": 11,
+   "got": " - \u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d ...dots",
+   "want": "- \u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d\u4e2d ...dots",
+   "lines_wrong": 8
+  },
+  "18": {
+   "v": "pass",
+   "s": 0.014,
+   "rc": 0
+  },
+  "19": {
+   "v": "pass",
+   "s": 0.014,
+   "rc": 0
+  },
+  "20": {
+   "v": "pass",
+   "s": 0.02,
+   "rc": 0
+  }
+ },
+ "build_rc": 0,
+ "build_msg": "",
+ "verdict": "wrong",
+ "passed": 9,
+ "total": 21
+}

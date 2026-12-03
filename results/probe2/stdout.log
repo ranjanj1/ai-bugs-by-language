@@ -1,0 +1,16 @@
+11-25 10:50:50 start: 14 of 39 to run, 3 workers
+11-25 10:54:17 haiku-meetings-typescript-A1 207s turns 2 out 51072 $0.036 5h 0.61 wk 0.04
+11-25 10:54:31 haiku-meetings-python-A1 221s turns 2 out 51670 $0.036 5h 0.61 wk 0.04
+11-25 10:57:46 haiku-sheet-typescript-A1 415s turns 2 out 104172 $0.158 5h 0.65 wk 0.04
+11-25 10:58:00 haiku-book-go-A1 209s turns 4 out 50813 $0.037 5h 0.66 wk 0.04
+11-25 10:58:18 haiku-meetings-go-A1 241s turns 2 out 58105 $0.041 5h 0.67 wk 0.04
+11-25 10:59:51 haiku-purse-python-A1 126s turns 2 out 32540 $0.023 5h 0.67 wk 0.04
+11-25 11:04:04 haiku-purse-rust-A1 252s turns 2 out 67293 $0.047 5h 0.68 wk 0.04
+11-25 11:05:16 haiku-sheet-python-A1 435s turns 2 out 103912 $0.158 5h 0.69 wk 0.04
+11-25 11:06:31 haiku-purse-typescript-A1 148s turns 2 out 38621 $0.028 5h 0.71 wk 0.04
+11-25 11:13:03 haiku-sheet-cpp-A1 885s turns 3 out 221106 $0.130 5h 0.74 wk 0.04
+11-25 11:13:22 haiku-sheet-go-A1 411s turns 2 out 103737 $0.158 5h 0.75 wk 0.04
+11-25 11:13:42 haiku-sheet-java-A1 506s turns 2 out 125951 $0.191 5h 0.77 wk 0.05
+11-25 11:15:55 haiku-purse-go-A1 153s turns 2 out 41110 $0.029 5h 0.79 wk 0.05
+11-25 11:17:16 haiku-purse-cpp-A1 253s turns 2 out 64896 $0.046 5h 0.80 wk 0.05
+11-25 11:17:16 queue finished

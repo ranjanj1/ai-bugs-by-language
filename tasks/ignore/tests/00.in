@@ -1,0 +1,11 @@
+4
+*.log
+!keep.log
+build/
+src/**/tmp[0-9]
+a.log
+logs/keep.log
+build/keep.log
+build
+src/x/y/tmp7
+src/tmp7
